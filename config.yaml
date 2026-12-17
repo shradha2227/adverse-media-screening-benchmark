@@ -1,0 +1,73 @@
+# AMSB configuration. All values confirmed by the user or by commands run on 2026-12-17.
+# Free tiers only: no billing on Groq or Gemini, so no paid-price cost estimates.
+
+# Models under test (run_models.py). All IDs confirmed in the provider models lists for the user's keys, 2026-12-17.
+models:
+  groq_120b:
+    provider: groq
+    model_id: openai/gpt-oss-120b
+  groq_20b:
+    provider: groq
+    model_id: openai/gpt-oss-20b
+  gemini_flash_lite:
+    provider: google
+    model_id: models/gemini-3.5-flash-lite
+    # Why Flash Lite and not 3.8 Flash: gemini-3.8-flash free tier allows only 20 requests/day,
+    # so 450 evaluation calls (150 cases x 3 runs) would take ~23 days. Flash Lite allows 500/day.
+    # (Also to be stated in README limitations.)
+
+# Case generator (generate_gemini.py only; NOT evaluated).
+generator:
+  gemini_flash:
+    provider: google
+    model_id: models/gemini-3.8-flash
+
+# Free-tier limits. Groq: from user, Groq console Limits page, 2026-12-17.
+# Gemini: from user, AI Studio Rate Limit page, 2026-12-17 (TPD not shown there).
+rate_limits:
+  groq_120b:
+    requests_per_minute: 10
+    requests_per_day: 100
+    tokens_per_minute: 8000
+    tokens_per_day: 200000
+  groq_20b:
+    requests_per_minute: 10
+    requests_per_day: 100
+    tokens_per_minute: 8000
+    tokens_per_day: 200000
+  gemini_flash_lite:
+    requests_per_minute: 15
+    requests_per_day: 500
+    tokens_per_minute: 250000
+    tokens_per_day: null   # not shown on AI Studio Rate Limit page
+  gemini_flash:            # generator
+    requests_per_minute: 5
+    requests_per_day: 20
+    tokens_per_minute: 250000
+    tokens_per_day: null   # not shown on AI Studio Rate Limit page
+
+# Tokens (input, output, and reasoning/thinking tokens separately where reported) and latency are logged per call.
+error_policy:
+  billing_error: stop        # HTTP 402, or error says billing must be enabled / payment required: stop, never retry
+  rate_limit_429: retry      # ordinary 429s: exponential backoff + jitter, honour retry-after, even if text mentions plans/billing
+  daily_quota_exhausted: stop_and_print_resume_time
+
+generation:
+  temperature: 0        # user confirmed 2026-12-17
+  max_tokens: 2048      # user confirmed 2026-12-17; all models (includes reasoning/thinking tokens)
+
+# Settings for generate_gemini.py only (case writing, not evaluation). User confirmed 2026-12-17.
+# 4 cases x ~250 words per call plus thinking tokens do not fit in 2048 tokens; temperature 1.0 gives varied cases.
+generator_generation:
+  temperature: 1.0
+  max_output_tokens: 8192
+
+runs_per_case: 3       # user accepts ~5-day Groq run (450 calls/model at 100 RPD); reconfirm before Step 3
+
+paths:
+  main_cases: data/cases_main.jsonl
+  gemini_cases: data/cases_gemini.jsonl
+  hand_labels: data/hand_labels.csv
+  label_fixes: data/label_fixes.md
+  raw_results: results/raw
+  metrics: results/metrics.csv
