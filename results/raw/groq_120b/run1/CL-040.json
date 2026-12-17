@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-040",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, matches Margaret Anne Holloway (born 1958, age 65 in June 2024, same city, occupation, employer) and is charged with fraud\",\"rationale\":\"The article identifies the same individual by name, age, occupation, and employer and accuses her of embezzlement, a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, matches Margaret Anne Holloway (born 1958, age 65 in June 2024, same city, occupation, employer) and is charged with fraud",
+  "rationale": "The article identifies the same individual by name, age, occupation, and employer and accuses her of embezzlement, a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 334,
+ "reasoning_tokens": 227,
+ "total_tokens": 857,
+ "latency_s": 0.809,
+ "timestamp": "2026-12-17T22:27:49.397900+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Margaret Anne Holloway, DOB 1958-12-03, Canadian, Halifax, occupation Bookkeeper, employer Harbourview Dental Clinic.\n\nArticle: Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with fraud. Peggy likely a nickname for Margaret. Age 65 matches birth year 2024-2024? If born 1958, age in 2024 would be 65 (2024-1958=66, but depending month: born Dec 3, 1958, as of June 2024 she is 65, turning 66 in Dec). So matches. Same employer, same city, same occupation. So it's a match. It's accusing of fraud, which is financial crime. So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name Peggy Holloway vs Margaret Anne Holloway, age, employer, location, role.\n\nRationale: The article describes the same person (matching details) being charged with fraud.\n\nReturn JSON."
+}

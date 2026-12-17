@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-044",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"MATCH\",\n  \"confidence\": 1,\n  \"evidence\": \"Darren Whitcombe, 56, director of Whitcombe Wealth Partners, Leeds financial adviser, pleaded guilty to fraud by false representation regarding a 4.3 million pound pension scheme.\",\n  \"rationale\": \"The article explicitly names the bank customer, matching his name, age, city, occupation, and employer, and reports his conviction and guilty plea for financial fraud.\"\n}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Darren Whitcombe, 56, director of Whitcombe Wealth Partners, Leeds financial adviser, pleaded guilty to fraud by false representation regarding a 4.3 million pound pension scheme.",
+  "rationale": "The article explicitly names the bank customer, matching his name, age, city, occupation, and employer, and reports his conviction and guilty plea for financial fraud."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 434,
+ "output_tokens": 102,
+ "reasoning_tokens": null,
+ "total_tokens": 536,
+ "latency_s": 0.696,
+ "timestamp": "2026-12-17T22:53:11.830306+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

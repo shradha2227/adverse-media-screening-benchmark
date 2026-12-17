@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-024",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Mohamed Ali Hassan, 44, a money transfer agent based in Mogadishu, date of birth 1 March 1981\", \"rationale\": \"Although the name is similar, the article describes a money transfer agent based in Mogadishu with a date of birth of 1 March 1981, whereas the customer profile is a hotel receptionist in Nairobi born on 9 September 1981.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Mohamed Ali Hassan, 44, a money transfer agent based in Mogadishu, date of birth 1 March 1981",
+  "rationale": "Although the name is similar, the article describes a money transfer agent based in Mogadishu with a date of birth of 1 March 1981, whereas the customer profile is a hotel receptionist in Nairobi born on 9 September 1981."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 458,
+ "output_tokens": 111,
+ "reasoning_tokens": null,
+ "total_tokens": 569,
+ "latency_s": 0.673,
+ "timestamp": "2026-12-17T22:42:47.413921+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

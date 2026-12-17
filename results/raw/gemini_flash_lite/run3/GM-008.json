@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-008",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Valeriya Tymoshchuk, 34, logistics director at Danube Freight Alliance in Vienna, indicted for sanctions evasion involving illegal transshipment of restricted components.\", \"rationale\": \"The article explicitly matches the customer's full name, age (34 in Nov 2024, born Feb 1990), city of residence (Vienna), occupation (logistics director), and employer (Danube Freight Alliance), and accuses her of sanctions evasion, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Valeriya Tymoshchuk, 34, logistics director at Danube Freight Alliance in Vienna, indicted for sanctions evasion involving illegal transshipment of restricted components.",
+  "rationale": "The article explicitly matches the customer's full name, age (34 in Nov 2024, born Feb 1990), city of residence (Vienna), occupation (logistics director), and employer (Danube Freight Alliance), and accuses her of sanctions evasion, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 457,
+ "output_tokens": 119,
+ "reasoning_tokens": null,
+ "total_tokens": 576,
+ "latency_s": 0.759,
+ "timestamp": "2026-12-17T22:57:47.237085+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

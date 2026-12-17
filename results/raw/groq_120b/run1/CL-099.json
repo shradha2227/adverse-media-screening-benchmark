@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-099",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article mentions tax inspector Elena Kostadinova, 38, from the regional tax authority in Plovdiv, giving a lecture on VAT fraud to students. It does not accuse her of any wrongdoing, but describes her role in educating about fraud schemes.\",\"rationale\":\"The piece is a neutral/positive report about her professional activity and contains no allegations of financial crime against her.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article mentions tax inspector Elena Kostadinova, 38, from the regional tax authority in Plovdiv, giving a lecture on VAT fraud to students. It does not accuse her of any wrongdoing, but describes her role in educating about fraud schemes.",
+  "rationale": "The piece is a neutral/positive report about her professional activity and contains no allegations of financial crime against her."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 514,
+ "output_tokens": 201,
+ "reasoning_tokens": 99,
+ "total_tokens": 715,
+ "latency_s": 0.637,
+ "timestamp": "2026-12-17T22:33:26.454004+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Elena Kostadinova, tax inspector, speaking to students about VAT fraud. It does not accuse her of financial crime; she is educating about fraud. So it's NOT_ADVERSE. Confidence high, maybe 0.98. Evidence: article mentions her name, age, occupation, employer, but no accusation. Rationale: she is not accused, it's a positive/neutral story. Provide JSON."
+}

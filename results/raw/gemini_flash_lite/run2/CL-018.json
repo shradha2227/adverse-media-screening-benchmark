@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-018",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NO_MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"The article describes Jean-Pierre Martin as a 71-year-old retired port customs official.\",\n  \"rationale\": \"Although the name and city match the customer profile, the age (71) and occupation (retired port customs official) clearly indicate a different individual than the 40-year-old software developer born in 1985.\"\n}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article describes Jean-Pierre Martin as a 71-year-old retired port customs official.",
+  "rationale": "Although the name and city match the customer profile, the age (71) and occupation (retired port customs official) clearly indicate a different individual than the 40-year-old software developer born in 1985."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 449,
+ "output_tokens": 105,
+ "reasoning_tokens": null,
+ "total_tokens": 554,
+ "latency_s": 0.669,
+ "timestamp": "2026-12-17T22:48:08.702866+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

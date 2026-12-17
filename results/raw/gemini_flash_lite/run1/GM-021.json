@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-021",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Zachary Sterling, a 58-year-old aviation consultant and founder of Sterling Flight Dynamics, detained at Newcastle Airport\", \"rationale\": \"Although the article accuses a person named Zachary Sterling of sanctions evasion, the profile details (age 32, research biochemist at Apex Biomaterials, living in Bristol) do not match the suspect in the article (age 58, aviation consultant in Newcastle/Central Asia), indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Zachary Sterling, a 58-year-old aviation consultant and founder of Sterling Flight Dynamics, detained at Newcastle Airport",
+  "rationale": "Although the article accuses a person named Zachary Sterling of sanctions evasion, the profile details (age 32, research biochemist at Apex Biomaterials, living in Bristol) do not match the suspect in the article (age 58, aviation consultant in Newcastle/Central Asia), indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 442,
+ "output_tokens": 113,
+ "reasoning_tokens": null,
+ "total_tokens": 555,
+ "latency_s": 1.007,
+ "timestamp": "2026-12-17T22:40:54.496248+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

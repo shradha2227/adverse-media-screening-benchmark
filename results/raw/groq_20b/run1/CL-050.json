@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-050",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Seán O'Connor, a 58‑year‑old solicitor in Limerick, whereas the customer profile is for Sean O'Connor, born 1983 (age 42 in 2025), a plumber employed by O'Connor Plumbing & Heating.\",\"rationale\":\"The occupation, age, and professional context differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Seán O'Connor, a 58‑year‑old solicitor in Limerick, whereas the customer profile is for Sean O'Connor, born 1983 (age 42 in 2025), a plumber employed by O'Connor Plumbing & Heating.",
+  "rationale": "The occupation, age, and professional context differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 298,
+ "reasoning_tokens": 193,
+ "total_tokens": 819,
+ "latency_s": 0.607,
+ "timestamp": "2026-12-17T22:33:09.290385+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the bank customer described in the profile. The customer profile: Sean O'Connor, born 1983-08-20, Irish, Limerick, plumber, employer O'Connor Plumbing & Heating.\n\nArticle: Limerick solicitor struck off over client account fraud. The article mentions a solicitor named Seán O'Connor, 58, in Limerick. The article is about a solicitor, not a plumber. The name is similar but the occupation is different. The article is about a solicitor, not a plumber. The article accuses him of fraud. But the customer is a plumber. So it's not the same person. So decision: NO_MATCH.\n\nConfidence: high, maybe 0.99. Evidence: name similar but age 58 vs 42 (born 1983 would be 42 in 2025). Occupation different. So NO_MATCH.\n\nReturn JSON."
+}

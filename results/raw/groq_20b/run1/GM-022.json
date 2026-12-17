@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-022",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"Age 27 vs 42, occupation civil works contractor vs software solutions architect, employer Shenoy Earthmovers vs Vantara Cloud Innovations\",\"rationale\":\"The article describes a different Prakash Shenoy with distinct age, occupation, and employer, so it does not refer to the customer in the profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "Age 27 vs 42, occupation civil works contractor vs software solutions architect, employer Shenoy Earthmovers vs Vantara Cloud Innovations",
+  "rationale": "The article describes a different Prakash Shenoy with distinct age, occupation, and employer, so it does not refer to the customer in the profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 543,
+ "output_tokens": 288,
+ "reasoning_tokens": 202,
+ "total_tokens": 831,
+ "latency_s": 0.482,
+ "timestamp": "2026-12-17T22:28:56.288696+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Prakash Shenoy, born 1982-11-03, Indian, Bengaluru, Software Solutions Architect, employer Vantara Cloud Innovations.\n\nArticle: Contractor Prakash Shenoy arrested in urban development bribery sting. He is a 27-year-old civil works contractor and managing partner at Shenoy Earthmovers. He was arrested in Lucknow. The article says he is 27-year-old, but the profile says born 1982-11-03, which would make him 42 in 2025. So age mismatch. Also occupation and employer mismatch: contractor vs software solutions architect, employer Vantara Cloud Innovations vs Shenoy Earthmovers. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.99. Evidence: age, occupation, employer mismatch. Rationale: The article refers to a different Prakash Shenoy. So decision NO_MATCH.\n\nReturn JSON."
+}

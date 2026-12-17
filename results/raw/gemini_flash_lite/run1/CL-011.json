@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-011",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Ilse van den Broek, 33, Ghent pastry chef at Patisserie Leiezoet, won the gold medal at the European pastry championship.\", \"rationale\": \"The article is about the customer, but it is a positive news story celebrating her victory in a pastry championship rather than an accusation of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Ilse van den Broek, 33, Ghent pastry chef at Patisserie Leiezoet, won the gold medal at the European pastry championship.",
+  "rationale": "The article is about the customer, but it is a positive news story celebrating her victory in a pastry championship rather than an accusation of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 445,
+ "output_tokens": 88,
+ "reasoning_tokens": null,
+ "total_tokens": 533,
+ "latency_s": 1.508,
+ "timestamp": "2026-12-17T22:40:05.012378+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

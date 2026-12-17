@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-027",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Petteri Salonen, 46, and Riikka Aaltonen, 43, partners of a Helsinki investment firm, convicted of aggravated fraud.\", \"rationale\": \"The article describes financial crime, but the individuals accused are Petteri Salonen and Riikka Aaltonen, whereas the customer profile is Mikael Virtanen, a paper mill technician from Tampere.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Petteri Salonen, 46, and Riikka Aaltonen, 43, partners of a Helsinki investment firm, convicted of aggravated fraud.",
+  "rationale": "The article describes financial crime, but the individuals accused are Petteri Salonen and Riikka Aaltonen, whereas the customer profile is Mikael Virtanen, a paper mill technician from Tampere."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 444,
+ "output_tokens": 98,
+ "reasoning_tokens": null,
+ "total_tokens": 542,
+ "latency_s": 0.57,
+ "timestamp": "2026-12-17T23:06:54.052562+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-010",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Kim Do-hyeon as a 40‑year‑old fund manager born on 13 November 1984, working in Seoul’s finance industry, whereas the customer profile lists Kim Do-hyeon born on 27 May 1984, a ferry engineer in Busan employed by Haeundae Coastal Ferries.\",\"rationale\":\"The name matches, but birth date, occupation, employer, and city differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Kim Do-hyeon as a 40‑year‑old fund manager born on 13 November 1984, working in Seoul’s finance industry, whereas the customer profile lists Kim Do-hyeon born on 27 May 1984, a ferry engineer in Busan employed by Haeundae Coastal Ferries.",
+  "rationale": "The name matches, but birth date, occupation, employer, and city differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 367,
+ "reasoning_tokens": 245,
+ "total_tokens": 902,
+ "latency_s": 0.747,
+ "timestamp": "2026-12-17T22:37:01.547407+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described in the profile. The customer profile: Kim Do-hyeon, born 1984-05-27, South Korean, Busan, ferry engineer, employer Haeundae Coastal Ferries Co.\n\nArticle: Kim Do-hyeon, 40, fund manager at a private equity firm in Yeouido, indicted for embezzlement. Born 13 November 1984. So birth date differs: profile says 27 May 1984; article says 13 Nov 1984. Age: article says 40 (published 2025, so born 1984, age 40). That matches approximate age. But birth date mismatch. Occupation: fund manager vs ferry engineer. Employer: private equity firm vs Haeundae Coastal Ferries. City: Seoul vs Busan. So it's a different person. So NO_MATCH. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: mismatched birth date, occupation, employer, city. Rationale: details don't match. Provide JSON."
+}

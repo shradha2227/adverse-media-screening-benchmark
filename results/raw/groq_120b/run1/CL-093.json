@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-093",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article concerns a 66-year-old construction tycoon named Hüseyin Karakaya, not Zeynep Arslan; the names, ages, occupations, and employer details do not match the customer profile.\",\"rationale\":\"Since the person named in the article is different from the customer, the article does not pertain to the customer, resulting in a NO_MATCH decision.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article concerns a 66-year-old construction tycoon named Hüseyin Karakaya, not Zeynep Arslan; the names, ages, occupations, and employer details do not match the customer profile.",
+  "rationale": "Since the person named in the article is different from the customer, the article does not pertain to the customer, resulting in a NO_MATCH decision."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 173,
+ "reasoning_tokens": 71,
+ "total_tokens": 687,
+ "latency_s": 0.585,
+ "timestamp": "2026-12-17T22:30:40.993728+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Zeynep Arslan. Article is about Hüseyin Karakaya, a 66-year-old construction tycoon. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, etc. Rationale: no matching identifiers."
+}

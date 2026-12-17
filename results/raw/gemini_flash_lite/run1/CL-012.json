@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-012",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NO_MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"The article accuses soy trader Adalberto Fontoura, 60, of tax fraud and money laundering in Porto Alegre.\",\n  \"rationale\": \"The news article discusses financial crimes committed by Adalberto Fontoura, who does not match the customer profile (Gabriela Nowak-Santos, a veterinarian).\"\n}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article accuses soy trader Adalberto Fontoura, 60, of tax fraud and money laundering in Porto Alegre.",
+  "rationale": "The news article discusses financial crimes committed by Adalberto Fontoura, who does not match the customer profile (Gabriela Nowak-Santos, a veterinarian)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 92,
+ "reasoning_tokens": null,
+ "total_tokens": 533,
+ "latency_s": 0.843,
+ "timestamp": "2026-12-17T22:41:10.498101+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

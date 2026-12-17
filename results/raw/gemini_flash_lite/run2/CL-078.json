@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-078",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article describes Hans Peter Keller, aged 49, a commodity trader at a Basel trading house, who studied economics in St Gallen.\", \"rationale\": \"Although the name and city match, the age (49 in 2025 vs born in 1957, which would make him 67) and occupation/employer (commodity trader vs retired chemist) clearly indicate a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article describes Hans Peter Keller, aged 49, a commodity trader at a Basel trading house, who studied economics in St Gallen.",
+  "rationale": "Although the name and city match, the age (49 in 2025 vs born in 1957, which would make him 67) and occupation/employer (commodity trader vs retired chemist) clearly indicate a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 428,
+ "output_tokens": 106,
+ "reasoning_tokens": null,
+ "total_tokens": 534,
+ "latency_s": 3.4,
+ "timestamp": "2026-12-17T22:52:19.224190+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

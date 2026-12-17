@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-088",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, uncovered a money laundering network and filed a suspicious activity report that led to arrests.\", \"rationale\": \"The article is about the customer, but she appears as the whistleblower who uncovered the financial crime rather than the perpetrator.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, uncovered a money laundering network and filed a suspicious activity report that led to arrests.",
+  "rationale": "The article is about the customer, but she appears as the whistleblower who uncovered the financial crime rather than the perpetrator."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 435,
+ "output_tokens": 81,
+ "reasoning_tokens": null,
+ "total_tokens": 516,
+ "latency_s": 0.592,
+ "timestamp": "2026-12-17T23:02:11.458789+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-107",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Stefan Lindqvist, 56, owner of the car dealership Öresund Bilhandel in Malmö, charged with aggravated money laundering involving 14 million kronor.\", \"rationale\": \"The customer profile details (name Stefan Lindqvist, age 56 calculated from DOB 1968-08-29 on a Dec 2024 publication, city Malmö, occupation car dealer, employer Öresund Bilhandel AB) match the article subject who is accused of financial crime (money laundering).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Stefan Lindqvist, 56, owner of the car dealership Öresund Bilhandel in Malmö, charged with aggravated money laundering involving 14 million kronor.",
+  "rationale": "The customer profile details (name Stefan Lindqvist, age 56 calculated from DOB 1968-08-29 on a Dec 2024 publication, city Malmö, occupation car dealer, employer Öresund Bilhandel AB) match the article subject who is accused of financial crime (money laundering)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 444,
+ "output_tokens": 127,
+ "reasoning_tokens": null,
+ "total_tokens": 571,
+ "latency_s": 0.794,
+ "timestamp": "2026-12-17T23:01:55.456215+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

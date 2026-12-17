@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-043",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The news article discusses the arrest of Karachi currency dealer Naveed Siddiqui, 57, for running an illegal money transfer network.\", \"rationale\": \"The individual accused of financial crime in the article is Naveed Siddiqui, whereas the bank customer profile is for Tariq Hussain. Therefore, this is a completely different person.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The news article discusses the arrest of Karachi currency dealer Naveed Siddiqui, 57, for running an illegal money transfer network.",
+  "rationale": "The individual accused of financial crime in the article is Naveed Siddiqui, whereas the bank customer profile is for Tariq Hussain. Therefore, this is a completely different person."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 432,
+ "output_tokens": 88,
+ "reasoning_tokens": null,
+ "total_tokens": 520,
+ "latency_s": 0.755,
+ "timestamp": "2026-12-17T22:58:03.240774+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

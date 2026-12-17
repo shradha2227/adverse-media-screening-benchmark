@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-092",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article accuses Stuart Pemberton, a 48‑year‑old payday‑lending director in Birmingham, of fraud; no mention of Amara Okeke‑Jones or any matching personal details.\",\"rationale\":\"The accused individual differs in name, age, occupation, and employer from the customer profile, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article accuses Stuart Pemberton, a 48‑year‑old payday‑lending director in Birmingham, of fraud; no mention of Amara Okeke‑Jones or any matching personal details.",
+  "rationale": "The accused individual differs in name, age, occupation, and employer from the customer profile, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 255,
+ "reasoning_tokens": 158,
+ "total_tokens": 773,
+ "latency_s": 0.787,
+ "timestamp": "2026-12-17T22:32:30.968707+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Amara Okeke-Jones, DOB 1990-05-19, British, Birmingham, primary school teacher, employer Edgbaston Park Primary.\n\nArticle: about Stuart Pemberton, director of a Birmingham payday lending company, 48, fraud. No mention of Amara. So not about this customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Stuart Pemberton, director, age 48, not matching name, occupation, etc.\n\nRationale: The article does not mention Amara Okeke-Jones; the accused is a different individual.\n\nReturn JSON."
+}

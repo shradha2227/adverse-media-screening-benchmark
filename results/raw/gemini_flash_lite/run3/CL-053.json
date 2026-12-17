@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-053",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Gareth Pryce-Evans, 69, a retired Cardiff teacher, has spoken publicly about losing 85,000 pounds to a fake cryptocurrency investment scheme... Pryce-Evans... now volunteers with a charity that warns pensioners about scams.\", \"rationale\": \"The article is about the customer, but he is clearly identified as a victim of an investment scam rather than a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Gareth Pryce-Evans, 69, a retired Cardiff teacher, has spoken publicly about losing 85,000 pounds to a fake cryptocurrency investment scheme... Pryce-Evans... now volunteers with a charity that warns pensioners about scams.",
+  "rationale": "The article is about the customer, but he is clearly identified as a victim of an investment scam rather than a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 447,
+ "output_tokens": 106,
+ "reasoning_tokens": null,
+ "total_tokens": 553,
+ "latency_s": 0.757,
+ "timestamp": "2026-12-17T23:00:39.444433+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

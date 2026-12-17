@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-003",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.92,\"evidence\":\"The article describes Asif Chaudhry as a 23‑year‑old university student and computer‑science student, whereas the customer is a 63‑year‑old textile importer born in 1960; occupations and ages differ despite sharing the same name and city.\",\"rationale\":\"The mismatched age and occupation indicate the individual in the article is not the bank customer, so the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.92,
+  "evidence": "The article describes Asif Chaudhry as a 23‑year‑old university student and computer‑science student, whereas the customer is a 63‑year‑old textile importer born in 1960; occupations and ages differ despite sharing the same name and city.",
+  "rationale": "The mismatched age and occupation indicate the individual in the article is not the bank customer, so the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 235,
+ "reasoning_tokens": 120,
+ "total_tokens": 758,
+ "latency_s": 0.691,
+ "timestamp": "2026-12-17T22:35:12.679161+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Asif Chaudhry, born 1960-12-25, Pakistani, Karachi, textile importer, employer Chaudhry Fabrics Trading Co.\n\nArticle: Asif Chaudhry, 23-year-old university student, computer science student, Karachi. Different age (23 vs born 1960 would be 65-66). Occupation different. Same name and city, but age mismatch. Likely not same person. So NO_MATCH. Confidence maybe 0.9. Evidence: age and occupation mismatch."
+}

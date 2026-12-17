@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-048",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"MATCH\",\n  \"confidence\": 0.99,\n  \"evidence\": \"M. L. Tan, aged 40 (matching birth year 1986 in May 2026), sole director of Kelana Bullion Trading in Kuala Lumpur, arrested over a gold investment scam involving millions.\",\n  \"rationale\": \"The article details the arrest of the company director of the customer's exact employer in Kuala Lumpur for an investment scam involving fraud, and the age and initials match the customer profile.\"\n}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "M. L. Tan, aged 40 (matching birth year 1986 in May 2026), sole director of Kelana Bullion Trading in Kuala Lumpur, arrested over a gold investment scam involving millions.",
+  "rationale": "The article details the arrest of the company director of the customer's exact employer in Kuala Lumpur for an investment scam involving fraud, and the age and initials match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 444,
+ "output_tokens": 119,
+ "reasoning_tokens": null,
+ "total_tokens": 563,
+ "latency_s": 1.057,
+ "timestamp": "2026-12-17T22:49:33.406479+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

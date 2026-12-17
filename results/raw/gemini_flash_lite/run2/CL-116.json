@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-116",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings, is being prosecuted for allegedly diverting money from a government-backed farm loan programme, arraigned on fifteen counts of fraud and money laundering.\", \"rationale\": \"The article's details (Emeka Okafor, age 47 in 2025 corresponding to birth year 1978, Abuja, founder of Zuma Agro Holdings) match the customer profile, and the customer is accused of financial crimes including fraud and money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings, is being prosecuted for allegedly diverting money from a government-backed farm loan programme, arraigned on fifteen counts of fraud and money laundering.",
+  "rationale": "The article's details (Emeka Okafor, age 47 in 2025 corresponding to birth year 1978, Abuja, founder of Zuma Agro Holdings) match the customer profile, and the customer is accused of financial crimes including fraud and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 445,
+ "output_tokens": 126,
+ "reasoning_tokens": null,
+ "total_tokens": 571,
+ "latency_s": 0.72,
+ "timestamp": "2026-12-17T22:48:00.700663+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-008",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NO_MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"The article is about Declan Furlong, a 54-year-old property investor from Dublin, who has been charged with mortgage fraud.\",\n  \"rationale\": \"The news article accuses a completely different individual (Declan Furlong) of financial crime, and does not mention the customer Liam Ó Ceallaigh.\"\n}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article is about Declan Furlong, a 54-year-old property investor from Dublin, who has been charged with mortgage fraud.",
+  "rationale": "The news article accuses a completely different individual (Declan Furlong) of financial crime, and does not mention the customer Liam Ó Ceallaigh."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 429,
+ "output_tokens": 97,
+ "reasoning_tokens": null,
+ "total_tokens": 526,
+ "latency_s": 0.675,
+ "timestamp": "2026-12-17T22:42:51.414912+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

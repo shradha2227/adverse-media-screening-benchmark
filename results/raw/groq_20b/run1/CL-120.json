@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-120",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Gérard Lapeyre-Duval, a 70‑year‑old Bordeaux château owner, not Isabelle Fontaine.\",\"rationale\":\"The subject of the article is a different individual; no identifying details match the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Gérard Lapeyre-Duval, a 70‑year‑old Bordeaux château owner, not Isabelle Fontaine.",
+  "rationale": "The subject of the article is a different individual; no identifying details match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 177,
+ "reasoning_tokens": 104,
+ "total_tokens": 695,
+ "latency_s": 0.614,
+ "timestamp": "2026-12-17T22:29:40.941157+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Isabelle Fontaine, born 1971-04-25, French, Bordeaux, wine journalist, freelance. Article: about Gérard Lapeyre-Duval, 70, owner of Bordeaux château, convicted of wine label fraud. No mention of Isabelle. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, etc. Rationale: article about different person. Provide JSON."
+}

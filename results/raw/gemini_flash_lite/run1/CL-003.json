@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-003",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article describes a 23-year-old university student named Asif Chaudhry who is a computer science student in Karachi.\", \"rationale\": \"Although the name and city match the customer profile, the age (23 years old in 2026 implies a birth year around 2002/2003) and occupation (computer science student) clearly contradict the customer profile (born in 1960, textile importer). Therefore, this is a different individual with the same name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article describes a 23-year-old university student named Asif Chaudhry who is a computer science student in Karachi.",
+  "rationale": "Although the name and city match the customer profile, the age (23 years old in 2026 implies a birth year around 2002/2003) and occupation (computer science student) clearly contradict the customer profile (born in 1960, textile importer). Therefore, this is a different individual with the same name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 129,
+ "reasoning_tokens": null,
+ "total_tokens": 570,
+ "latency_s": 3.541,
+ "timestamp": "2026-12-17T22:35:14.999601+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

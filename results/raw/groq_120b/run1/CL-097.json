@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-097",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.85,\"evidence\":\"The article describes Priya Sharma, 38, as a Delhi travel agency owner arrested for a visa and hawala racket, with a listed birthdate of 21 November 1986, whereas the customer profile lists Priya Sharma born 9 March 1987, residing in Bengaluru, working as a software tester for Nandi Hills Technologies.\",\"rationale\":\"Key identifiers (city, occupation, employer, and birthdate) do not match the customer's profile despite the same name and similar age, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.85,
+  "evidence": "The article describes Priya Sharma, 38, as a Delhi travel agency owner arrested for a visa and hawala racket, with a listed birthdate of 21 November 1986, whereas the customer profile lists Priya Sharma born 9 March 1987, residing in Bengaluru, working as a software tester for Nandi Hills Technologies.",
+  "rationale": "Key identifiers (city, occupation, employer, and birthdate) do not match the customer's profile despite the same name and similar age, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 357,
+ "reasoning_tokens": 228,
+ "total_tokens": 886,
+ "latency_s": 0.904,
+ "timestamp": "2026-12-17T22:33:51.055370+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer profile: Priya Sharma, DOB 1987-03-09, age would be 38 in 2025? Let's compute: Born March 9 1987, in July 2025 she would be 38 (2025-1987=38, after March). So age matches 38. City: Bengaluru. Occupation: Software tester at Nandi Hills Technologies. Article: Priya Sharma, 38, runs a travel agency in Delhi, arrested for visa and hawala racket. Different occupation, employer, city. Name matches exactly, age matches, DOB in article is listed as 21 Nov 1986 (different). So identity mismatch? Could be different person with same name. Need to compare identifying details: name same, age similar, but city and occupation differ. The article says she runs a travel agency in Delhi, not software tester in Bengaluru. So likely not same customer. Therefore decision: NO_MATCH (article accuses someone of financial crime, but not this customer). Confidence maybe 0.85.\n\nProvide JSON."
+}

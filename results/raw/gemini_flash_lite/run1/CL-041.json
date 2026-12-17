@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-041",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Milan start-up Vigila Fintech, founded by Chiara Benedetti, 40, has raised 12 million euros to expand its software that helps banks detect money laundering and payment fraud.\", \"rationale\": \"The article is about the customer Chiara Benedetti, but she is the founder of a fintech company that helps banks detect financial crime, rather than being accused of committing one.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Milan start-up Vigila Fintech, founded by Chiara Benedetti, 40, has raised 12 million euros to expand its software that helps banks detect money laundering and payment fraud.",
+  "rationale": "The article is about the customer Chiara Benedetti, but she is the founder of a fintech company that helps banks detect financial crime, rather than being accused of committing one."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 438,
+ "output_tokens": 100,
+ "reasoning_tokens": null,
+ "total_tokens": 538,
+ "latency_s": 4.388,
+ "timestamp": "2026-12-17T22:27:57.000339+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

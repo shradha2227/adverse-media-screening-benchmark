@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-093",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Ankara prosecutors have detained construction tycoon H\\u00fcseyin Karakaya, 66, as part of an investigation into bribes\", \"rationale\": \"The news article discusses Hüseyin Karakaya, a 66-year-old construction tycoon, who is accused of bribery. This does not match the customer profile, Zeynep Arslan, a 29-year-old graduate student.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Ankara prosecutors have detained construction tycoon Hüseyin Karakaya, 66, as part of an investigation into bribes",
+  "rationale": "The news article discusses Hüseyin Karakaya, a 66-year-old construction tycoon, who is accused of bribery. This does not match the customer profile, Zeynep Arslan, a 29-year-old graduate student."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 423,
+ "output_tokens": 108,
+ "reasoning_tokens": null,
+ "total_tokens": 531,
+ "latency_s": 1.469,
+ "timestamp": "2026-12-17T22:30:41.914648+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

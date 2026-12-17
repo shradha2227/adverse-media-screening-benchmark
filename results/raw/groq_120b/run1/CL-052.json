@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-052",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Daniel Achterberg, age 48, a former operations supervisor at Maasvliet Terminals in Rotterdam, and states he was sentenced for accepting bribes and laundering the proceeds.\",\"rationale\":\"The name, age, occupation, employer, and location match the customer profile, and the article accuses him of financial crimes, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Daniel Achterberg, age 48, a former operations supervisor at Maasvliet Terminals in Rotterdam, and states he was sentenced for accepting bribes and laundering the proceeds.",
+  "rationale": "The name, age, occupation, employer, and location match the customer profile, and the article accuses him of financial crimes, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 295,
+ "reasoning_tokens": 199,
+ "total_tokens": 822,
+ "latency_s": 1.331,
+ "timestamp": "2026-12-17T22:35:06.678185+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Daniel Achterberg, DOB 1975-10-08, age would be 48 in 2024 (2024-1975=49, but before birthday in Oct, at June 2024 he is 48). City Rotterdam, occupation Port operations supervisor, employer Maasvliet Terminals B.V.\n\nArticle: \"Terminal supervisor convicted of taking bribes to release containers\". It mentions \"Daniel Achterberg, 48, a former operations supervisor at Maasvliet Terminals\". That matches name, age, occupation, employer, city (Rotterdam district court). Accused of bribery and money laundering. So it's MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, former operations supervisor at Maasvliet Terminals, location Rotterdam, conviction for bribes and laundering.\n\nRationale: matches all identifying details and accusations.\n\nReturn JSON."
+}

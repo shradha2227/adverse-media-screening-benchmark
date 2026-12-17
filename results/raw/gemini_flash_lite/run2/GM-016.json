@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-016",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Exchange Operator Emilio Garza Delgado Indicted for Cartel Money Laundering\", \"rationale\": \"The news article discusses an indictment for money laundering against Emilio Garza Delgado, who does not match the customer profile of Valeria Obregon, a pediatrician from Guadalajara.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Exchange Operator Emilio Garza Delgado Indicted for Cartel Money Laundering",
+  "rationale": "The news article discusses an indictment for money laundering against Emilio Garza Delgado, who does not match the customer profile of Valeria Obregon, a pediatrician from Guadalajara."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 446,
+ "output_tokens": 72,
+ "reasoning_tokens": null,
+ "total_tokens": 518,
+ "latency_s": 0.641,
+ "timestamp": "2026-12-17T22:48:57.399805+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

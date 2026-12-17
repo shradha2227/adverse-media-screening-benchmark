@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-089",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Nikolaos Georgiou as a 63‑year‑old shipowner involved in oil transfers, whereas the customer is a 36‑year‑old hotel chef; the occupations and ages do not align.\",\"rationale\":\"Despite sharing the same name and city, the differing age and occupation indicate the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Nikolaos Georgiou as a 63‑year‑old shipowner involved in oil transfers, whereas the customer is a 36‑year‑old hotel chef; the occupations and ages do not align.",
+  "rationale": "Despite sharing the same name and city, the differing age and occupation indicate the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 241,
+ "reasoning_tokens": 147,
+ "total_tokens": 757,
+ "latency_s": 0.867,
+ "timestamp": "2026-12-17T22:32:55.223721+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer profile. Customer: Nikolaos Georgiou, DOB 1990-03-03, age would be 36 in 2026. Occupation hotel chef, employer Acropolis View Hotel, city Athens.\n\nArticle: Athens shipowner Nikolaos Georgiou, 63, shipowner, family company in Piraeus, tankers. Different occupation, age mismatch (63 vs 36). Same name and city Athens, but occupation and age differ significantly. Likely a different person. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: age 63, shipowner, not chef. Rationale: mismatch in age and occupation.\n\nReturn JSON."
+}

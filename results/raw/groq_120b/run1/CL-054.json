@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-054",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Michael Brennan as a 27-year-old Dublin man who works part-time at a gym, whereas the customer is Michael Brennan born in 1958 (about 67 years old in 2025) and is a retired civil engineer.\",\"rationale\":\"The age and occupation details do not match the customer's profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Michael Brennan as a 27-year-old Dublin man who works part-time at a gym, whereas the customer is Michael Brennan born in 1958 (about 67 years old in 2025) and is a retired civil engineer.",
+  "rationale": "The age and occupation details do not match the customer's profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 224,
+ "reasoning_tokens": 125,
+ "total_tokens": 753,
+ "latency_s": 0.675,
+ "timestamp": "2026-12-17T22:30:22.268081+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Michael Brennan, born 1958-03-14, age about 67 in 2025, retired civil engineer, Dublin, Irish. Article: Michael Brennan, 27-year-old Dublin man, lives in Tallaght, works part-time at a gym. That's a different person (different age, occupation). So not same. The article accuses someone of financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: age mismatch, occupation mismatch, etc.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-116",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.98,\"evidence\":\"Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings, matches the customer's age, city, occupation and employer; the article accuses him of fraud and money laundering related to a farm loan programme.\",\"rationale\":\"The article refers to the same individual as the customer and alleges financial crimes, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.98,
+  "evidence": "Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings, matches the customer's age, city, occupation and employer; the article accuses him of fraud and money laundering related to a farm loan programme.",
+  "rationale": "The article refers to the same individual as the customer and alleges financial crimes, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 268,
+ "reasoning_tokens": 176,
+ "total_tokens": 801,
+ "latency_s": 0.965,
+ "timestamp": "2026-12-17T22:34:16.359530+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Chukwuemaka Okafor, DOB 1978-07-07, age would be 47 in 2025 (2025-1978=47). Name: Chukwuemeka Okafor. Article: Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings. Emeka is a common short for Chukwuemeka. Same age, same city, same occupation, same employer. So matches. Accuses of fraud and money laundering. So decision MATCH.\n\nConfidence high, maybe 0.98.\n\nEvidence: name Emeka Okafor, 47, founder of Zuma Agro Holdings, Abuja, accused of diverting loan funds, fraud, money laundering.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}

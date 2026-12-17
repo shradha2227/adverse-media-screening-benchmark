@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-120",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article discusses Gérard Lapeyre-Duval, a 70-year-old Bordeaux château owner convicted of wine label fraud.\", \"rationale\": \"The news article accuses a different individual (Gérard Lapeyre-Duval) of financial crime, and does not mention the customer Isabelle Fontaine at all.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article discusses Gérard Lapeyre-Duval, a 70-year-old Bordeaux château owner convicted of wine label fraud.",
+  "rationale": "The news article accuses a different individual (Gérard Lapeyre-Duval) of financial crime, and does not mention the customer Isabelle Fontaine at all."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 440,
+ "output_tokens": 86,
+ "reasoning_tokens": null,
+ "total_tokens": 526,
+ "latency_s": 0.775,
+ "timestamp": "2026-12-17T22:57:15.232073+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

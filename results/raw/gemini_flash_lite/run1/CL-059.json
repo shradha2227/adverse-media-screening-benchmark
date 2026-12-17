@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-059",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Kenji Morisaki, 58, director of Kansai Ostrel Trading, arrested on suspicion of violating sanctions by exporting precision machine parts to a restricted end user.\", \"rationale\": \"The article details the arrest of the exact customer profile (Kenji Morisaki, age 58, director of Kansai Ostrel Trading in Osaka) for sanctions evasion, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Kenji Morisaki, 58, director of Kansai Ostrel Trading, arrested on suspicion of violating sanctions by exporting precision machine parts to a restricted end user.",
+  "rationale": "The article details the arrest of the exact customer profile (Kenji Morisaki, age 58, director of Kansai Ostrel Trading in Osaka) for sanctions evasion, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 458,
+ "output_tokens": 99,
+ "reasoning_tokens": null,
+ "total_tokens": 557,
+ "latency_s": 0.807,
+ "timestamp": "2026-12-17T22:40:26.490971+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

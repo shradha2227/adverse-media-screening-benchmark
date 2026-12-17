@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-075",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Rafael Domínguez Ortiz, age 57, owner of Bodega Sierras Chicas in Córdoba, describing export deals and expansion, with no allegations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive business story about the customer and contains no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Rafael Domínguez Ortiz, age 57, owner of Bodega Sierras Chicas in Córdoba, describing export deals and expansion, with no allegations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive business story about the customer and contains no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 521,
+ "output_tokens": 201,
+ "reasoning_tokens": 106,
+ "total_tokens": 722,
+ "latency_s": 0.497,
+ "timestamp": "2026-12-17T22:36:02.679151+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about winery expansion, positive story, no accusation of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions name, age 57 matches DOB (2024-04-30, born 1967 => age 57). It describes expansion, no accusations.\n\nRationale: It's a positive news piece, no allegations.\n\nReturn JSON."
+}

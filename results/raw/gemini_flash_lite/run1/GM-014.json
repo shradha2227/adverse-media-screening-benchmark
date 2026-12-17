@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-014",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Silvio Moretti, 51, freight logistics operator\", \"rationale\": \"The article discusses sanctions evasion, but the individual accused is Silvio Moretti, a logistics broker, which does not match the customer profile of Dario Bellini, an architecture professor.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Silvio Moretti, 51, freight logistics operator",
+  "rationale": "The article discusses sanctions evasion, but the individual accused is Silvio Moretti, a logistics broker, which does not match the customer profile of Dario Bellini, an architecture professor."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 448,
+ "output_tokens": 74,
+ "reasoning_tokens": null,
+ "total_tokens": 522,
+ "latency_s": 3.391,
+ "timestamp": "2026-12-17T22:09:09.850266+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-012",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"32-year-old quantitative developer employed at algorithmic proprietary trading firm Veles Algorithmics in Prague, named Dima Boyko, charged with securities fraud and market manipulation.\", \"rationale\": \"The article details financial crime (securities fraud) committed by an individual whose age (32 in May 2025 matches DOB 1993-02-14), occupation (quantitative developer), employer (Veles Algorithmics), city (Prague), and name (Dima Boyko/Dmytro Oleksiyovych Boyko) directly match the customer profile.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "32-year-old quantitative developer employed at algorithmic proprietary trading firm Veles Algorithmics in Prague, named Dima Boyko, charged with securities fraud and market manipulation.",
+  "rationale": "The article details financial crime (securities fraud) committed by an individual whose age (32 in May 2025 matches DOB 1993-02-14), occupation (quantitative developer), employer (Veles Algorithmics), city (Prague), and name (Dima Boyko/Dmytro Oleksiyovych Boyko) directly match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 454,
+ "output_tokens": 141,
+ "reasoning_tokens": null,
+ "total_tokens": 595,
+ "latency_s": 3.466,
+ "timestamp": "2026-12-17T22:29:16.790711+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-039",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Article mentions Omar Haddadi, 50, owner of Sfax Golden Olive S.A., and states that customs review found no irregularities and cleared shipments.\",\"rationale\":\"The piece reports a positive outcome for the customer, with no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Article mentions Omar Haddadi, 50, owner of Sfax Golden Olive S.A., and states that customs review found no irregularities and cleared shipments.",
+  "rationale": "The piece reports a positive outcome for the customer, with no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 522,
+ "output_tokens": 166,
+ "reasoning_tokens": 89,
+ "total_tokens": 688,
+ "latency_s": 0.358,
+ "timestamp": "2026-12-17T22:28:02.673757+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Omar Haddadi, an olive oil exporter, but it says he was cleared, no accusations. So it's NOT_ADVERSE. Provide JSON with confidence. The evidence: facts in article that decide answer: mention of Omar Haddadi, no accusations. Rationale: article is positive, no wrongdoing. Confidence maybe 0.95. Ensure JSON is compact."
+}

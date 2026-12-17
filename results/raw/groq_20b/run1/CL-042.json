@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-042",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Public prosecutor Helena Vasquez Moreira, 45, led the prosecution in Lisbon's largest money laundering trial...\",\"rationale\":\"The article describes her positive role in a criminal case and does not accuse her of any wrongdoing.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Public prosecutor Helena Vasquez Moreira, 45, led the prosecution in Lisbon's largest money laundering trial...",
+  "rationale": "The article describes her positive role in a criminal case and does not accuse her of any wrongdoing."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 517,
+ "output_tokens": 183,
+ "reasoning_tokens": 112,
+ "total_tokens": 700,
+ "latency_s": 0.305,
+ "timestamp": "2026-12-17T22:35:45.198230+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer. The article is about Helena Vasquez Moreira, a public prosecutor, who led a money laundering trial. The article is positive, praising her. It does not accuse her of financial crime. So it's NOT_ADVERSE. The article is about her, but not accusing her. So decision: NOT_ADVERSE. Confidence high, maybe 0.95. Evidence: mention of her name, age, occupation, city. Rationale: article praises her, no accusations. Provide JSON."
+}

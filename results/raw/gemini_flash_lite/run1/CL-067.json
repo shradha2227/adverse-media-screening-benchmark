@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-067",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article names the accused individual as Ifeanyi Obiora, a 50-year-old former special adviser to a state government, whereas the customer is Babajide Coker, a 42-year-old petroleum engineer.\", \"rationale\": \"The news article discusses financial crime charges against a completely different person (Ifeanyi Obiora) rather than the bank customer (Babajide Coker). Therefore, this is a clear case of no match.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article names the accused individual as Ifeanyi Obiora, a 50-year-old former special adviser to a state government, whereas the customer is Babajide Coker, a 42-year-old petroleum engineer.",
+  "rationale": "The news article discusses financial crime charges against a completely different person (Ifeanyi Obiora) rather than the bank customer (Babajide Coker). Therefore, this is a clear case of no match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 440,
+ "output_tokens": 116,
+ "reasoning_tokens": null,
+ "total_tokens": 556,
+ "latency_s": 4.241,
+ "timestamp": "2026-12-17T22:32:12.626132+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

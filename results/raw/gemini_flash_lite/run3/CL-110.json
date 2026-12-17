@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-110",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Cologne prosecutors have charged the owner of a used car export company, Markus Engels, 50, with breaching sanctions\", \"rationale\": \"The article discusses sanctions evasion, but the accused individual is Markus Engels, whereas the bank customer is Nadia Rahimi.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Cologne prosecutors have charged the owner of a used car export company, Markus Engels, 50, with breaching sanctions",
+  "rationale": "The article discusses sanctions evasion, but the accused individual is Markus Engels, whereas the bank customer is Nadia Rahimi."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 430,
+ "output_tokens": 74,
+ "reasoning_tokens": null,
+ "total_tokens": 504,
+ "latency_s": 0.633,
+ "timestamp": "2026-12-17T22:55:23.096039+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

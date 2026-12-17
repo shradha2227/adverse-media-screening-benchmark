@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-018",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NO_MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"Singaporean commodities trader Raymond Cheng, 48-year-old broker, indicted over illegal dual-use export scheme and sanctions evasion.\",\n  \"rationale\": \"The news article discusses an indictment of Raymond Cheng, a Singaporean commodities trader, which completely differs in name, nationality, and occupation from the bank customer Haruto Nishimura, a Japanese software developer.\"\n}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Singaporean commodities trader Raymond Cheng, 48-year-old broker, indicted over illegal dual-use export scheme and sanctions evasion.",
+  "rationale": "The news article discusses an indictment of Raymond Cheng, a Singaporean commodities trader, which completely differs in name, nationality, and occupation from the bank customer Haruto Nishimura, a Japanese software developer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 104,
+ "reasoning_tokens": null,
+ "total_tokens": 545,
+ "latency_s": 0.883,
+ "timestamp": "2026-12-17T22:46:07.507181+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

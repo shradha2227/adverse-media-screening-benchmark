@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-118",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"The article names Lucía Ferrandis Mol, 52, owner of Ferrandis Hábitat, a Valencia property developer, and accuses her of money laundering.\",\"rationale\":\"The article directly accuses the customer of financial crime, matching her identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "The article names Lucía Ferrandis Mol, 52, owner of Ferrandis Hábitat, a Valencia property developer, and accuses her of money laundering.",
+  "rationale": "The article directly accuses the customer of financial crime, matching her identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 532,
+ "output_tokens": 174,
+ "reasoning_tokens": 96,
+ "total_tokens": 706,
+ "latency_s": 0.603,
+ "timestamp": "2026-12-17T22:38:40.532190+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Check validity. Provide decision: The article is about Lucía Ferrandis Mol, a property developer, 52, owner of Ferrandis Hábitat. The article accuses her of money laundering. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.95. Evidence: name, age, occupation, employer. Rationale: article accuses her of money laundering. Provide JSON. Ensure compact formatting."
+}

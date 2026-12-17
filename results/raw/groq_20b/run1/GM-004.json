@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-004",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Leong Kah Seng, 45-year-old senior investment consultant at Apex Crest Capital, charged with securities fraud\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, employer, and accuses him of securities fraud.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Leong Kah Seng, 45-year-old senior investment consultant at Apex Crest Capital, charged with securities fraud",
+  "rationale": "The article directly identifies the customer by name, age, occupation, employer, and accuses him of securities fraud."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 542,
+ "output_tokens": 434,
+ "reasoning_tokens": 362,
+ "total_tokens": 976,
+ "latency_s": 0.696,
+ "timestamp": "2026-12-17T22:29:58.984500+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Leong Kah Seng, DOB 1981-01-28, Singaporean, city Singapore, occupation Senior Investment Consultant, employer Apex Crest Capital.\n\nArticle: \"Apex Crest Consultant Charged Over Multi-Million Securities Fraud\". Body: \"The Commercial Affairs Department in Singapore has charged Leong Kah Seng, a 45-year-old senior investment consultant at Apex Crest Capital, with thirty counts of securities fraud and forgery. Investigators allege that Leong orchestrated a sophisticated fraudulent investment scheme that defrauded private wealth clients out of twenty-four million dollars. Between 2021 and 2025, Leong allegedly fabricated performance statements, misled victims into funding fictitious green bond portfolios, and diverted client deposits into personal accounts. Company executives alerted authorities after an internal audit revealed fabricated transaction receipts. If convicted of the fraudulent charges, Leong faces a lengthy prison sentence and substantial financial restitution penalties under statutory regulations.\"\n\nWe need to decide: article is about this customer and accuses them of financial crime. Yes. So decision: MATCH. Confidence high. Provide evidence: name, age, occupation, employer. Rationale: article matches profile and accuses them of fraud.\n\nConfidence: maybe 0.99. Provide JSON.\n\nLet's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Leong Kah Seng, 45-year-old senior investment consultant at Apex Crest Capital, charged with securities fraud\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, employer, and accuses him of securities fraud.\"}\n\nCheck JSON: keys are strings. All good. Ensure no trailing commas. Provide exactly that."
+}

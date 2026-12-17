@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-011",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to \\\"T.C. Mutambara\\\", a 35‑year‑old chief mining engineer for Zimbazi Mineral Resources, matching the name, age, occupation and employer of Tariro Chiedza Mutambara, and accuses him of sanctions evasion and illegal gold exports.\",\"rationale\":\"The article directly identifies the customer and alleges financial wrongdoing, meeting the criteria for adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to \"T.C. Mutambara\", a 35‑year‑old chief mining engineer for Zimbazi Mineral Resources, matching the name, age, occupation and employer of Tariro Chiedza Mutambara, and accuses him of sanctions evasion and illegal gold exports.",
+  "rationale": "The article directly identifies the customer and alleges financial wrongdoing, meeting the criteria for adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 549,
+ "output_tokens": 278,
+ "reasoning_tokens": 174,
+ "total_tokens": 827,
+ "latency_s": 0.757,
+ "timestamp": "2026-12-17T22:27:44.672167+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Tariro Chiedza Mutambara, born 1989-08-05, age 35 in 2024-11-18? Let's calculate: Born 1989-08-05, by 2024-11-18, age 35. Yes. Occupation: Chief Mining Engineer. Employer: Zimbazi Mineral Resources. Article: \"T.C. Mutambara\" identified as chief mining engineer for Zimbazi Mineral Resources, 35-year-old. So matches. Article accuses them of sanctions evasion and illegal mineral export schemes. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses them. Provide JSON."
+}

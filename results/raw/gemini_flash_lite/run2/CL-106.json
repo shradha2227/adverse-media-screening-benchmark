@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-106",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Zbigniew Pawlak, 49, fuel company owner\", \"rationale\": \"The news article discusses a fuel company owner named Zbigniew Pawlak who was charged with VAT fraud, which does not match the customer profile of Agnieszka Wrona, a university lecturer born in 1975.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Zbigniew Pawlak, 49, fuel company owner",
+  "rationale": "The news article discusses a fuel company owner named Zbigniew Pawlak who was charged with VAT fraud, which does not match the customer profile of Agnieszka Wrona, a university lecturer born in 1975."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 437,
+ "output_tokens": 85,
+ "reasoning_tokens": null,
+ "total_tokens": 522,
+ "latency_s": 0.514,
+ "timestamp": "2026-12-17T22:50:21.682707+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

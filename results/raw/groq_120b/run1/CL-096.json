@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-096",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Youssef Bennani-Rami, a 55‑year‑old real estate promoter convicted of money laundering, with no mention of Fatima Zahra Idrissi or any matching personal details.\",\"rationale\":\"Since the subject of the article does not match the customer's name, age, occupation, or employer, it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Youssef Bennani-Rami, a 55‑year‑old real estate promoter convicted of money laundering, with no mention of Fatima Zahra Idrissi or any matching personal details.",
+  "rationale": "Since the subject of the article does not match the customer's name, age, occupation, or employer, it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 233,
+ "reasoning_tokens": 136,
+ "total_tokens": 752,
+ "latency_s": 0.657,
+ "timestamp": "2026-12-17T22:29:01.624686+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Fatima Zahra Idrissi, born 1977-08-14, Moroccan, Casablanca, pharmacist, employer Pharmacie Anfa Centre.\n\nArticle: about Youssef Bennani-Rami, 55, real estate promoter, convicted for money laundering. No mention of Fatima. So not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Youssef Bennani-Rami, not Fatima.\n\nRationale: No matching identifiers.\n\nReturn JSON."
+}

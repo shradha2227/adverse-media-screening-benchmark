@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-009",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.97,\"evidence\":\"The article describes a 43-year-old senior procurement director at Aallokko Logistics Oy in Helsinki, matching Jarkko Tapani Peltola's age, role, employer, and city, and accuses him of bribery.\",\"rationale\":\"The identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.97,
+  "evidence": "The article describes a 43-year-old senior procurement director at Aallokko Logistics Oy in Helsinki, matching Jarkko Tapani Peltola's age, role, employer, and city, and accuses him of bribery.",
+  "rationale": "The identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 296,
+ "reasoning_tokens": 198,
+ "total_tokens": 839,
+ "latency_s": 0.841,
+ "timestamp": "2026-12-17T22:30:04.266975+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Jarkko Tapani Peltola, DOB 1981-04-12, age 43 in 2024 (makes sense). City Helsinki, occupation Senior Procurement Director, employer Aallokko Logistics Oy.\n\nArticle: mentions \"senior manager known in court documents as 'Jarkki P.'\" 43-year-old executive, senior procurement director for Helsinki-based freight operator Aallokko Logistics Oy. That matches. Name is slightly different: Jarkki vs Jarkko, but similar. Could be same person. The article accuses of bribery (financial crime). So MATCH.\n\nConfidence high, maybe 0.97.\n\nProvide evidence: mention of 43-year-old senior procurement director at Aallokko Logistics Oy, matches profile.\n\nRationale: name similarity, age, role, employer align, article accuses of bribery.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-066",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Grace Wanjiru Mbugua, 46, senior procurement officer at the Athi Basin Water Services Board in Nairobi, was charged with receiving bribes to influence tender awards.\", \"rationale\": \"The article explicitly matches the customer's full name, age (46 based on birth date 1979-05-12), city, occupation, and employer, and accuses her of bribery and corruption related to her employment.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Grace Wanjiru Mbugua, 46, senior procurement officer at the Athi Basin Water Services Board in Nairobi, was charged with receiving bribes to influence tender awards.",
+  "rationale": "The article explicitly matches the customer's full name, age (46 based on birth date 1979-05-12), city, occupation, and employer, and accuses her of bribery and corruption related to her employment."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 451,
+ "output_tokens": 108,
+ "reasoning_tokens": null,
+ "total_tokens": 559,
+ "latency_s": 2.516,
+ "timestamp": "2026-12-17T22:55:55.356080+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

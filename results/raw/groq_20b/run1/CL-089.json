@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-089",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Nikolaos Georgiou, 63, a shipowner with a family company in Piraeus, whereas the customer profile is a 1990-born hotel chef working at Acropolis View Hotel in Athens.\",\"rationale\":\"The name matches but age, occupation, and employer differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Nikolaos Georgiou, 63, a shipowner with a family company in Piraeus, whereas the customer profile is a 1990-born hotel chef working at Acropolis View Hotel in Athens.",
+  "rationale": "The name matches but age, occupation, and employer differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 282,
+ "reasoning_tokens": 188,
+ "total_tokens": 798,
+ "latency_s": 0.57,
+ "timestamp": "2026-12-17T22:32:56.092691+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Nikolaos Georgiou, born 1990-03-03, Greek, Athens, hotel chef, employer Acropolis View Hotel.\n\nArticle: \"Athens shipowner charged in sanctions oil transfers\" - mentions Greek authorities charged Athens shipowner Nikolaos Georgiou, 63, with helping a sanctioned country export oil. So the name matches but age 63 vs 1990 birth year would be 36 in 2026. So mismatch. Also occupation: shipowner, not hotel chef. Employer: family company in Piraeus, not Acropolis View Hotel. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.99. Evidence: name matches but age, occupation, employer mismatch. Rationale: The article refers to a different Nikolaos Georgiou, not the hotel chef.\n\nReturn JSON."
+}

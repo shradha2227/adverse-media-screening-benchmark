@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-097",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article names Priya Sharma, 38, a Delhi travel agent with a DOB of 21 November 1986, whereas the customer profile is Priya Sharma born 9 March 1987, a software tester in Bengaluru employed by Nandi Hills Technologies Pvt Ltd.\",\"rationale\":\"The DOB, occupation, city, and employer differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article names Priya Sharma, 38, a Delhi travel agent with a DOB of 21 November 1986, whereas the customer profile is Priya Sharma born 9 March 1987, a software tester in Bengaluru employed by Nandi Hills Technologies Pvt Ltd.",
+  "rationale": "The DOB, occupation, city, and employer differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 326,
+ "reasoning_tokens": 223,
+ "total_tokens": 855,
+ "latency_s": 0.603,
+ "timestamp": "2026-12-17T22:33:51.961756+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Priya Sharma, born 1987-03-09, Indian, Bengaluru, software tester, employer Nandi Hills Technologies Pvt Ltd.\n\nArticle: Delhi travel agent arrested, name Priya Sharma, 38, runs travel agency in Karol Bagh, Delhi. Arrest memo lists DOB 21 Nov 1986. So DOB mismatch: 1986 vs 1987. Age 38 vs 38? 2025-07-08, if born 1986-11-21, age would be 38 (turn 39 in Nov). If born 1987-03-09, age would be 38 (turn 38 in March). So age matches. But occupation and employer differ: travel agency vs software tester. City: Delhi vs Bengaluru. So likely not the same person. So NO_MATCH. Confidence high, maybe 0.95. Evidence: name same but DOB, occupation, city, employer differ. Rationale: mismatch in key details. So JSON."
+}

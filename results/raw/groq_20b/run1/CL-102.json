@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-102",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.9,\"evidence\":\"Name matches but birth date (5 Jan 1992 vs 17 Feb 1992), city (Buenos Aires vs Rosario), occupation (currency exchanger vs physical education teacher) and employer differ.\",\"rationale\":\"The article describes a different individual with the same name but inconsistent identifying details.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.9,
+  "evidence": "Name matches but birth date (5 Jan 1992 vs 17 Feb 1992), city (Buenos Aires vs Rosario), occupation (currency exchanger vs physical education teacher) and employer differ.",
+  "rationale": "The article describes a different individual with the same name but inconsistent identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 313,
+ "reasoning_tokens": 231,
+ "total_tokens": 836,
+ "latency_s": 0.504,
+ "timestamp": "2026-12-17T22:32:25.991430+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer profile: Lucas Ferreyra, born 1992-02-17, Argentine, city Rosario, occupation physical education teacher, employer Colegio San Martín de Rosario.\n\nArticle: Lucas Ferreyra, 34, born on 5 January 1992, runs an informal currency exchange in Buenos Aires. Born 5 Jan 1992 vs profile says 17 Feb 1992. Age 34 matches 2026-03-17? 1992-01-05 would be 34. Profile says 1992-02-17, also 34. So age matches. But birth date differs by about 1 month. City: article says Buenos Aires, profile says Rosario. Occupation: article says runs informal currency exchange, previously bank cashier. Profile says physical education teacher. Employer: article says informal currency exchange, not employer. So details differ. So likely not the same person. So NO_MATCH. Confidence maybe 0.9. Evidence: name matches, but birth date, city, occupation differ. Rationale: mismatch in key details."
+}

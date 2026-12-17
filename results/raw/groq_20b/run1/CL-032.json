@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-032",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Samuel Adeyemi-Clarke, 30, an architect at Avonmouth Studio Architects, winning a public vote for a community centre design in Bristol.\",\"rationale\":\"The piece is a positive profile of the architect’s work and contains no allegations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Samuel Adeyemi-Clarke, 30, an architect at Avonmouth Studio Architects, winning a public vote for a community centre design in Bristol.",
+  "rationale": "The piece is a positive profile of the architect’s work and contains no allegations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 521,
+ "output_tokens": 173,
+ "reasoning_tokens": 92,
+ "total_tokens": 694,
+ "latency_s": 0.314,
+ "timestamp": "2026-12-17T22:36:35.203598+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Samuel Adeyemi-Clarke, a 30-year-old architect from Avonmouth Studio Architects, winning a public vote for a community centre design. No accusations of financial crime. So it's NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer match. Rationale: article is positive, no wrongdoing. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-037",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Gregory Tallis, a 52‑year‑old medical billing company owner in Colorado Springs, with no reference to Emily Carter‑Shaw or any of her identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Gregory Tallis, a 52‑year‑old medical billing company owner in Colorado Springs, with no reference to Emily Carter‑Shaw or any of her identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 511,
+ "output_tokens": 184,
+ "reasoning_tokens": 99,
+ "total_tokens": 695,
+ "latency_s": 0.293,
+ "timestamp": "2026-12-17T22:34:11.364034+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Emily Carter-Shaw, born 1993-02-12, American, Denver, nurse, employer Front Range Community Hospital.\n\nArticle: about Gregory Tallis, 52, owner of medical billing company in Colorado Springs. No mention of Emily Carter-Shaw. So NO_MATCH. Confidence high. Evidence: article mentions Gregory Tallis, not Emily. Rationale: no matching details. Provide JSON."
+}

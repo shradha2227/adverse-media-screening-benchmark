@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-076",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NO_MATCH\",\n  \"confidence\": 0.95,\n  \"evidence\": \"The article describes Carlos Pinheiro, a 45-year-old restaurateur living and born in Faro, whereas the customer profile describes Carlos Pinheiro, a bank teller living in Porto.\",\n  \"rationale\": \"Although the name and age match, the occupation, employer, and city of residence differ significantly, indicating this is a different individual.\"\n}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Carlos Pinheiro, a 45-year-old restaurateur living and born in Faro, whereas the customer profile describes Carlos Pinheiro, a bank teller living in Porto.",
+  "rationale": "Although the name and age match, the occupation, employer, and city of residence differ significantly, indicating this is a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 444,
+ "output_tokens": 102,
+ "reasoning_tokens": null,
+ "total_tokens": 546,
+ "latency_s": 0.796,
+ "timestamp": "2026-12-17T22:09:28.491933+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

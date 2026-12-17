@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-020",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article discusses a 32-year-old nightlife entrepreneur from Cali, operating Grupo Sonero Cali, whereas the customer profile is a 49-year-old network architect from Bogotá working at Andina Telecomunicaciones.\", \"rationale\": \"Although the names match, the age, city of residence, occupation, and employer differ significantly, indicating that the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article discusses a 32-year-old nightlife entrepreneur from Cali, operating Grupo Sonero Cali, whereas the customer profile is a 49-year-old network architect from Bogotá working at Andina Telecomunicaciones.",
+  "rationale": "Although the names match, the age, city of residence, occupation, and employer differ significantly, indicating that the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 461,
+ "output_tokens": 101,
+ "reasoning_tokens": null,
+ "total_tokens": 562,
+ "latency_s": 0.758,
+ "timestamp": "2026-12-17T22:43:07.418042+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

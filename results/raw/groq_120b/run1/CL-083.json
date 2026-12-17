@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-083",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.85,\"evidence\":\"The article refers to Fatma Yıldız, a 41‑year‑old hotel general manager in Antalya with a listed birthdate of 15 June 1983, whereas the customer is a 41‑year‑old textile designer from Bursa born on 2 December 1983 and works for Uludağ Tekstil A.Ş.\",\"rationale\":\"Differences in occupation, city, employer, and the exact date of birth indicate the person in the article is not the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.85,
+  "evidence": "The article refers to Fatma Yıldız, a 41‑year‑old hotel general manager in Antalya with a listed birthdate of 15 June 1983, whereas the customer is a 41‑year‑old textile designer from Bursa born on 2 December 1983 and works for Uludağ Tekstil A.Ş.",
+  "rationale": "Differences in occupation, city, employer, and the exact date of birth indicate the person in the article is not the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 525,
+ "output_tokens": 400,
+ "reasoning_tokens": 273,
+ "total_tokens": 925,
+ "latency_s": 1.251,
+ "timestamp": "2026-12-17T22:36:08.679773+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Fatma Yıldız, DOB 1983-12-02, city Bursa, occupation textile designer, employer Uludağ Tekstil A.Ş.\n\nArticle: Fatma Yıldız, 41, general manager of a large resort hotel in Antalya's Lara district, detained for money laundering. DOB listed as 15 June 1983. So same name, same year of birth (1983) but different month and day. Age 41 matches 2025-04-29 (born 1983 => age 41). Customer age would be 41 (born Dec 2 1983) also 41 in April 2025 (still 41). So age matches. However occupation differs: textile designer vs hotel manager. City differs: Bursa vs Antalya. Employer differs. So likely not same person. Could be different person with same name. Need to compare identifying details: name same, DOB year same but month/day differ. That is a mismatch. So decision: NO_MATCH. Confidence moderate-high maybe 0.85.\n\nEvidence: name same, but DOB mismatch, occupation mismatch, location mismatch.\n\nRationale: The article describes a hotel manager in Antalya, not a textile designer in Bursa; DOB differs; thus not the same customer.\n\nReturn JSON."
+}

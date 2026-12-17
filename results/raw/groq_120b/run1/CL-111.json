@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-111",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Carlos Ibarra Rojas, a 59‑year‑old procurement director of Cordillera Cobre Andina in Santiago, and accuses him of bribery related to procurement contracts.\",\"rationale\":\"The identified details match the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Carlos Ibarra Rojas, a 59‑year‑old procurement director of Cordillera Cobre Andina in Santiago, and accuses him of bribery related to procurement contracts.",
+  "rationale": "The identified details match the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 207,
+ "reasoning_tokens": 118,
+ "total_tokens": 740,
+ "latency_s": 0.892,
+ "timestamp": "2026-12-17T22:31:31.477057+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Carlos Ibarra Rojas, matches name, age 59 (born 1964 => in 2024 age 60? Actually 2024-1964 = 60, but article says 59, close enough). City Santiago, occupation procurement director, employer Cordillera Cobre Andina. Accused of bribery (financial crime). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, position, employer, bribery charges. Rationale: matches profile and accusations. Provide JSON."
+}

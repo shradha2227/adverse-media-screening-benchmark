@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-039",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1, \"evidence\": \"Omar Haddadi, 50, run by Sfax Golden Olive, cleared to resume shipments after customs review; authorities said no irregularities were found at Haddadi's company.\", \"rationale\": \"The article is about the customer and mentions a customs review regarding mislabelled oil in the sector, but explicitly states that no irregularities were found at his company and he was cleared to resume shipments, meaning he is not accused of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1,
+  "evidence": "Omar Haddadi, 50, run by Sfax Golden Olive, cleared to resume shipments after customs review; authorities said no irregularities were found at Haddadi's company.",
+  "rationale": "The article is about the customer and mentions a customs review regarding mislabelled oil in the sector, but explicitly states that no irregularities were found at his company and he was cleared to resume shipments, meaning he is not accused of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 440,
+ "output_tokens": 109,
+ "reasoning_tokens": null,
+ "total_tokens": 549,
+ "latency_s": 0.719,
+ "timestamp": "2026-12-17T22:28:03.035453+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

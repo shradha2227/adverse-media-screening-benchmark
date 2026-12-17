@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-086",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Erik Lundgren, 35, an IT consultant\", \"rationale\": \"Although the name Erik Lundgren matches, the article describes a 35-year-old IT consultant in Gothenburg, whereas the customer is a ship captain born in 1966 (making him 58 years old in 2024). Therefore, this is a different individual with the same name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Erik Lundgren, 35, an IT consultant",
+  "rationale": "Although the name Erik Lundgren matches, the article describes a 35-year-old IT consultant in Gothenburg, whereas the customer is a ship captain born in 1966 (making him 58 years old in 2024). Therefore, this is a different individual with the same name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 434,
+ "output_tokens": 103,
+ "reasoning_tokens": null,
+ "total_tokens": 537,
+ "latency_s": 5.428,
+ "timestamp": "2026-12-17T22:28:15.529608+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-074",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, is placed on a sanctions list for allegedly moving money on behalf of a designated armed group, with assets frozen and banks told to cut ties.\",\"rationale\":\"The article directly accuses the customer of financial crime (sanctions evasion) and matches all identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, is placed on a sanctions list for allegedly moving money on behalf of a designated armed group, with assets frozen and banks told to cut ties.",
+  "rationale": "The article directly accuses the customer of financial crime (sanctions evasion) and matches all identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 525,
+ "output_tokens": 208,
+ "reasoning_tokens": 114,
+ "total_tokens": 733,
+ "latency_s": 0.344,
+ "timestamp": "2026-12-17T22:39:28.531093+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. The article is about Rania Haddad, matches name, age 49 (born 1976, 2025-10-28 age 49). Occupation: owner of Haddad Exchange Bureau. The article accuses her of moving funds for a designated armed group, sanctions. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, sanctions. Rationale: article accuses her of financial crime. Provide JSON. Ensure compact JSON."
+}

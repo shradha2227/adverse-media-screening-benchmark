@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-048",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 0.95, \"evidence\": \"M. L. Tan, aged 40, sole director of Kelana Bullion Trading in Kuala Lumpur, arrested over a gold investment scam involving 90 million ringgit.\", \"rationale\": \"The article describes the sole director of Kelana Bullion Trading, whose initials (M. L. Tan), age (40 in 2026 matches DOB 1986-02-11), location (Kuala Lumpur), and employer match the customer profile, and accuses her of financial crime (fraud/scam).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "M. L. Tan, aged 40, sole director of Kelana Bullion Trading in Kuala Lumpur, arrested over a gold investment scam involving 90 million ringgit.",
+  "rationale": "The article describes the sole director of Kelana Bullion Trading, whose initials (M. L. Tan), age (40 in 2026 matches DOB 1986-02-11), location (Kuala Lumpur), and employer match the customer profile, and accuses her of financial crime (fraud/scam)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 444,
+ "output_tokens": 133,
+ "reasoning_tokens": null,
+ "total_tokens": 577,
+ "latency_s": 1.012,
+ "timestamp": "2026-12-17T22:37:40.752422+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

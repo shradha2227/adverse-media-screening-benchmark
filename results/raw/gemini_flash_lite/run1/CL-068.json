@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-068",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Joseph Mensah-Bonsu, 54, chief executive of Accra-based Ashanti Lumen Gold, charged with laundering proceeds of illegal mining\", \"rationale\": \"The article explicitly names the bank customer, matching his name, age, city, and employer, and accuses him of financial crime (money laundering via illegal gold exports).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Joseph Mensah-Bonsu, 54, chief executive of Accra-based Ashanti Lumen Gold, charged with laundering proceeds of illegal mining",
+  "rationale": "The article explicitly names the bank customer, matching his name, age, city, and employer, and accuses him of financial crime (money laundering via illegal gold exports)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 449,
+ "output_tokens": 85,
+ "reasoning_tokens": null,
+ "total_tokens": 534,
+ "latency_s": 1.444,
+ "timestamp": "2026-12-17T22:31:00.703542+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

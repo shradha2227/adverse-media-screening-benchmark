@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-030",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Ebenezer Quaye, 54, timber exporter in Takoradi\", \"rationale\": \"The article accuses a timber exporter named Ebenezer Quaye of bribery, whereas the bank customer is Kofi Boateng, a secondary school headmaster. Therefore, the person accused in the article is not the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Ebenezer Quaye, 54, timber exporter in Takoradi",
+  "rationale": "The article accuses a timber exporter named Ebenezer Quaye of bribery, whereas the bank customer is Kofi Boateng, a secondary school headmaster. Therefore, the person accused in the article is not the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 434,
+ "output_tokens": 84,
+ "reasoning_tokens": null,
+ "total_tokens": 518,
+ "latency_s": 0.554,
+ "timestamp": "2026-12-17T23:02:23.460213+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

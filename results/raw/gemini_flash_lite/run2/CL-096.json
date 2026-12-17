@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-096",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Real estate promoter Youssef Bennani-Rami, 55, sentenced for laundering money.\", \"rationale\": \"The article discusses Youssef Bennani-Rami, a real estate promoter, who has no relation to the customer Fatima Zahra Idrissi, a pharmacist.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Real estate promoter Youssef Bennani-Rami, 55, sentenced for laundering money.",
+  "rationale": "The article discusses Youssef Bennani-Rami, a real estate promoter, who has no relation to the customer Fatima Zahra Idrissi, a pharmacist."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 439,
+ "output_tokens": 81,
+ "reasoning_tokens": null,
+ "total_tokens": 520,
+ "latency_s": 0.535,
+ "timestamp": "2026-12-17T22:44:42.110803+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

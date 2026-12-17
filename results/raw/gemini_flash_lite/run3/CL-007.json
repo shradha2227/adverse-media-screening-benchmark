@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-007",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara\", \"rationale\": \"While the article accuses someone with the exact same name of money laundering, the age (33 years old in 2025 implies a birth year around 1991) and occupation (municipal councillor) do not match the customer profile (born in 1966, hardware store owner). Therefore, this is a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara",
+  "rationale": "While the article accuses someone with the exact same name of money laundering, the age (33 years old in 2025 implies a birth year around 1991) and occupation (municipal councillor) do not match the customer profile (born in 1966, hardware store owner). Therefore, this is a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 428,
+ "output_tokens": 115,
+ "reasoning_tokens": null,
+ "total_tokens": 543,
+ "latency_s": 0.835,
+ "timestamp": "2026-12-17T23:07:14.056171+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

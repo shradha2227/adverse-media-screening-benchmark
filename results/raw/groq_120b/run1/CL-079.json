@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-079",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Jens Hartmann as born on 2 September 1980, a car dealer living in Dresden, whereas the customer profile lists Jens Hartmann born on 19 July 1980, residing in Cologne and working as a logistics coordinator for Rheinfracht Spedition GmbH.\",\"rationale\":\"The mismatched date of birth, city of residence, occupation, and employer indicate the article refers to a different individual despite the identical name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Jens Hartmann as born on 2 September 1980, a car dealer living in Dresden, whereas the customer profile lists Jens Hartmann born on 19 July 1980, residing in Cologne and working as a logistics coordinator for Rheinfracht Spedition GmbH.",
+  "rationale": "The mismatched date of birth, city of residence, occupation, and employer indicate the article refers to a different individual despite the identical name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 527,
+ "output_tokens": 288,
+ "reasoning_tokens": 174,
+ "total_tokens": 815,
+ "latency_s": 1.004,
+ "timestamp": "2026-12-17T22:36:28.197638+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Jens Hartmann, DOB 1980-07-19, city Cologne, occupation logistics coordinator, employer Rheinfracht Spedition GmbH.\n\nArticle: Jens Hartmann, 44, born 2 September 1980, owns used car dealership in Dresden, lives in Dresden all his life, charged with VAT fraud.\n\nDifferences: DOB mismatch (July 19 vs Sep 2). City mismatch (Cologne vs Dresden). Occupation mismatch (logistics coordinator vs car dealer). Employer mismatch. Name same but other details differ. Likely not same person. So decision NO_MATCH. Confidence high, maybe 0.95. Evidence: mismatched DOB, city, occupation, employer. Rationale: despite same name, other identifying details differ, indicating different individual.\n\nReturn JSON."
+}

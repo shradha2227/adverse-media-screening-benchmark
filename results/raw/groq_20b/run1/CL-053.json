@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-053",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Gareth Pryce-Evans, 69, retired Cardiff teacher, former Cathays High School history teacher, victim of a fake cryptocurrency investment scheme\",\"rationale\":\"The article discusses the customer as a victim of fraud, not accusing him of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Gareth Pryce-Evans, 69, retired Cardiff teacher, former Cathays High School history teacher, victim of a fake cryptocurrency investment scheme",
+  "rationale": "The article discusses the customer as a victim of fraud, not accusing him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 531,
+ "output_tokens": 274,
+ "reasoning_tokens": 196,
+ "total_tokens": 805,
+ "latency_s": 0.459,
+ "timestamp": "2026-12-17T22:35:20.011851+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about a retired teacher who lost savings to investment scam. The customer profile: Gareth Pryce-Evans, born 1955-01-19, British, Cardiff, retired teacher, retired from Cathays High School. The article: \"Gareth Pryce-Evans, 69, a retired Cardiff teacher, has spoken publicly about losing 85,000 pounds to a fake cryptocurrency investment scheme.\" He taught history at Cathays High School for thirty years. So it's the same person. The article accuses someone of financial crime (the scammers). But the customer is not accused of financial crime; he is a victim. So the correct decision is NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: name, age, occupation, city, employer. Rationale: The article is about the customer but does not accuse them of financial crime. So output JSON."
+}

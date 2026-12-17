@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-016",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Sunita Raghavan, 57, company secretary of Straits Harbour Logistics, uncovered the fraud and helped investigators by reporting her findings to the board.\", \"rationale\": \"The article is about the customer, Sunita Raghavan, but she is identified as the whistleblower who uncovered the fraud rather than the perpetrator of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Sunita Raghavan, 57, company secretary of Straits Harbour Logistics, uncovered the fraud and helped investigators by reporting her findings to the board.",
+  "rationale": "The article is about the customer, Sunita Raghavan, but she is identified as the whistleblower who uncovered the fraud rather than the perpetrator of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 443,
+ "output_tokens": 89,
+ "reasoning_tokens": null,
+ "total_tokens": 532,
+ "latency_s": 3.043,
+ "timestamp": "2026-12-17T22:51:51.219416+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

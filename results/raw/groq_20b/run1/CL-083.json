@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-083",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Fatma Yıldız as a 41‑year‑old hotel general manager in Antalya, born 15 June 1983, whereas the customer profile lists a Fatma Yıldız born 2 December 1983, a textile designer from Bursa employed by Uludağ Tekstil A.Ş.\",\"rationale\":\"The name matches but occupation, city, employer, and birth date differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Fatma Yıldız as a 41‑year‑old hotel general manager in Antalya, born 15 June 1983, whereas the customer profile lists a Fatma Yıldız born 2 December 1983, a textile designer from Bursa employed by Uludağ Tekstil A.Ş.",
+  "rationale": "The name matches but occupation, city, employer, and birth date differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 525,
+ "output_tokens": 298,
+ "reasoning_tokens": 184,
+ "total_tokens": 823,
+ "latency_s": 0.77,
+ "timestamp": "2026-12-17T22:36:09.932158+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer profile: Fatma Yıldız, born 1983-12-02, Turkish, Bursa, textile designer, employer Uludağ Tekstil A.Ş.\n\nArticle: Fatma Yıldız, 41, general manager of a large resort hotel in Antalya's Lara district, detained for money laundering. Date of birth listed as 15 June 1983. So age 41 in 2025 matches birth year 1983. But the article says she is a hotel manager, not textile designer. Also location: Antalya, not Bursa. Employer: hotel, not Uludağ Tekstil. So it's a different person with same name. So NO_MATCH. Confidence high. Evidence: name matches but other details differ. Rationale: mismatch in occupation, city, employer, DOB difference. So decision NO_MATCH. Provide JSON."
+}

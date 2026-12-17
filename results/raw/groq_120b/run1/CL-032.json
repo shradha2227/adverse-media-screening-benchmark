@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-032",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Samuel Adeyemi-Clarke, 30, architect at Avonmouth Studio Architects, winning a public vote for a community centre design; it contains no allegations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive news story about his professional achievement and does not accuse him of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Samuel Adeyemi-Clarke, 30, architect at Avonmouth Studio Architects, winning a public vote for a community centre design; it contains no allegations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive news story about his professional achievement and does not accuse him of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 521,
+ "output_tokens": 188,
+ "reasoning_tokens": 90,
+ "total_tokens": 709,
+ "latency_s": 0.954,
+ "timestamp": "2026-12-17T22:36:34.198437+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about a young architect winning a public vote, no accusations of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions name, age 30, employer, etc. No accusations.\n\nRationale: It's a positive story, no financial crime.\n\nReturn JSON."
+}

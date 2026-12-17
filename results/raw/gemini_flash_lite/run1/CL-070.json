@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-070",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Priya Venkataraman, 42, chartered accountant, partner at Venkat & Rao Associates, Chennai, arrested for allegedly running a fake input tax credit racket.\", \"rationale\": \"The article's identifying details match the customer profile exactly, and the article accuses the customer of financial crime (tax fraud/fake credit racket).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Priya Venkataraman, 42, chartered accountant, partner at Venkat & Rao Associates, Chennai, arrested for allegedly running a fake input tax credit racket.",
+  "rationale": "The article's identifying details match the customer profile exactly, and the article accuses the customer of financial crime (tax fraud/fake credit racket)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 441,
+ "output_tokens": 86,
+ "reasoning_tokens": null,
+ "total_tokens": 527,
+ "latency_s": 2.337,
+ "timestamp": "2026-12-17T22:34:54.230718+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

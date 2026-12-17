@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-050",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article is about a 58-year-old Limerick solicitor named Seán O'Connor, qualified in 1992 and running a law practice.\", \"rationale\": \"Although the name and city match, the person in the article is a solicitor accused of fraud, whereas the customer profile is a 42-year-old plumber named Sean O'Connor. These are clearly different individuals.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article is about a 58-year-old Limerick solicitor named Seán O'Connor, qualified in 1992 and running a law practice.",
+  "rationale": "Although the name and city match, the person in the article is a solicitor accused of fraud, whereas the customer profile is a 42-year-old plumber named Sean O'Connor. These are clearly different individuals."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 105,
+ "reasoning_tokens": null,
+ "total_tokens": 546,
+ "latency_s": 0.767,
+ "timestamp": "2026-12-17T22:47:28.694476+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

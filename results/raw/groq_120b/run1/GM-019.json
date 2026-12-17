@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-019",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes a 61-year-old former shipping executive named Martin Holst involved in VAT fraud, whereas the customer is a 37-year-old environmental engineer named Martin Holst living in Copenhagen and working for Nordic Wind Systems.\",\"rationale\":\"Key identifiers such as age, occupation, and employer do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes a 61-year-old former shipping executive named Martin Holst involved in VAT fraud, whereas the customer is a 37-year-old environmental engineer named Martin Holst living in Copenhagen and working for Nordic Wind Systems.",
+  "rationale": "Key identifiers such as age, occupation, and employer do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 528,
+ "output_tokens": 227,
+ "reasoning_tokens": 128,
+ "total_tokens": 755,
+ "latency_s": 0.621,
+ "timestamp": "2026-12-17T22:35:38.084540+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer profile: Martin Holst, DOB 1988-04-12, age would be 37 in 2025. City Copenhagen, occupation Environmental Engineer, employer Nordic Wind Systems.\n\nArticle: Former Shipping Executive Martin Holst Sentenced Over Carousel VAT Fraud. It says 61-year-old defendant, formerly directed maritime logistics outfit Holst Freightways, located in southern Denmark. Different occupation, age mismatch (61 vs 37). Name matches but other details differ. Likely not same person. So NO_MATCH. Confidence high maybe 0.95.\n\nProvide JSON."
+}

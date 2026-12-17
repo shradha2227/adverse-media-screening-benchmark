@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-076",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name matches but birth date (1979-04-12 vs 1979-01-30), occupation (bank teller vs restaurant owner), city (Porto vs Faro), and employer (Banco Douro Atlântico vs none) differ.\",\"rationale\":\"The article refers to a different Carlos Pinheiro, not the bank teller from Porto.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name matches but birth date (1979-04-12 vs 1979-01-30), occupation (bank teller vs restaurant owner), city (Porto vs Faro), and employer (Banco Douro Atlântico vs none) differ.",
+  "rationale": "The article refers to a different Carlos Pinheiro, not the bank teller from Porto."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 279,
+ "reasoning_tokens": 185,
+ "total_tokens": 799,
+ "latency_s": 0.957,
+ "timestamp": "2026-12-17T22:09:27.532617+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Carlos Pinheiro, born 1979-04-12, Portuguese, Porto, bank teller at Banco Douro Atlântico.\n\nArticle: Carlos Pinheiro, 45, owner of three seafood restaurants in Faro, charged with laundering drug money. Born 30 January 1979 in Faro. So name matches, but birth date differs: profile says 1979-04-12, article says 1979-01-30. Also occupation and employer differ: profile says bank teller at Banco Douro Atlântico; article says restaurant owner. City: profile Porto; article Faro. So it's a different person. So NO_MATCH. Confidence high, maybe 0.95. Evidence: name matches but other details differ. Rationale: mismatch in birth date, occupation, city, employer. So decision NO_MATCH."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-015",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Sophie Delacroix-Martin, 50, chief financial officer of Lyon-based Rhodanis Pharma, charged with accounting fraud\",\"rationale\":\"The article directly accuses the customer, Sophie Delacroix‑Martin, of financial crime (accounting fraud).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Sophie Delacroix-Martin, 50, chief financial officer of Lyon-based Rhodanis Pharma, charged with accounting fraud",
+  "rationale": "The article directly accuses the customer, Sophie Delacroix‑Martin, of financial crime (accounting fraud)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 540,
+ "output_tokens": 157,
+ "reasoning_tokens": 80,
+ "total_tokens": 697,
+ "latency_s": 0.392,
+ "timestamp": "2026-12-17T22:35:32.918059+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Check validity. Provide decision: The article is about Sophie Delacroix-Martin, CFO of Rhodanis Pharma, charged with accounting fraud. That is financial crime. So MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article accuses her of fraud. Provide JSON. Ensure compact formatting."
+}

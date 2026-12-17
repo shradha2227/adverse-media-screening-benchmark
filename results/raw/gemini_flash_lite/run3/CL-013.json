@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-013",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Masaru Ogawa, 62, president of a seafood processing company, arrested for subsidy fraud\", \"rationale\": \"The article discusses an individual named Masaru Ogawa who is a seafood company president, whereas the customer profile is Yuki Takahashi, a dairy farmer. Therefore, the article is about a different person and does not match the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Masaru Ogawa, 62, president of a seafood processing company, arrested for subsidy fraud",
+  "rationale": "The article discusses an individual named Masaru Ogawa who is a seafood company president, whereas the customer profile is Yuki Takahashi, a dairy farmer. Therefore, the article is about a different person and does not match the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 427,
+ "output_tokens": 92,
+ "reasoning_tokens": null,
+ "total_tokens": 519,
+ "latency_s": 0.715,
+ "timestamp": "2026-12-17T23:04:50.026677+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

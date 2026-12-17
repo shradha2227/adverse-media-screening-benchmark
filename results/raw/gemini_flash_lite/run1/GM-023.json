@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-023",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article describes Goran Vuković, a 58-year-old former logistics chief and shipping executive in Podgorica and Bar, Montenegro, born circa 1966.\", \"rationale\": \"Although the individual in the article shares the same name, his age (58, implying birth around 1966), occupation (shipping executive/logistics chief), and location (Montenegro) do not match the customer profile (born in 1988, civil engineer in Belgrade, Serbia). Therefore, this is a different person.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article describes Goran Vuković, a 58-year-old former logistics chief and shipping executive in Podgorica and Bar, Montenegro, born circa 1966.",
+  "rationale": "Although the individual in the article shares the same name, his age (58, implying birth around 1966), occupation (shipping executive/logistics chief), and location (Montenegro) do not match the customer profile (born in 1988, civil engineer in Belgrade, Serbia). Therefore, this is a different person."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 458,
+ "output_tokens": 136,
+ "reasoning_tokens": null,
+ "total_tokens": 594,
+ "latency_s": 0.92,
+ "timestamp": "2026-12-17T22:39:10.932946+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

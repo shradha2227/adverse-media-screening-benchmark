@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-119",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Natalia Sorokina, age 42, a relationship manager at Daugava Private Bank in Riga, and accuses her of helping launder over €200 million for offshore clients.\",\"rationale\":\"The name, age, occupation, employer, and city match the customer profile, and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Natalia Sorokina, age 42, a relationship manager at Daugava Private Bank in Riga, and accuses her of helping launder over €200 million for offshore clients.",
+  "rationale": "The name, age, occupation, employer, and city match the customer profile, and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 252,
+ "reasoning_tokens": 153,
+ "total_tokens": 781,
+ "latency_s": 0.982,
+ "timestamp": "2026-12-17T22:31:45.205844+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile matches: name Natalia Sorokina, DOB 1982-04-27, age 42 in 2025 (2025-02-11, age 42 matches). City Riga, occupation relationship manager, employer Daugava Private Bank AS. Article says \"Latvian prosecutors have charged Natalia Sorokina, 42, a relationship manager at Daugava Private Bank in Riga, with helping launder...\" This matches exactly. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, location, charges. Rationale: matches all identifiers and accusations of money laundering. Provide JSON."
+}

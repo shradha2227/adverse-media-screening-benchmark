@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-023",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Olga Ivanova, born in 1996, the founder of a Tallinn cryptocurrency service company\", \"rationale\": \"Although the article accuses an individual named Olga Ivanova of money laundering, the customer's birth year is 1954 and she is a retired pharmacist, whereas the article describes a 29-year-old cryptocurrency entrepreneur born in 1996.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Olga Ivanova, born in 1996, the founder of a Tallinn cryptocurrency service company",
+  "rationale": "Although the article accuses an individual named Olga Ivanova of money laundering, the customer's birth year is 1954 and she is a retired pharmacist, whereas the article describes a 29-year-old cryptocurrency entrepreneur born in 1996."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 420,
+ "output_tokens": 103,
+ "reasoning_tokens": null,
+ "total_tokens": 523,
+ "latency_s": 4.345,
+ "timestamp": "2026-12-17T22:54:37.953510+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

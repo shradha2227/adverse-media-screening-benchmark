@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-026",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Adaeze Nwosu, 39, a compliance officer at Meridale Trust Bank in Lagos, was arraigned on twelve counts of money laundering.\",\"rationale\":\"The article matches the customer’s name, age, occupation, employer, and location, and accuses her of financial crime, qualifying it as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Adaeze Nwosu, 39, a compliance officer at Meridale Trust Bank in Lagos, was arraigned on twelve counts of money laundering.",
+  "rationale": "The article matches the customer’s name, age, occupation, employer, and location, and accuses her of financial crime, qualifying it as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 270,
+ "reasoning_tokens": 180,
+ "total_tokens": 808,
+ "latency_s": 0.498,
+ "timestamp": "2026-12-17T22:34:47.561803+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Adaeze Nwosu, a compliance officer at Meridale Trust Bank, Lagos. The customer profile: Adaeze Nwosu, born 1985-09-23, age 39 in 2025? Let's check: 2025-07-02, born 1985-09-23, age would be 39 (turning 40 in September). So matches. The article accuses her of money laundering. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: article states \"Adaeze Nwosu, 39, was arraigned ... twelve counts of money laundering.\" Rationale: article matches name, age, occupation, employer, location, and accuses her of financial crime. So JSON."
+}

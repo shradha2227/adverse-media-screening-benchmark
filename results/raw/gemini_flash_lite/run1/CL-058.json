@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-058",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Annika Lund, 43, portfolio manager at Norrsken Asset Management, formerly Annika Bergström, charged with fraud and market abuse for front-running client orders.\", \"rationale\": \"The article describes the customer Annika Bergström (now Lund, aged 43, matching her birth date of 1981-10-30 in September 2025) working at the exact same employer and city, and she is charged with fraud, which constitutes a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Annika Lund, 43, portfolio manager at Norrsken Asset Management, formerly Annika Bergström, charged with fraud and market abuse for front-running client orders.",
+  "rationale": "The article describes the customer Annika Bergström (now Lund, aged 43, matching her birth date of 1981-10-30 in September 2025) working at the exact same employer and city, and she is charged with fraud, which constitutes a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 441,
+ "output_tokens": 125,
+ "reasoning_tokens": null,
+ "total_tokens": 566,
+ "latency_s": 0.672,
+ "timestamp": "2026-12-17T22:43:19.419975+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-018",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article refers to a Jean-Pierre Martin who is 71 years old, a retired port customs official, whereas the customer is born in 1985 (age 40 in 2025) and works as a software developer at Calanques Logiciels SAS.\",\"rationale\":\"Despite sharing the same name, the age and occupation details do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article refers to a Jean-Pierre Martin who is 71 years old, a retired port customs official, whereas the customer is born in 1985 (age 40 in 2025) and works as a software developer at Calanques Logiciels SAS.",
+  "rationale": "Despite sharing the same name, the age and occupation details do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 228,
+ "reasoning_tokens": 120,
+ "total_tokens": 747,
+ "latency_s": 0.713,
+ "timestamp": "2026-12-17T22:34:34.475843+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Jean-Pierre Martin, born 1985-01-08, age would be 40 in 2025. Occupation software developer at Calanques Logiciels SAS, lives in Marseille.\n\nArticle: about Jean-Pierre Martin, 71, retired port customs official, convicted of bribery. Different occupation, age mismatch, likely different person. So NO_MATCH. Provide confidence high, maybe 0.95. Evidence: name matches but age and occupation differ. Rationale: mismatch due to age and occupation.\n\nReturn JSON."
+}

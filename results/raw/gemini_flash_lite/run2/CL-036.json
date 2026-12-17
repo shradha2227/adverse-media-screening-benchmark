@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-036",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"MATCH\",\n  \"confidence\": 1,\n  \"evidence\": \"Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, is being investigated for allegedly bribing local officials to speed up planning permits.\",\n  \"rationale\": \"The article refers to Paco Ruiz, age 48 (born 1976), working as business development director at Bética Solar in Seville, which matches the customer profile's name, age, occupation, employer, and city, and accuses him of bribery.\"\n}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, is being investigated for allegedly bribing local officials to speed up planning permits.",
+  "rationale": "The article refers to Paco Ruiz, age 48 (born 1976), working as business development director at Bética Solar in Seville, which matches the customer profile's name, age, occupation, employer, and city, and accuses him of bribery."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 452,
+ "output_tokens": 122,
+ "reasoning_tokens": null,
+ "total_tokens": 574,
+ "latency_s": 1.253,
+ "timestamp": "2026-12-17T22:54:50.301983+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

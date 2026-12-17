@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-032",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Bristol architect Samuel Adeyemi-Clarke, 30, of Avonmouth Studio Architects, has won a public vote to design a new community centre\", \"rationale\": \"The article is about the customer and describes a positive professional achievement (winning a design competition), with no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Bristol architect Samuel Adeyemi-Clarke, 30, of Avonmouth Studio Architects, has won a public vote to design a new community centre",
+  "rationale": "The article is about the customer and describes a positive professional achievement (winning a design competition), with no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 443,
+ "output_tokens": 83,
+ "reasoning_tokens": null,
+ "total_tokens": 526,
+ "latency_s": 0.665,
+ "timestamp": "2026-12-17T23:01:15.450640+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

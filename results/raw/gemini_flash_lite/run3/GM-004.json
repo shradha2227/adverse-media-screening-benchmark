@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-004",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Leong Kah Seng, a 45-year-old senior investment consultant at Apex Crest Capital, charged with securities fraud and forgery.\", \"rationale\": \"The news article describes the exact customer profile (Leong Kah Seng, senior investment consultant at Apex Crest Capital, age 45 matching birth year 1981 in Singapore) and accuses him of financial crime (securities fraud and forgery).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Leong Kah Seng, a 45-year-old senior investment consultant at Apex Crest Capital, charged with securities fraud and forgery.",
+  "rationale": "The news article describes the exact customer profile (Leong Kah Seng, senior investment consultant at Apex Crest Capital, age 45 matching birth year 1981 in Singapore) and accuses him of financial crime (securities fraud and forgery)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 459,
+ "output_tokens": 100,
+ "reasoning_tokens": null,
+ "total_tokens": 559,
+ "latency_s": 0.767,
+ "timestamp": "2026-12-17T22:57:27.233938+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

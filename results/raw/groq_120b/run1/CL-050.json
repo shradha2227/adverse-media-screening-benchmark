@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-050",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article refers to a 58‑year‑old Limerick solicitor named Seán O'Connor, while the customer is a 42‑year‑old plumber from Limerick named Sean O'Connor; occupations and ages do not align.\",\"rationale\":\"Despite the same name and city, the differing age and profession show the article is about a different individual, so it is not a match.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article refers to a 58‑year‑old Limerick solicitor named Seán O'Connor, while the customer is a 42‑year‑old plumber from Limerick named Sean O'Connor; occupations and ages do not align.",
+  "rationale": "Despite the same name and city, the differing age and profession show the article is about a different individual, so it is not a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 279,
+ "reasoning_tokens": 172,
+ "total_tokens": 800,
+ "latency_s": 0.964,
+ "timestamp": "2026-12-17T22:33:08.324136+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Sean O'Connor, DOB 1983-08-20, age would be 42 in 2025. Occupation plumber, employer O'Connor Plumbing & Heating, city Limerick, Irish.\n\nArticle: Limerick solicitor, Seán O'Connor, 58, solicitor, not plumber. Different occupation, age mismatch (58 vs 42). Name similar but different accent and occupation. So not same person. The article accuses someone of financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nEvidence: name matches but age and occupation differ; customer is plumber, article is solicitor, age 58 vs 42.\n\nRationale: mismatch in occupation and age indicates different individual.\n\nReturn JSON."
+}

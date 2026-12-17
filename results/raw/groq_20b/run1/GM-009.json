@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-009",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 43‑year‑old senior procurement director at Aallokko Logistics Oy in Helsinki, named \\\"Jarkki P.\\\" – matching the customer’s age, occupation, employer and city, and accuses him of bribery.\",\"rationale\":\"The article directly identifies the customer and alleges financial crime, so it is adverse media that matches the profile.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 43‑year‑old senior procurement director at Aallokko Logistics Oy in Helsinki, named \"Jarkki P.\" – matching the customer’s age, occupation, employer and city, and accuses him of bribery.",
+  "rationale": "The article directly identifies the customer and alleges financial crime, so it is adverse media that matches the profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 333,
+ "reasoning_tokens": 233,
+ "total_tokens": 876,
+ "latency_s": 0.426,
+ "timestamp": "2026-12-17T22:30:05.111332+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article: \"Helsinki Logistics Executive Indicted Over Port Kickback Scheme\". The article mentions a senior manager known as \"Jarkki P.\" The suspect served as senior procurement director for Helsinki-based freight operator Aallokko Logistics Oy. The suspect is 43-year-old. The customer profile: Jarkko Tapani Peltola, born 1981-04-12, so age in 2024-10-15: 43 years old (since born 1981, in 2024 he turns 43). City: Helsinki. Occupation: Senior Procurement Director. Employer: Aallokko Logistics Oy. So the article matches the profile: same name (Jarkki P. likely Jarkko Peltola). Age matches. Employer matches. So it's a match. It's an adverse media: article accuses them of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses them of bribery. Provide JSON."
+}

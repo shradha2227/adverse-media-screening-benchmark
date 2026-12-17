@@ -43,7 +43,7 @@ import time
 from datetime import datetime, timedelta, timezone
 
 from common import (ROOT, BillingError, DailyQuotaError, classify_error, load_config, load_env,
-                    require_key, retry_after_seconds)
+                    redact, require_key, retry_after_seconds)
 from prompt import LABELS, PROMPT_VERSION, build_prompt
 
 SEED = 42
@@ -118,8 +118,12 @@ def parse_reply(text):
 class Budget:
     """Tracks one model's calls and tokens; reads past calls from its log so budgets survive restarts."""
 
-    def __init__(self, model_key, limits):
-        self.limits = limits
+    def __init__(self, model_key, limits, margin=1.0):
+        # margin > 1 paces below the provider's per-minute limits (config: pacing_safety_margin)
+        self.limits = dict(limits)
+        for k in ("requests_per_minute", "tokens_per_minute"):
+            if self.limits.get(k):
+                self.limits[k] = self.limits[k] / margin
         self.log_path = RAW / model_key / "calls_log.jsonl"
         self.events = []  # (time, tokens)
         if self.log_path.exists():
@@ -137,8 +141,9 @@ class Budget:
         return [(t, k) for t, k in self.events if (now - t).total_seconds() < seconds]
 
     def typical_tokens(self):
-        used = [k for _, k in self.events if k]
-        return statistics.median(used[-20:]) if used else DEFAULT_TOKENS_PER_CALL
+        """Tokens to plan for on the next call: the 90th percentile of the last 20 calls (a heavy call)."""
+        used = sorted(k for _, k in self.events[-20:] if k)
+        return used[int(0.9 * (len(used) - 1))] if used else DEFAULT_TOKENS_PER_CALL
 
     def calls_today(self):
         return len(self._window(86400))
@@ -230,6 +235,7 @@ def call_with_retries(model_key, provider, client, types, model_id, prompt, gen,
                    else call_gemini(client, types, model_id, prompt, gen))
         except Exception as exc:
             status, msg, headers = error_info(exc)
+            msg = redact(msg)  # no org/project IDs, emails or keys in logs or on screen
             budget.record({"timestamp": stamp, "ok": False, "status": status, "error": msg[:300]})
             kind = classify_error(status, msg)
             if status is None and any(w in type(exc).__name__ for w in ("Connection", "Timeout")):
@@ -268,7 +274,7 @@ def projection(cfg, model_keys, runs, cases, budgets):
     print("\nProjection for the requested work (cached answers are not repeated):")
     print(f"  {'model':<18}{'done':>6}{'to do':>7}{'RPD':>6}{'used 24h':>9}{'days':>6}  per-call time basis")
     for m in model_keys:
-        lim = cfg["rate_limits"][m]
+        lim = budgets[m].limits  # per-minute limits already reduced by any pacing_safety_margin
         exp = expected_settings(cfg, m)
         todo = sum(1 for r in runs for c in cases if not check_cached(cache_path(m, r, c["case_id"]), exp))
         done = len(runs) * len(cases) - todo
@@ -330,7 +336,8 @@ def main():
             raise SystemExit(f"unknown case_ids: {sorted(missing)}")
     elif args.limit:
         cases = cases[:args.limit]
-    budgets = {m: Budget(m, cfg["rate_limits"][m]) for m in model_keys}
+    margins = cfg.get("pacing_safety_margin") or {}
+    budgets = {m: Budget(m, cfg["rate_limits"][m], margins.get(m, 1.0)) for m in model_keys}
 
     print(f"Models: {', '.join(f'{m} ({cfg['models'][m]['model_id']})' for m in model_keys)}")
     print(f"Runs: {runs}   Cases: {len(cases)}   temperature {gen['temperature']}, max_tokens {gen['max_tokens']}, "

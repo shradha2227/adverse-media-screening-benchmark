@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-022",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article describes Prakash Shenoy as a 27-year-old civil works contractor and managing partner at Shenoy Earthmovers in Lucknow, whereas the customer profile is an Indian Software Solutions Architect born in 1982 (making him 42 years old) living in Bengaluru and employed by Vantara Cloud Innovations.\", \"rationale\": \"Although the name matches, the age, occupation, employer, and location are completely different, indicating that this is a different individual involved in the bribery case.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article describes Prakash Shenoy as a 27-year-old civil works contractor and managing partner at Shenoy Earthmovers in Lucknow, whereas the customer profile is an Indian Software Solutions Architect born in 1982 (making him 42 years old) living in Bengaluru and employed by Vantara Cloud Innovations.",
+  "rationale": "Although the name matches, the age, occupation, employer, and location are completely different, indicating that this is a different individual involved in the bribery case."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 451,
+ "output_tokens": 124,
+ "reasoning_tokens": null,
+ "total_tokens": 575,
+ "latency_s": 0.813,
+ "timestamp": "2026-12-17T22:44:38.110080+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

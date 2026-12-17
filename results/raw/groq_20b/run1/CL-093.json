@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-093",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses construction tycoon Hüseyin Karakaya, 66, and his bribery investigation, with no reference to Zeynep Arslan or any matching personal details.\",\"rationale\":\"The subject of the article does not match the customer’s name, age, occupation, or employer, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses construction tycoon Hüseyin Karakaya, 66, and his bribery investigation, with no reference to Zeynep Arslan or any matching personal details.",
+  "rationale": "The subject of the article does not match the customer’s name, age, occupation, or employer, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 210,
+ "reasoning_tokens": 116,
+ "total_tokens": 724,
+ "latency_s": 0.331,
+ "timestamp": "2026-12-17T22:30:41.581069+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Zeynep Arslan, born 1997-06-06, Turkish, Ankara, graduate student, employer Middle Anatolia University. Article: about construction tycoon Hüseyin Karakaya, 66, detained in bribery investigation. No mention of Zeynep. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Hüseyin Karakaya, not Zeynep. Rationale: no matching name or details. Provide JSON."
+}

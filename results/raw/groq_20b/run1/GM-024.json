@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-024",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Beatriz Nogueira Ramos as a 29‑year‑old financial analyst working for Sul Forex Consultoria, whereas the customer profile lists a 1974‑born pharmacist employed by Farmácias Paulistas Ltda in São Paulo.\",\"rationale\":\"The name matches but age, occupation, employer, and location differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Beatriz Nogueira Ramos as a 29‑year‑old financial analyst working for Sul Forex Consultoria, whereas the customer profile lists a 1974‑born pharmacist employed by Farmácias Paulistas Ltda in São Paulo.",
+  "rationale": "The name matches but age, occupation, employer, and location differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 544,
+ "output_tokens": 261,
+ "reasoning_tokens": 157,
+ "total_tokens": 805,
+ "latency_s": 0.687,
+ "timestamp": "2026-12-17T22:37:19.753182+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Beatriz Nogueira Ramos, born 1974-11-03, age 50-ish in 2025. Occupation: Pharmacist, employer: Farmácias Paulistas Ltda. Article: Currency Trader Beatriz Nogueira Ramos, 29-year-old financial analyst, employer Sul Forex Consultoria. So the article refers to a different person with same name but different age, occupation, employer, city. So it's not the same person. So NO_MATCH. Confidence high. Evidence: age mismatch, occupation mismatch, employer mismatch. Rationale: The article refers to a 29-year-old financial analyst, not the pharmacist born 1974. So NO_MATCH. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-098",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article discusses Iñaki Etxeberria Soto, a 62-year-old former director of a shipyard, who was charged with paying bribes.\", \"rationale\": \"The news article concerns a completely different individual and does not mention the customer, Sofía Herrera Gil, at all.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article discusses Iñaki Etxeberria Soto, a 62-year-old former director of a shipyard, who was charged with paying bribes.",
+  "rationale": "The news article concerns a completely different individual and does not mention the customer, Sofía Herrera Gil, at all."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 443,
+ "output_tokens": 82,
+ "reasoning_tokens": null,
+ "total_tokens": 525,
+ "latency_s": 4.023,
+ "timestamp": "2026-12-17T22:53:37.918945+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

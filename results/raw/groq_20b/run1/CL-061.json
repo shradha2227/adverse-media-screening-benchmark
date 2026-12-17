@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-061",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Herbert Pfeifer-Gstrein, a hotel group founder, and contains no reference to Lukas Brunner or any of his identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Herbert Pfeifer-Gstrein, a hotel group founder, and contains no reference to Lukas Brunner or any of his identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 517,
+ "output_tokens": 190,
+ "reasoning_tokens": 113,
+ "total_tokens": 707,
+ "latency_s": 0.473,
+ "timestamp": "2026-12-17T22:30:47.724154+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Lukas Brunner, born 1995-10-10, Austrian, Innsbruck, ski instructor, employer Patscherkofel Ski School.\n\nArticle: about Herbert Pfeifer-Gstrein, 67, hotel group founder indicted for subsidy fraud. No mention of Lukas Brunner. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Herbert Pfeifer-Gstrein, not Lukas. Rationale: no matching details. Provide JSON."
+}

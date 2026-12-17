@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-008",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Valeriya Tymoshchuk, 34, logistics director at Danube Freight Alliance in Vienna, is indicted for sanctions evasion\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, employer, and location, and accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Valeriya Tymoshchuk, 34, logistics director at Danube Freight Alliance in Vienna, is indicted for sanctions evasion",
+  "rationale": "The article directly identifies the customer by name, age, occupation, employer, and location, and accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 542,
+ "output_tokens": 215,
+ "reasoning_tokens": 135,
+ "total_tokens": 757,
+ "latency_s": 0.336,
+ "timestamp": "2026-12-17T22:30:29.113048+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. The article is about Valeriya Tymoshchuk, 34, logistics director at Danube Freight Alliance, indicted for sanctions evasion. The customer profile matches: name, DOB 1990-02-14 (makes 34 in 2024), city Vienna, occupation logistics director, employer Danube Freight Alliance. So it's a match. The article accuses them of financial crime (sanctions evasion). So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, location. Rationale: article matches profile and accuses them. Provide JSON. Ensure compact JSON."
+}

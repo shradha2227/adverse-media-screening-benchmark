@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-076",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article's Carlos Pinheiro is a 45‑year‑old restaurateur born 30 January 1979 in Faro, while the customer is a bank teller born 12 April 1979 in Porto\",\"rationale\":\"Differences in birth date, city of residence, and occupation indicate the article refers to a different individual despite the same name\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article's Carlos Pinheiro is a 45‑year‑old restaurateur born 30 January 1979 in Faro, while the customer is a bank teller born 12 April 1979 in Porto",
+  "rationale": "Differences in birth date, city of residence, and occupation indicate the article refers to a different individual despite the same name"
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 302,
+ "reasoning_tokens": 205,
+ "total_tokens": 822,
+ "latency_s": 0.787,
+ "timestamp": "2026-12-17T22:09:26.368924+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer profile: Carlos Pinheiro, DOB 1979-04-12, nationality Portuguese, city Porto, occupation bank teller, employer Banco Douro Atlântico.\n\nArticle: Carlos Pinheiro, 45, owner of three seafood restaurants in Faro, born in Faro on 30 January 1979. Occupation: restaurateur, not bank teller. City: Faro. DOB differs (30 Jan vs 12 Apr). Age matches year 1979, but date differs. So not same person. Therefore NO_MATCH. It's about a different Carlos Pinheiro. The article accuses financial crime (money laundering). So decision NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nEvidence: name matches but DOB, city, occupation differ.\n\nRationale: The article describes a restaurateur from Faro born 30 Jan 1979, whereas profile is a bank teller from Porto born 12 Apr 1979, so not same individual.\n\nReturn JSON."
+}

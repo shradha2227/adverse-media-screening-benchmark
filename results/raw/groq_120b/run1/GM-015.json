@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-015",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses hedge fund founder Min-Jun Hwang, age 45, who runs Apex Digital Capital, with no mention of Sun-Woo Park, his birthdate, city, occupation, or employer.\",\"rationale\":\"The names, age, occupation, and employer in the article do not match any details of the customer profile, so the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses hedge fund founder Min-Jun Hwang, age 45, who runs Apex Digital Capital, with no mention of Sun-Woo Park, his birthdate, city, occupation, or employer.",
+  "rationale": "The names, age, occupation, and employer in the article do not match any details of the customer profile, so the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 179,
+ "reasoning_tokens": 79,
+ "total_tokens": 717,
+ "latency_s": 0.749,
+ "timestamp": "2026-12-17T22:09:20.368650+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Sun-Woo Park. Article is about Min-Jun Hwang, hedge fund chief, age 45, etc. No match to Sun-Woo Park. So decision is NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Min-Jun Hwang, not Sun-Woo Park. Rationale: no matching identifiers."
+}

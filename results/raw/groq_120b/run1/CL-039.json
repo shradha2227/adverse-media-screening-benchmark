@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-039",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.97,\"evidence\":\"The article mentions Omar Haddadi, age 50, runs Sfax Golden Olive, and states that a customs review found no irregularities, clearing the company to resume shipments.\",\"rationale\":\"The piece is about the customer but does not accuse him of fraud, money laundering, sanctions evasion, or bribery; it reports a clearance, not adverse activity.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.97,
+  "evidence": "The article mentions Omar Haddadi, age 50, runs Sfax Golden Olive, and states that a customs review found no irregularities, clearing the company to resume shipments.",
+  "rationale": "The piece is about the customer but does not accuse him of fraud, money laundering, sanctions evasion, or bribery; it reports a clearance, not adverse activity."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 522,
+ "output_tokens": 228,
+ "reasoning_tokens": 130,
+ "total_tokens": 750,
+ "latency_s": 0.543,
+ "timestamp": "2026-12-17T22:28:01.429411+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article says \"Olive oil exporter cleared to resume shipments after customs review\". It mentions the company run by Omar Haddadi, 50, resumed shipments after customs review confirmed paperwork in order. No accusations of financial crime; actually cleared. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.97.\n\nEvidence: article mentions his name, age, company, that customs review found no irregularities.\n\nRationale: article is about him but does not accuse of financial crime; it's a positive clearing.\n\nReturn JSON."
+}

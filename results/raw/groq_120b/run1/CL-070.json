@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-070",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Priya Venkataraman, a 42‑year‑old chartered accountant in Chennai, partner at Venkat & Rao Associates, and accuses her of running a fake input tax credit racket, a financial crime.\",\"rationale\":\"The identified details (name, age, occupation, employer, city) match the customer profile and the article alleges fraud, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Priya Venkataraman, a 42‑year‑old chartered accountant in Chennai, partner at Venkat & Rao Associates, and accuses her of running a fake input tax credit racket, a financial crime.",
+  "rationale": "The identified details (name, age, occupation, employer, city) match the customer profile and the article alleges fraud, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 212,
+ "reasoning_tokens": 108,
+ "total_tokens": 739,
+ "latency_s": 0.743,
+ "timestamp": "2026-12-17T22:34:53.016073+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Priya Venkataraman, matches name, age 42 (DOB 1983 => in 2025 age 42). Occupation chartered accountant, employer Venkat & Rao Associates, city Chennai. Accused of running fake tax credit racket, which is financial crime (fraud). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, location, accusation. Rationale: matches profile and accusations. Provide JSON."
+}

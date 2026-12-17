@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-006",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"Bobby Callister, 55-year-old agent at Moreton Bay Property Group, charged with fraud involving rental deposits in Brisbane.\",\n  \"rationale\": \"The name, age (55 in 2025 based on 1969 DOB), occupation, employer, and city all match the customer profile, and the article accuses him of financial crime (fraud).\"\n}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Bobby Callister, 55-year-old agent at Moreton Bay Property Group, charged with fraud involving rental deposits in Brisbane.",
+  "rationale": "The name, age (55 in 2025 based on 1969 DOB), occupation, employer, and city all match the customer profile, and the article accuses him of financial crime (fraud)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 452,
+ "output_tokens": 106,
+ "reasoning_tokens": null,
+ "total_tokens": 558,
+ "latency_s": 0.711,
+ "timestamp": "2026-12-17T23:04:16.719419+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

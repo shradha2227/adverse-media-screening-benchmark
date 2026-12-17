@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-054",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Dublin man, 27, charged with laundering money... lives in Tallaght and works part-time at a gym\", \"rationale\": \"Although the name Michael Brennan matches, the person in the article is 27 years old, lives in Tallaght, and works at a gym, whereas the customer is born in 1958 (approx. 67 years old), is a retired civil engineer, and lives in Dublin. This is a different person.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Dublin man, 27, charged with laundering money... lives in Tallaght and works part-time at a gym",
+  "rationale": "Although the name Michael Brennan matches, the person in the article is 27 years old, lives in Tallaght, and works at a gym, whereas the customer is born in 1958 (approx. 67 years old), is a retired civil engineer, and lives in Dublin. This is a different person."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 450,
+ "output_tokens": 120,
+ "reasoning_tokens": null,
+ "total_tokens": 570,
+ "latency_s": 3.522,
+ "timestamp": "2026-12-17T22:57:43.235713+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-090",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Leila Bensaid, 40, manager of a boutique hotel run by Riad Zitoun Hospitality in Marrakesh, has received an international award for sustainable tourism.\", \"rationale\": \"The article is about the correct customer, but it reports on a positive award for sustainable tourism rather than any accusation of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Leila Bensaid, 40, manager of a boutique hotel run by Riad Zitoun Hospitality in Marrakesh, has received an international award for sustainable tourism.",
+  "rationale": "The article is about the correct customer, but it reports on a positive award for sustainable tourism rather than any accusation of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 451,
+ "output_tokens": 88,
+ "reasoning_tokens": null,
+ "total_tokens": 539,
+ "latency_s": 0.888,
+ "timestamp": "2026-12-17T23:05:34.035499+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

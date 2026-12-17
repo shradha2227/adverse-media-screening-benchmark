@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-111",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Carlos Ibarra Rojas, 59, procurement director of copper miner Cordillera Cobre Andina, charged with bribery\", \"rationale\": \"The article's identifying details (name, age 59 corresponding to birth date 1964-09-09, city Santiago, occupation procurement director, and employer Cordillera Cobre Andina) match the customer profile, and it accuses him of bribery, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Carlos Ibarra Rojas, 59, procurement director of copper miner Cordillera Cobre Andina, charged with bribery",
+  "rationale": "The article's identifying details (name, age 59 corresponding to birth date 1964-09-09, city Santiago, occupation procurement director, and employer Cordillera Cobre Andina) match the customer profile, and it accuses him of bribery, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 450,
+ "output_tokens": 112,
+ "reasoning_tokens": null,
+ "total_tokens": 562,
+ "latency_s": 0.807,
+ "timestamp": "2026-12-17T22:46:11.508100+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

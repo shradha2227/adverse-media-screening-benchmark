@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-024",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article describes a 29-year-old financial analyst and currency trader named Beatriz Nogueira Ramos residing in Curitiba and employed by Sul Forex Consultoria.\", \"rationale\": \"Although the name matches the customer profile, the age, city of residence, occupation, and employer in the article do not match the customer profile, indicating a different individual with the same name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article describes a 29-year-old financial analyst and currency trader named Beatriz Nogueira Ramos residing in Curitiba and employed by Sul Forex Consultoria.",
+  "rationale": "Although the name matches the customer profile, the age, city of residence, occupation, and employer in the article do not match the customer profile, indicating a different individual with the same name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 461,
+ "output_tokens": 98,
+ "reasoning_tokens": null,
+ "total_tokens": 559,
+ "latency_s": 1.103,
+ "timestamp": "2026-12-17T23:01:35.454178+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

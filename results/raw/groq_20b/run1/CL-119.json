@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-119",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga, charged with laundering\",\"rationale\":\"The article identifies the customer by name, age, occupation, employer, and city, and accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga, charged with laundering",
+  "rationale": "The article identifies the customer by name, age, occupation, employer, and city, and accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 354,
+ "reasoning_tokens": 278,
+ "total_tokens": 883,
+ "latency_s": 0.512,
+ "timestamp": "2026-12-17T22:31:46.189286+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe need to decide if article is adverse media about the customer described. The article is about Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga. The customer profile: Natalia Sorokina, born 1982-04-27 (so age 42 in 2025). Occupation: Relationship manager. Employer: Daugava Private Bank AS. City: Riga. So matches. The article accuses her of financial crime: laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches profile and accuses of financial crime. Provide JSON. Ensure no extra text. Use compact JSON: no line breaks? But can include line breaks? They said compact JSON formatting. So maybe single line. Provide exactly JSON. Let's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga, charged with laundering\",\"rationale\":\"The article identifies the customer by name, age, occupation, employer, and city, and accuses her of financial crime.\"}\n\nCheck JSON: keys are strings. All good."
+}

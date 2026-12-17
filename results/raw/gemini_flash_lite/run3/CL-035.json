@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-035",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The news article discusses the arrest of a Mumbai jeweller named Haresh Lakhani, 63, for money laundering and hawala transfers.\", \"rationale\": \"The person accused of financial crime in the article is Haresh Lakhani, whereas the bank customer is Rohan Mehta, a data scientist from Pune. Therefore, the article refers to a completely different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The news article discusses the arrest of a Mumbai jeweller named Haresh Lakhani, 63, for money laundering and hawala transfers.",
+  "rationale": "The person accused of financial crime in the article is Haresh Lakhani, whereas the bank customer is Rohan Mehta, a data scientist from Pune. Therefore, the article refers to a completely different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 433,
+ "output_tokens": 95,
+ "reasoning_tokens": null,
+ "total_tokens": 528,
+ "latency_s": 3.389,
+ "timestamp": "2026-12-17T23:01:31.453499+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

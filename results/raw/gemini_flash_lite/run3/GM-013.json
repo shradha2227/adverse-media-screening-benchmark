@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-013",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Defense Executive Gregory Thornton Convicted in Maritime Bribery Plot\", \"rationale\": \"The article describes the financial crime conviction of Gregory Thornton, who is a completely different individual from the customer Beatrix Vance.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Defense Executive Gregory Thornton Convicted in Maritime Bribery Plot",
+  "rationale": "The article describes the financial crime conviction of Gregory Thornton, who is a completely different individual from the customer Beatrix Vance."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 448,
+ "output_tokens": 62,
+ "reasoning_tokens": null,
+ "total_tokens": 510,
+ "latency_s": 0.802,
+ "timestamp": "2026-12-17T22:57:19.232383+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

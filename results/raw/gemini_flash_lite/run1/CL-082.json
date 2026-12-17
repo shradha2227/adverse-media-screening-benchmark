@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-082",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, designated under sanctions for allegedly helping a sanctioned network convert oil revenue into gold.\", \"rationale\": \"The article explicitly refers to the customer matching his full name, exact age (52 as of Dec 2024, born Dec 1972), city (Dubai), and employer (Creek Lumen Bullion), and accuses him of sanctions evasion and money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, designated under sanctions for allegedly helping a sanctioned network convert oil revenue into gold.",
+  "rationale": "The article explicitly refers to the customer matching his full name, exact age (52 as of Dec 2024, born Dec 1972), city (Dubai), and employer (Creek Lumen Bullion), and accuses him of sanctions evasion and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 441,
+ "output_tokens": 115,
+ "reasoning_tokens": null,
+ "total_tokens": 556,
+ "latency_s": 5.42,
+ "timestamp": "2026-12-17T22:32:19.545989+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

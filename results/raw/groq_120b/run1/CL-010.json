@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-010",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Kim Do-hyeon as a 40‑year‑old fund manager born 13 Nov 1984 working in Seoul finance, whereas the customer is a ferry engineer born 27 May 1984 living in Busan and employed by Haeundae Coastal Ferries.\",\"rationale\":\"Despite the identical name, the differing birth date, occupation, employer, and location indicate the article refers to a different individual, so it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Kim Do-hyeon as a 40‑year‑old fund manager born 13 Nov 1984 working in Seoul finance, whereas the customer is a ferry engineer born 27 May 1984 living in Busan and employed by Haeundae Coastal Ferries.",
+  "rationale": "Despite the identical name, the differing birth date, occupation, employer, and location indicate the article refers to a different individual, so it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 316,
+ "reasoning_tokens": 192,
+ "total_tokens": 851,
+ "latency_s": 0.913,
+ "timestamp": "2026-12-17T22:37:00.626165+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Kim Do-hyeon, DOB 1984-05-27, nationality South Korean, city Busan, occupation ferry engineer, employer Haeundae Coastal Ferries Co.\n\nArticle: Kim Do-hyeon, 40, fund manager at private equity firm in Seoul, born 13 November 1984. Different occupation, employer, city, DOB mismatch (DOB different day/month). Age matches year (2025-01-21, age 40, born 1984). But DOB is different (13 Nov vs 27 May). Also occupation and employer differ. So not same person. The article accuses someone of financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nEvidence: name matches but DOB, occupation, employer, city differ.\n\nRationale: mismatched identifying details.\n\nReturn JSON."
+}

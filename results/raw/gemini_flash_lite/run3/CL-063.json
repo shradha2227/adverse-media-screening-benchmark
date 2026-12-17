@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-063",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, admitted he arranged the sale of two cargo ships to a buyer acting for a sanctioned company.\",\n  \"rationale\": \"The article refers to Jonathan Peter Ashworth matching the profile details (name initials, age 60 corresponding to DOB 1963-10-12 in February 2024, city Southampton, chairman of Ashworth Marine Brokers) and accuses him of sanctions evasion, which is a financial crime.\"\n}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, admitted he arranged the sale of two cargo ships to a buyer acting for a sanctioned company.",
+  "rationale": "The article refers to Jonathan Peter Ashworth matching the profile details (name initials, age 60 corresponding to DOB 1963-10-12 in February 2024, city Southampton, chairman of Ashworth Marine Brokers) and accuses him of sanctions evasion, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 440,
+ "output_tokens": 138,
+ "reasoning_tokens": null,
+ "total_tokens": 578,
+ "latency_s": 0.707,
+ "timestamp": "2026-12-17T23:07:06.054815+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

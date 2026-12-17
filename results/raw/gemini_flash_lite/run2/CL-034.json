@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-034",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Viktor Halvorsen, 65, a retired engineer from Aarhus who spent thirty years designing turbines for Jyllandsk Vindkraft, has rowed across the Kattegat to raise money for a children's hospice.\", \"rationale\": \"The article is about the correct customer, but it describes a positive charity event rather than any financial crime or adverse activity.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Viktor Halvorsen, 65, a retired engineer from Aarhus who spent thirty years designing turbines for Jyllandsk Vindkraft, has rowed across the Kattegat to raise money for a children's hospice.",
+  "rationale": "The article is about the correct customer, but it describes a positive charity event rather than any financial crime or adverse activity."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 467,
+ "output_tokens": 98,
+ "reasoning_tokens": null,
+ "total_tokens": 565,
+ "latency_s": 0.578,
+ "timestamp": "2026-12-17T22:52:15.223422+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

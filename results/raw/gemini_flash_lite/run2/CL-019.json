@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-019",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Mei-Hua Chen, 45, factory manager at Dadu Precision Bicycle in Taichung, has been promoted to general manager of the company's new electric bicycle plant.\", \"rationale\": \"The article is about the customer, but it is a positive news story regarding a professional promotion and does not accuse her of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Mei-Hua Chen, 45, factory manager at Dadu Precision Bicycle in Taichung, has been promoted to general manager of the company's new electric bicycle plant.",
+  "rationale": "The article is about the customer, but it is a positive news story regarding a professional promotion and does not accuse her of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 443,
+ "output_tokens": 92,
+ "reasoning_tokens": null,
+ "total_tokens": 535,
+ "latency_s": 0.802,
+ "timestamp": "2026-12-17T22:44:54.112077+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

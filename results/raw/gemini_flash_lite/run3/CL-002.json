@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-002",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Rebecca Thorne, 41, Bristol accountant\", \"rationale\": \"The article discusses a financial crime committed by an accountant named Rebecca Thorne in Bristol, which does not match the customer profile of Owen Llewellyn, a paramedic from Swansea.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Rebecca Thorne, 41, Bristol accountant",
+  "rationale": "The article discusses a financial crime committed by an accountant named Rebecca Thorne in Bristol, which does not match the customer profile of Owen Llewellyn, a paramedic from Swansea."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 425,
+ "output_tokens": 71,
+ "reasoning_tokens": null,
+ "total_tokens": 496,
+ "latency_s": 0.884,
+ "timestamp": "2026-12-17T23:05:50.038795+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

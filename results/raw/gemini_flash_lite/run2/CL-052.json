@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-052",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Daniel Achterberg, 48, a former operations supervisor at Maasvliet Terminals, sentenced for accepting bribes and laundering the proceeds.\", \"rationale\": \"The news article details a conviction for bribery and money laundering that matches the name, age, occupation, and former employer of the customer profile.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Daniel Achterberg, 48, a former operations supervisor at Maasvliet Terminals, sentenced for accepting bribes and laundering the proceeds.",
+  "rationale": "The news article details a conviction for bribery and money laundering that matches the name, age, occupation, and former employer of the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 457,
+ "output_tokens": 79,
+ "reasoning_tokens": null,
+ "total_tokens": 536,
+ "latency_s": 0.649,
+ "timestamp": "2026-12-17T22:48:20.704841+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

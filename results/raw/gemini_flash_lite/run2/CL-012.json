@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-012",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Adalberto Fontoura, 60, soy trader in Porto Alegre\", \"rationale\": \"The article accuses Adalberto Fontoura of financial crime, not the bank customer Gabriela Nowak-Santos, making this a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Adalberto Fontoura, 60, soy trader in Porto Alegre",
+  "rationale": "The article accuses Adalberto Fontoura of financial crime, not the bank customer Gabriela Nowak-Santos, making this a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 70,
+ "reasoning_tokens": null,
+ "total_tokens": 511,
+ "latency_s": 3.461,
+ "timestamp": "2026-12-17T22:52:43.227414+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

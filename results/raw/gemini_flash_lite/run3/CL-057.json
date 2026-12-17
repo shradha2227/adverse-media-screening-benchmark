@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-057",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NO_MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"Article describes Sandeep Varma, 28, a real estate agent from Hyderabad, arrested for land fraud. Customer profile describes Sandeep Varma, born 1971-05-30 (age 55 in 2026), a bank auditor at Deccan Cooperative Bank in Hyderabad.\",\n  \"rationale\": \"Although the name and city match, the age (28 vs 55) and occupation (real estate agent vs bank auditor) are completely different, indicating this is a different individual.\"\n}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Article describes Sandeep Varma, 28, a real estate agent from Hyderabad, arrested for land fraud. Customer profile describes Sandeep Varma, born 1971-05-30 (age 55 in 2026), a bank auditor at Deccan Cooperative Bank in Hyderabad.",
+  "rationale": "Although the name and city match, the age (28 vs 55) and occupation (real estate agent vs bank auditor) are completely different, indicating this is a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 424,
+ "output_tokens": 139,
+ "reasoning_tokens": null,
+ "total_tokens": 563,
+ "latency_s": 1.003,
+ "timestamp": "2026-12-17T23:06:02.041370+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

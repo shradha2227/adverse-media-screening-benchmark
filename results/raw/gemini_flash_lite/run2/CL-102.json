@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-102",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 0.95, \"evidence\": \"The article describes Lucas Ferreyra, born on 5 January 1992, living and operating in Buenos Aires/Recoleta, and formerly a bank cashier. The customer profile is Lucas Ferreyra, born on 1992-02-17, living in Rosario, and working as a physical education teacher at Colegio San Martín de Rosario.\", \"rationale\": \"Although the name is similar, the date of birth (5 January vs 17 February 1992), city of residence (Buenos Aires vs Rosario), and occupation (money changer/former bank cashier vs physical education teacher) do not match the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Lucas Ferreyra, born on 5 January 1992, living and operating in Buenos Aires/Recoleta, and formerly a bank cashier. The customer profile is Lucas Ferreyra, born on 1992-02-17, living in Rosario, and working as a physical education teacher at Colegio San Martín de Rosario.",
+  "rationale": "Although the name is similar, the date of birth (5 January vs 17 February 1992), city of residence (Buenos Aires vs Rosario), and occupation (money changer/former bank cashier vs physical education teacher) do not match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 442,
+ "output_tokens": 157,
+ "reasoning_tokens": null,
+ "total_tokens": 599,
+ "latency_s": 0.841,
+ "timestamp": "2026-12-17T22:47:08.690443+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

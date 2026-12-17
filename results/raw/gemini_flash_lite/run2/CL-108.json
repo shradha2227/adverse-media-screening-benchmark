@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-108",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"The article discusses a shipping executive named Christian Bækgaard, aged 61, who was fined for bribery.\", \"rationale\": \"The news article concerns an entirely different individual (Christian Bækgaard) and occupation than the bank customer profile (Margarethe Holm, a librarian).\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "The article discusses a shipping executive named Christian Bækgaard, aged 61, who was fined for bribery.",
+  "rationale": "The news article concerns an entirely different individual (Christian Bækgaard) and occupation than the bank customer profile (Margarethe Holm, a librarian)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 438,
+ "output_tokens": 79,
+ "reasoning_tokens": null,
+ "total_tokens": 517,
+ "latency_s": 0.774,
+ "timestamp": "2026-12-17T22:53:57.945113+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

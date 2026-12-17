@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-029",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Aurelia Vanecková, a 42-year-old anti-financial crime lead at Vltava Merchant Partners, triggered the investigation as a whistleblower and was commended by prosecutors for her proactive cooperation.\", \"rationale\": \"The article is about the customer, but she appears solely as the whistleblower and investigator who exposed the financial crime, rather than as a perpetrator.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Aurelia Vanecková, a 42-year-old anti-financial crime lead at Vltava Merchant Partners, triggered the investigation as a whistleblower and was commended by prosecutors for her proactive cooperation.",
+  "rationale": "The article is about the customer, but she appears solely as the whistleblower and investigator who exposed the financial crime, rather than as a perpetrator."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 472,
+ "output_tokens": 99,
+ "reasoning_tokens": null,
+ "total_tokens": 571,
+ "latency_s": 0.693,
+ "timestamp": "2026-12-17T23:06:14.044270+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

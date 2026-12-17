@@ -26,7 +26,7 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 from common import (ROOT, BillingError, DailyQuotaError, classify_error, load_config,
-                    load_env, require_key, retry_after_seconds)
+                    load_env, redact, require_key, retry_after_seconds)
 from validate import TARGETS, check_case
 
 OUT_PATH = ROOT / "data" / "cases_gemini.jsonl"
@@ -120,7 +120,7 @@ def call_gemini(client, types, model_id, prompt, gen_cfg, limits, rng):
                     response_mime_type="application/json", seed=SEED))
         except errors.APIError as e:
             latency = time.time() - start
-            msg = str(getattr(e, "message", "") or e)
+            msg = redact(getattr(e, "message", "") or e)  # no org/project IDs, emails or keys in logs
             log_call({"timestamp": stamp, "model_id": model_id, "ok": False, "status": e.code,
                       "error": msg[:500], "latency_s": round(latency, 2)})
             kind = classify_error(e.code, msg)

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-005",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Henrik Vestergaard, a 46-year-old procurement director at Nordic Infrastructure Dynamics in Aarhus, indicted for accepting illicit kickbacks and bribery.\", \"rationale\": \"The article explicitly names the bank customer, matches all key identifying details (age, occupation, employer, city), and accuses him of financial crime, specifically bribery and money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Henrik Vestergaard, a 46-year-old procurement director at Nordic Infrastructure Dynamics in Aarhus, indicted for accepting illicit kickbacks and bribery.",
+  "rationale": "The article explicitly names the bank customer, matches all key identifying details (age, occupation, employer, city), and accuses him of financial crime, specifically bribery and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 450,
+ "output_tokens": 89,
+ "reasoning_tokens": null,
+ "total_tokens": 539,
+ "latency_s": 0.658,
+ "timestamp": "2026-12-17T22:49:37.407248+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

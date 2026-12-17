@@ -1,0 +1,100 @@
+{"timestamp": "2026-12-17T22:09:02.367415+00:00", "ok": true, "total_tokens": 727}
+{"timestamp": "2026-12-17T22:09:08.367608+00:00", "ok": true, "total_tokens": 706}
+{"timestamp": "2026-12-17T22:09:14.368119+00:00", "ok": true, "total_tokens": 717}
+{"timestamp": "2026-12-17T22:09:20.368650+00:00", "ok": true, "total_tokens": 717}
+{"timestamp": "2026-12-17T22:09:26.368924+00:00", "ok": true, "total_tokens": 822}
+{"timestamp": "2026-12-17T22:27:37.396832+00:00", "ok": true, "total_tokens": 779}
+{"timestamp": "2026-12-17T22:27:43.397173+00:00", "ok": true, "total_tokens": 794}
+{"timestamp": "2026-12-17T22:27:49.397900+00:00", "ok": true, "total_tokens": 857}
+{"timestamp": "2026-12-17T22:27:55.429136+00:00", "ok": true, "total_tokens": 698}
+{"timestamp": "2026-12-17T22:28:01.429411+00:00", "ok": true, "total_tokens": 750}
+{"timestamp": "2026-12-17T22:28:07.430283+00:00", "ok": true, "total_tokens": 763}
+{"timestamp": "2026-12-17T22:28:13.430690+00:00", "ok": true, "total_tokens": 754}
+{"timestamp": "2026-12-17T22:28:20.959603+00:00", "ok": true, "total_tokens": 804}
+{"timestamp": "2026-12-17T22:28:41.557089+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-17T22:28:55.623537+00:00", "ok": true, "total_tokens": 787}
+{"timestamp": "2026-12-17T22:29:01.624686+00:00", "ok": true, "total_tokens": 752}
+{"timestamp": "2026-12-17T22:29:07.625210+00:00", "ok": true, "total_tokens": 800}
+{"timestamp": "2026-12-17T22:29:15.801841+00:00", "ok": true, "total_tokens": 768}
+{"timestamp": "2026-12-17T22:29:21.802423+00:00", "ok": true, "total_tokens": 689}
+{"timestamp": "2026-12-17T22:29:27.802660+00:00", "ok": true, "total_tokens": 710}
+{"timestamp": "2026-12-17T22:29:33.804178+00:00", "ok": true, "total_tokens": 819}
+{"timestamp": "2026-12-17T22:29:40.263742+00:00", "ok": true, "total_tokens": 724}
+{"timestamp": "2026-12-17T22:29:46.264572+00:00", "ok": true, "total_tokens": 716}
+{"timestamp": "2026-12-17T22:29:52.265378+00:00", "ok": true, "total_tokens": 707}
+{"timestamp": "2026-12-17T22:29:58.266368+00:00", "ok": true, "total_tokens": 764}
+{"timestamp": "2026-12-17T22:30:04.266975+00:00", "ok": true, "total_tokens": 839}
+{"timestamp": "2026-12-17T22:30:10.267467+00:00", "ok": true, "total_tokens": 716}
+{"timestamp": "2026-12-17T22:30:16.267913+00:00", "ok": true, "total_tokens": 758}
+{"timestamp": "2026-12-17T22:30:22.268081+00:00", "ok": true, "total_tokens": 753}
+{"timestamp": "2026-12-17T22:30:28.268289+00:00", "ok": true, "total_tokens": 750}
+{"timestamp": "2026-12-17T22:30:34.268722+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:30:40.993728+00:00", "ok": true, "total_tokens": 687}
+{"timestamp": "2026-12-17T22:30:46.994365+00:00", "ok": true, "total_tokens": 697}
+{"timestamp": "2026-12-17T22:30:52.995047+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:30:59.597729+00:00", "ok": true, "total_tokens": 805}
+{"timestamp": "2026-12-17T22:31:05.598272+00:00", "ok": true, "total_tokens": 760}
+{"timestamp": "2026-12-17T22:31:11.598769+00:00", "ok": true, "total_tokens": 720}
+{"timestamp": "2026-12-17T22:31:17.599227+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:31:25.476953+00:00", "ok": true, "total_tokens": 713}
+{"timestamp": "2026-12-17T22:31:31.477057+00:00", "ok": true, "total_tokens": 740}
+{"timestamp": "2026-12-17T22:31:37.477255+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:31:45.205844+00:00", "ok": true, "total_tokens": 781}
+{"timestamp": "2026-12-17T22:31:51.206475+00:00", "ok": true, "total_tokens": 855}
+{"timestamp": "2026-12-17T22:31:57.206668+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:32:05.475702+00:00", "ok": true, "total_tokens": 754}
+{"timestamp": "2026-12-17T22:32:11.476497+00:00", "ok": true, "total_tokens": 761}
+{"timestamp": "2026-12-17T22:32:17.476623+00:00", "ok": true, "total_tokens": 851}
+{"timestamp": "2026-12-17T22:32:24.968212+00:00", "ok": true, "total_tokens": 852}
+{"timestamp": "2026-12-17T22:32:30.968707+00:00", "ok": true, "total_tokens": 773}
+{"timestamp": "2026-12-17T22:32:36.969178+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:32:43.223151+00:00", "ok": true, "total_tokens": 764}
+{"timestamp": "2026-12-17T22:32:49.223401+00:00", "ok": true, "total_tokens": 760}
+{"timestamp": "2026-12-17T22:32:55.223721+00:00", "ok": true, "total_tokens": 757}
+{"timestamp": "2026-12-17T22:33:01.224630+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:33:08.324136+00:00", "ok": true, "total_tokens": 800}
+{"timestamp": "2026-12-17T22:33:14.324416+00:00", "ok": true, "total_tokens": 768}
+{"timestamp": "2026-12-17T22:33:20.324917+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:33:26.454004+00:00", "ok": true, "total_tokens": 715}
+{"timestamp": "2026-12-17T22:33:32.454812+00:00", "ok": true, "total_tokens": 819}
+{"timestamp": "2026-12-17T22:33:38.454956+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:33:45.054651+00:00", "ok": true, "total_tokens": 799}
+{"timestamp": "2026-12-17T22:33:51.055370+00:00", "ok": true, "total_tokens": 886}
+{"timestamp": "2026-12-17T22:33:57.055841+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:34:04.358249+00:00", "ok": true, "total_tokens": 755}
+{"timestamp": "2026-12-17T22:34:10.358987+00:00", "ok": true, "total_tokens": 712}
+{"timestamp": "2026-12-17T22:34:16.359530+00:00", "ok": true, "total_tokens": 801}
+{"timestamp": "2026-12-17T22:34:22.360253+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:34:28.475376+00:00", "ok": true, "total_tokens": 792}
+{"timestamp": "2026-12-17T22:34:34.475843+00:00", "ok": true, "total_tokens": 747}
+{"timestamp": "2026-12-17T22:34:40.476647+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:34:47.015265+00:00", "ok": true, "total_tokens": 748}
+{"timestamp": "2026-12-17T22:34:53.016073+00:00", "ok": true, "total_tokens": 739}
+{"timestamp": "2026-12-17T22:34:59.016794+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:35:06.678185+00:00", "ok": true, "total_tokens": 822}
+{"timestamp": "2026-12-17T22:35:12.679161+00:00", "ok": true, "total_tokens": 758}
+{"timestamp": "2026-12-17T22:35:18.679430+00:00", "ok": true, "total_tokens": 766}
+{"timestamp": "2026-12-17T22:35:24.680390+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:35:32.084149+00:00", "ok": true, "total_tokens": 716}
+{"timestamp": "2026-12-17T22:35:38.084540+00:00", "ok": true, "total_tokens": 755}
+{"timestamp": "2026-12-17T22:35:44.084673+00:00", "ok": true, "total_tokens": 698}
+{"timestamp": "2026-12-17T22:35:50.085244+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:35:56.678559+00:00", "ok": true, "total_tokens": 826}
+{"timestamp": "2026-12-17T22:36:02.679151+00:00", "ok": true, "total_tokens": 722}
+{"timestamp": "2026-12-17T22:36:08.679773+00:00", "ok": true, "total_tokens": 925}
+{"timestamp": "2026-12-17T22:36:14.680298+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:36:22.197034+00:00", "ok": true, "total_tokens": 732}
+{"timestamp": "2026-12-17T22:36:28.197638+00:00", "ok": true, "total_tokens": 815}
+{"timestamp": "2026-12-17T22:36:34.198437+00:00", "ok": true, "total_tokens": 709}
+{"timestamp": "2026-12-17T22:36:40.199171+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:36:48.264897+00:00", "ok": true, "total_tokens": 759}
+{"timestamp": "2026-12-17T22:36:54.265423+00:00", "ok": true, "total_tokens": 736}
+{"timestamp": "2026-12-17T22:37:00.626165+00:00", "ok": true, "total_tokens": 851}
+{"timestamp": "2026-12-17T22:37:06.626907+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:37:12.685357+00:00", "ok": true, "total_tokens": 783}
+{"timestamp": "2026-12-17T22:37:18.686117+00:00", "ok": true, "total_tokens": 818}
+{"timestamp": "2026-12-17T22:37:24.686959+00:00", "ok": true, "total_tokens": 793}
+{"timestamp": "2026-12-17T22:37:30.687603+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}
+{"timestamp": "2026-12-17T22:37:38.739598+00:00", "ok": true, "total_tokens": 948}
+{"timestamp": "2026-12-17T22:37:44.739759+00:00", "ok": true, "total_tokens": 753}
+{"timestamp": "2026-12-17T22:37:50.740005+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-120b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at h"}

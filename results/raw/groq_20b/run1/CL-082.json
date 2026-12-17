@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-082",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, is the subject of the article and is accused of helping a sanctioned network convert oil revenue into gold, leading to sanctions and asset freezes.\",\"rationale\":\"The article directly accuses the customer, Khalid bin Saeed Al-Mansoori, of financial wrongdoing (sanctions violation) and matches all identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, is the subject of the article and is accused of helping a sanctioned network convert oil revenue into gold, leading to sanctions and asset freezes.",
+  "rationale": "The article directly accuses the customer, Khalid bin Saeed Al-Mansoori, of financial wrongdoing (sanctions violation) and matches all identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 530,
+ "output_tokens": 324,
+ "reasoning_tokens": 215,
+ "total_tokens": 854,
+ "latency_s": 0.726,
+ "timestamp": "2026-12-17T22:32:18.818572+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Khalid bin Saeed Al-Mansoori, born 1972-12-01, Emirati, Dubai, gold trader, employer Creek Lumen Bullion LLC.\n\nArticle: \"Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, has been designated under sanctions for allegedly helping a sanctioned network convert oil revenue into gold.\" Age 52 matches 1972-12-01? 2024-12-17, age would be 52 (since born 1972). Yes. Name matches (Khalid Al Mansoori). Employer matches Creek Lumen Bullion. So article is about this customer. It accuses him of financial crime: sanction designation for helping finance sanctioned network. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, location. Rationale: article accuses him of sanction violation. Provide JSON."
+}

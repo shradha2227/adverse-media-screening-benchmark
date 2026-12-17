@@ -46,6 +46,12 @@ rate_limits:
     tokens_per_minute: 250000
     tokens_per_day: null   # not shown on AI Studio Rate Limit page
 
+# Pacing only (not a provider limit, not stored in cache files): run_models.py divides requests/min and
+# tokens/min by this factor. Added 2026-12-17 after day 1: groq_120b got 20 HTTP 429 "requests per minute"
+# errors when calls were spaced exactly 60/RPM = 6 s apart.
+pacing_safety_margin:
+  groq_120b: 1.25   # -> one call every 7.5 s and at most 6400 tokens/min
+
 # Tokens (input, output, and reasoning/thinking tokens separately where reported) and latency are logged per call.
 error_policy:
   billing_error: stop        # HTTP 402, or error says billing must be enabled / payment required: stop, never retry

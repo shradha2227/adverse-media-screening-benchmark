@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-003",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 23‑year‑old university student named Asif Chaudhry, whereas the customer profile lists Asif Chaudhry born in 1960 (age 65 in 2026) who is a textile importer employed by Chaudhry Fabrics Trading Co. The age and occupation details do not match.\",\"rationale\":\"The name matches but the age and occupation differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 23‑year‑old university student named Asif Chaudhry, whereas the customer profile lists Asif Chaudhry born in 1960 (age 65 in 2026) who is a textile importer employed by Chaudhry Fabrics Trading Co. The age and occupation details do not match.",
+  "rationale": "The name matches but the age and occupation differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 428,
+ "reasoning_tokens": 313,
+ "total_tokens": 951,
+ "latency_s": 0.986,
+ "timestamp": "2026-12-17T22:35:14.011711+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer: Asif Chaudhry, born 1960-12-25, Pakistani, Karachi, textile importer, employer Chaudhry Fabrics Trading Co.\n\nArticle: \"Karachi student arrested for running money mule network\". Body: Investigators in Karachi have arrested 23-year-old university student Asif Chaudhry for allegedly recruiting fellow students to open bank accounts used to launder money from online fraud. According to the cyber crime unit, Chaudhry paid each recruit a small fee and then controlled the accounts using their mobile phones and passwords. More than 300 million rupees moved through the accounts in six months. Chaudhry, a computer science student, was produced before a magistrate and remanded in custody. Police said they were searching for the organisers of the network, believed to be based abroad.\n\nWe compare identifying details: name matches: Asif Chaudhry. Age: article says 23-year-old. Customer profile says born 1960-12-25, so age in 2026 would be 65. So age mismatch. Also occupation: article says computer science student, not textile importer. Employer: not mentioned. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.99. Evidence: name matches but age and occupation mismatch. Rationale: The article refers to a 23-year-old student, whereas the customer is a 65-year-old textile importer. So it's not the same person.\n\nReturn JSON."
+}

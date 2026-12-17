@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-056",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"NOT_ADVERSE\",\n  \"confidence\": 1.0,\n  \"evidence\": \"Aroha Ngata-Williams, 36, a teacher at Te Puna Primary School in Rotorua, has been named regional teacher of the year.\",\n  \"rationale\": \"The article is about the customer, but it is a positive news story regarding her winning a teaching award and does not accuse her of any financial crime.\"\n}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Aroha Ngata-Williams, 36, a teacher at Te Puna Primary School in Rotorua, has been named regional teacher of the year.",
+  "rationale": "The article is about the customer, but it is a positive news story regarding her winning a teaching award and does not accuse her of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 445,
+ "output_tokens": 100,
+ "reasoning_tokens": null,
+ "total_tokens": 545,
+ "latency_s": 0.894,
+ "timestamp": "2026-12-17T23:06:26.046008+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

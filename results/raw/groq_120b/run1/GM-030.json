@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-030",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.97,\"evidence\":\"The article describes Rodrigo Valenzuela Berríos as a senior municipal procurement auditor who testified as an untainted state witness, delivering forensic findings on bribery schemes, and emphasizes his integrity, with no accusation of wrongdoing against him.\",\"rationale\":\"The piece is about the customer but portrays him as a victim/witness exposing corruption, not as a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.97,
+  "evidence": "The article describes Rodrigo Valenzuela Berríos as a senior municipal procurement auditor who testified as an untainted state witness, delivering forensic findings on bribery schemes, and emphasizes his integrity, with no accusation of wrongdoing against him.",
+  "rationale": "The piece is about the customer but portrays him as a victim/witness exposing corruption, not as a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 563,
+ "output_tokens": 263,
+ "reasoning_tokens": 161,
+ "total_tokens": 826,
+ "latency_s": 0.751,
+ "timestamp": "2026-12-17T22:35:56.678559+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article mentions Rodrigo Valenzuela Berríos, 49-year-old senior municipal procurement auditor, same as profile (DOB 1975-11-03 => age 49 in 2025). It says he is a witness, untainted, testifying on bribery schemes, but he is not accused of financial crime; he is a state witness exposing bribery. So it's about the customer but does not accuse them of financial crime. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.97.\n\nEvidence: article says he delivered key forensic findings, untainted state witness, integrity, not accused.\n\nRationale: The article mentions him as a witness, not as perpetrator.\n\nReturn JSON."
+}

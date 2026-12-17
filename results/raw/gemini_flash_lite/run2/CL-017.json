@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-017",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Investigators in Kostanay have accused grain trader Rustam Zhakupov, 51, of laundering money\", \"rationale\": \"The article accuses Rustam Zhakupov of financial crime, whereas the customer profile is Daniyar Seitkali, a 32-year-old civil servant from Astana.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Investigators in Kostanay have accused grain trader Rustam Zhakupov, 51, of laundering money",
+  "rationale": "The article accuses Rustam Zhakupov of financial crime, whereas the customer profile is Daniyar Seitkali, a 32-year-old civil servant from Astana."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 432,
+ "output_tokens": 83,
+ "reasoning_tokens": null,
+ "total_tokens": 515,
+ "latency_s": 0.619,
+ "timestamp": "2026-12-17T22:47:16.691683+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

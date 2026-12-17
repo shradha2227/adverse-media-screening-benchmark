@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-073",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1, \"evidence\": \"Olivia Brennan-Harte, 38, a software engineer at Wellington start-up Kōwhai Digital, has won this year's national innovation award for an app that reads restaurant menus aloud...\", \"rationale\": \"The article clearly refers to the customer based on her matching name, age (38 in March 2025, born April 1986), occupation, employer, and city, but it is a positive story about winning an award for an accessibility app rather than an accusation of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1,
+  "evidence": "Olivia Brennan-Harte, 38, a software engineer at Wellington start-up Kōwhai Digital, has won this year's national innovation award for an app that reads restaurant menus aloud...",
+  "rationale": "The article clearly refers to the customer based on her matching name, age (38 in March 2025, born April 1986), occupation, employer, and city, but it is a positive story about winning an award for an accessibility app rather than an accusation of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 454,
+ "output_tokens": 129,
+ "reasoning_tokens": null,
+ "total_tokens": 583,
+ "latency_s": 1.898,
+ "timestamp": "2026-12-17T22:57:23.233131+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

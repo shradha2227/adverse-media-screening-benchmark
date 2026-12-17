@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-001",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Mateo Valenzuela Ortiz, the 46-year-old infrastructure procurement director at V\\u00edaNorte Concesiones in Guadalajara, indicted for bribery and kickbacks\", \"rationale\": \"The article's subject matches all identifying details of the customer profile (name, age/DOB, city, occupation, and employer) and accuses him of financial crime, specifically commercial bribery and corruption.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Mateo Valenzuela Ortiz, the 46-year-old infrastructure procurement director at VíaNorte Concesiones in Guadalajara, indicted for bribery and kickbacks",
+  "rationale": "The article's subject matches all identifying details of the customer profile (name, age/DOB, city, occupation, and employer) and accuses him of financial crime, specifically commercial bribery and corruption."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 462,
+ "output_tokens": 103,
+ "reasoning_tokens": null,
+ "total_tokens": 565,
+ "latency_s": 2.577,
+ "timestamp": "2026-12-17T23:01:59.456896+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

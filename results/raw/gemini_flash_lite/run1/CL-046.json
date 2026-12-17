@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-046",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Hamburg prosecutors have charged shipping broker Dieter Wollmann, 58, with breaching sanctions...\", \"rationale\": \"The article accuses shipping broker Dieter Wollmann of sanctions breaches, whereas the bank customer profile is Laura Kessler, a marine biologist born in 1984.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Hamburg prosecutors have charged shipping broker Dieter Wollmann, 58, with breaching sanctions...",
+  "rationale": "The article accuses shipping broker Dieter Wollmann of sanctions breaches, whereas the bank customer profile is Laura Kessler, a marine biologist born in 1984."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 76,
+ "reasoning_tokens": null,
+ "total_tokens": 517,
+ "latency_s": 1.069,
+ "timestamp": "2026-12-17T22:40:58.496674+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

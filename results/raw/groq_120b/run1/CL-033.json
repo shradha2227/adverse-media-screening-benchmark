@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-033",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Bill Otieno, 51, managing director of Lakeside Nile Perch Exports in Kisumu, matches William Ochieng Otieno (born 1973, age 51 in 2025) and is accused of bribing fisheries officers\",\"rationale\":\"The article refers to the same individual by name, age, city, occupation and employer and alleges bribery, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Bill Otieno, 51, managing director of Lakeside Nile Perch Exports in Kisumu, matches William Ochieng Otieno (born 1973, age 51 in 2025) and is accused of bribing fisheries officers",
+  "rationale": "The article refers to the same individual by name, age, city, occupation and employer and alleges bribery, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 271,
+ "reasoning_tokens": 165,
+ "total_tokens": 800,
+ "latency_s": 2.284,
+ "timestamp": "2026-12-17T22:29:07.625210+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: William Ochieng Otieno, DOB 1973-06-15, age would be 51 in 2025 (2025-1973=52, but before June 15 it's 51). Article: Bill Otieno, 51, managing director of Lakeside Nile Perch Exports, Kisumu businessman. That matches name (Bill is short for William), same age, same employer, same city, same occupation (fish exporter). Accused of bribing fisheries officers (financial crime: bribery). So it's MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, location, bribery charge. Rationale: matches details and accusations. Provide JSON."
+}

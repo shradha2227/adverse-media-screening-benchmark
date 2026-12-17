@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-103",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"Article refers to Sophie Laurent‑Vermeulen, 52, a lobbyist, whereas the customer is Sophie Laurent, born 1993, translator at European Language Bridge SPRL\",\"rationale\":\"The name, age, occupation and employer differ, so the article is about a different person.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "Article refers to Sophie Laurent‑Vermeulen, 52, a lobbyist, whereas the customer is Sophie Laurent, born 1993, translator at European Language Bridge SPRL",
+  "rationale": "The name, age, occupation and employer differ, so the article is about a different person."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 503,
+ "output_tokens": 340,
+ "reasoning_tokens": 256,
+ "total_tokens": 843,
+ "latency_s": 0.533,
+ "timestamp": "2026-12-17T22:36:49.064249+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Sophie Laurent, born 1993-07-07, Belgian, Brussels, translator, employer European Language Bridge SPRL.\n\nArticle: \"Brussels lobbyist charged with bribing officials\" about Sophie Laurent-Vermeulen, 52, a lobbyist with a Brussels public affairs firm. So name is Sophie Laurent-Vermeulen, age 52. The article is about a different person: Sophie Laurent-Vermeulen, not the same as Sophie Laurent. The article accuses her of bribery. The customer is Sophie Laurent, translator, 1993-07-07. So not the same. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name difference, age difference, occupation difference. Rationale: The article refers to a different person. So output JSON.\n\nCheck JSON formatting: compact, no spaces? They said compact JSON formatting. So we can output minimal spaces. But we can include spaces? They said \"compact JSON formatting\". Usually means no unnecessary whitespace. We'll output minimal. Provide fields: decision, confidence, evidence, rationale. Ensure values are strings except confidence numeric. Provide numeric confidence. Let's do 0.99."
+}

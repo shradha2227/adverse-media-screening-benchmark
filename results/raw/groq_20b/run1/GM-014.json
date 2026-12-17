@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-014",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Silvio Moretti, a logistics broker, and contains no reference to Dario Bellini.\",\"rationale\":\"The subject of the article is Silvio Moretti, not the customer Dario Bellini, so it does not match the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Silvio Moretti, a logistics broker, and contains no reference to Dario Bellini.",
+  "rationale": "The subject of the article is Silvio Moretti, not the customer Dario Bellini, so it does not match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 153,
+ "reasoning_tokens": 75,
+ "total_tokens": 691,
+ "latency_s": 0.317,
+ "timestamp": "2026-12-17T22:09:09.531016+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer Dario Bellini. The article is about Silvio Moretti, a logistics broker. No mention of Dario Bellini. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Silvio Moretti, not Dario. Rationale: no match. Provide JSON."
+}

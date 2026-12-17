@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-010",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Maritza Estefanía Quintero Soler, born November 20, 1976 (age 48 in June 2025), treasury manager at Cafeteros del Valle Andino in Medellín, detained for money laundering.\", \"rationale\": \"All identifying details, including the exact occupation, employer, age, city, and involvement in a money laundering scheme, perfectly match the customer profile, confirming she is the subject of the financial crime accusation.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Maritza Estefanía Quintero Soler, born November 20, 1976 (age 48 in June 2025), treasury manager at Cafeteros del Valle Andino in Medellín, detained for money laundering.",
+  "rationale": "All identifying details, including the exact occupation, employer, age, city, and involvement in a money laundering scheme, perfectly match the customer profile, confirming she is the subject of the financial crime accusation."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 453,
+ "output_tokens": 116,
+ "reasoning_tokens": null,
+ "total_tokens": 569,
+ "latency_s": 0.764,
+ "timestamp": "2026-12-17T22:42:30.513805+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

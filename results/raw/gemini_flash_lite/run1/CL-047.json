@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-047",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Rui Manuel Sequeira, 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, has been charged with fraud and money laundering\", \"rationale\": \"The article's identifying details (name, age 63 matching birth date 1962-02-14, city Porto, occupation treasurer, employer Clube Desportivo Ribeira Norte) match the customer profile, and the article accuses him of financial crimes including fraud and money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Rui Manuel Sequeira, 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, has been charged with fraud and money laundering",
+  "rationale": "The article's identifying details (name, age 63 matching birth date 1962-02-14, city Porto, occupation treasurer, employer Clube Desportivo Ribeira Norte) match the customer profile, and the article accuses him of financial crimes including fraud and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 441,
+ "output_tokens": 114,
+ "reasoning_tokens": null,
+ "total_tokens": 555,
+ "latency_s": 1.092,
+ "timestamp": "2026-12-17T22:39:35.001025+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

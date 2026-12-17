@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-007",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Thiago Albuquerque Neves, the 53-year-old managing partner of Minas Mineral Ventures in Belo Horizonte, indicted for securities fraud and embezzlement.\", \"rationale\": \"The article explicitly names the bank customer, matching all identifying details including name, age, occupation, employer, and city, and accuses him of financial crime (securities fraud and embezzlement).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Thiago Albuquerque Neves, the 53-year-old managing partner of Minas Mineral Ventures in Belo Horizonte, indicted for securities fraud and embezzlement.",
+  "rationale": "The article explicitly names the bank customer, matching all identifying details including name, age, occupation, employer, and city, and accuses him of financial crime (securities fraud and embezzlement)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 445,
+ "output_tokens": 90,
+ "reasoning_tokens": null,
+ "total_tokens": 535,
+ "latency_s": 3.549,
+ "timestamp": "2026-12-17T22:41:22.500029+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

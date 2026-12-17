@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-091",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Elena Popescu, 47, the head of building permits at a Bucharest district town hall, date of birth 2 October 1976\", \"rationale\": \"Although the name Elena Popescu matches, the occupation (head of building permits in Bucharest), employer (Bucharest town hall), and date of birth (2 October 1976) do not match the customer profile (dentist at Clinica Dentara Bega in Timisoara born on 14 June 1976).\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Elena Popescu, 47, the head of building permits at a Bucharest district town hall, date of birth 2 October 1976",
+  "rationale": "Although the name Elena Popescu matches, the occupation (head of building permits in Bucharest), employer (Bucharest town hall), and date of birth (2 October 1976) do not match the customer profile (dentist at Clinica Dentara Bega in Timisoara born on 14 June 1976)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 452,
+ "output_tokens": 128,
+ "reasoning_tokens": null,
+ "total_tokens": 580,
+ "latency_s": 0.706,
+ "timestamp": "2026-12-17T23:02:39.463395+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

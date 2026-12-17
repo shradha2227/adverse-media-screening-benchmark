@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-092",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Stuart Pemberton, a payday lender director, with no reference to Amara Okeke-Jones or her occupation, age, or employer.\",\"rationale\":\"The identifying details in the article do not match the customer profile, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Stuart Pemberton, a payday lender director, with no reference to Amara Okeke-Jones or her occupation, age, or employer.",
+  "rationale": "The identifying details in the article do not match the customer profile, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 196,
+ "reasoning_tokens": 114,
+ "total_tokens": 714,
+ "latency_s": 0.629,
+ "timestamp": "2026-12-17T22:32:31.991540+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Amara Okeke-Jones, born 1990-05-19, British, Birmingham, primary school teacher at Edgbaston Park Primary. Article: about Stuart Pemberton, director of a Birmingham payday lending company, 48, banned for fraud. No mention of Amara. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Stuart Pemberton, not Amara. Rationale: no matching name, occupation, etc. Provide JSON."
+}

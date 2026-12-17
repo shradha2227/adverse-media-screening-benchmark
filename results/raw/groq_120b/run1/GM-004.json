@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-004",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Leong Kah Seng, a 45-year-old senior investment consultant at Apex Crest Capital, and charges him with securities fraud and forgery.\",\"rationale\":\"The identified individual matches the customer profile and is accused of financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Leong Kah Seng, a 45-year-old senior investment consultant at Apex Crest Capital, and charges him with securities fraud and forgery.",
+  "rationale": "The identified individual matches the customer profile and is accused of financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 542,
+ "output_tokens": 222,
+ "reasoning_tokens": 143,
+ "total_tokens": 764,
+ "latency_s": 0.595,
+ "timestamp": "2026-12-17T22:29:58.266368+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Leong Kah Seng, DOB 1981-01-28, Singapore, Senior Investment Consultant, Apex Crest Capital. Article: mentions Leong Kah Seng, 45-year-old senior investment consultant at Apex Crest Capital, charged with securities fraud. Age 45 matches birth year 1981 (2026-02-14, age 45). So it's a match and accusations of financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, charges. Rationale: article directly accuses the customer of securities fraud. Provide JSON."
+}

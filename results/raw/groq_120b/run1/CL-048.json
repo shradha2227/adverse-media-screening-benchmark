@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-048",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.98,\"evidence\":\"The article names M. L. Tan, aged 40, as the sole director of Kelana Bullion Trading arrested for a gold investment scam in Kuala Lumpur; the age matches a 1986 birth (40 in 2026) and the initials correspond to Tan Mei Ling, the customer’s name and employer.\",\"rationale\":\"The identifying details (name/initials, age, occupation, employer, location) align with the customer profile, and the article accuses her of fraud, a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.98,
+  "evidence": "The article names M. L. Tan, aged 40, as the sole director of Kelana Bullion Trading arrested for a gold investment scam in Kuala Lumpur; the age matches a 1986 birth (40 in 2026) and the initials correspond to Tan Mei Ling, the customer’s name and employer.",
+  "rationale": "The identifying details (name/initials, age, occupation, employer, location) align with the customer profile, and the article accuses her of fraud, a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 421,
+ "reasoning_tokens": 294,
+ "total_tokens": 948,
+ "latency_s": 1.298,
+ "timestamp": "2026-12-17T22:37:38.739598+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile: Tan Mei Ling, DOB 1986-02-11, Malaysian, city Kuala Lumpur, occupation company director, employer Kelana Bullion Trading Sdn Bhd.\n\nArticle: \"Bullion firm director held over gold investment scam\". Police arrested sole director of Kelana Bullion Trading, identified in charge sheet as M. L. Tan, aged 40, over alleged gold investment scam in Kuala Lumpur. Company promises returns, gold never existed. More than 2,000 investors. Tan arrested at her home in Mont Kiara. Central bank placed company on warning list.\n\nWe need to match identity: Name: M. L. Tan vs Tan Mei Ling. Could be same person (initials M. L. could be Mei Ling). Age: 40. DOB 1986 => in 2026 age 40 (2026-1986=40). City: Kuala Lumpur, Mont Kiara is a suburb of KL. Occupation: director of Kelana Bullion Trading matches. So it's same person. Accusation: gold investment scam, financial crime (fraud). So decision MATCH.\n\nConfidence high, maybe 0.98.\n\nEvidence: name M. L. Tan, age 40 matches DOB, director of Kelana Bullion Trading, location Kuala Lumpur.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}

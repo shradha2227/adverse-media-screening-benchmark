@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-103",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article refers to Sophie Laurent-Vermeulen, a 52‑year‑old lobbyist, whereas the customer is Sophie Laurent, born 1993 (age 32 in 2025), a translator employed by European Language Bridge SPRL. The surnames, ages, occupations and employer differ.\",\"rationale\":\"Because the identifying details in the article do not match those of the customer, the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article refers to Sophie Laurent-Vermeulen, a 52‑year‑old lobbyist, whereas the customer is Sophie Laurent, born 1993 (age 32 in 2025), a translator employed by European Language Bridge SPRL. The surnames, ages, occupations and employer differ.",
+  "rationale": "Because the identifying details in the article do not match those of the customer, the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 503,
+ "output_tokens": 256,
+ "reasoning_tokens": 144,
+ "total_tokens": 759,
+ "latency_s": 0.797,
+ "timestamp": "2026-12-17T22:36:48.264897+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Sophie Laurent, DOB 1993-07-07, age 32 in 2025, city Brussels, occupation Translator, employer European Language Bridge SPRL.\n\nArticle: mentions Sophie Laurent-Vermeulen, 52, lobbyist, Brussels public affairs firm, charged with bribery. Different surname (Laurent-Vermeulen vs Laurent). Age mismatch (52 vs 32). Occupation mismatch (lobbyist vs translator). Employer mismatch. So not same person. Therefore NO_MATCH. Provide confidence high, e.g., 0.95. Evidence: name differs, age, occupation, employer. Rationale: details don't match."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-086",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article identifies Erik Lundgren as a 35‑year‑old IT consultant, whereas the customer profile lists Erik Lundgren born in 1966 (age 58 in 2024), a ship captain employed by Kattegatt Ferry Line AB.\",\"rationale\":\"The name matches but age, occupation, and employer differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article identifies Erik Lundgren as a 35‑year‑old IT consultant, whereas the customer profile lists Erik Lundgren born in 1966 (age 58 in 2024), a ship captain employed by Kattegatt Ferry Line AB.",
+  "rationale": "The name matches but age, occupation, and employer differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 296,
+ "reasoning_tokens": 196,
+ "total_tokens": 810,
+ "latency_s": 0.758,
+ "timestamp": "2026-12-17T22:28:14.769672+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described in the profile. The profile: Erik Lundgren, born 1966-04-18, Swedish, Gothenburg, ship captain, employer Kattegatt Ferry Line AB. The article: Erik Lundgren, 35, IT consultant, charged with invoice fraud. The article says Erik Lundgren, 35, IT consultant. The profile says Erik Lundgren, born 1966-04-18. If article published 2024-09-10, age would be 2024-1966 = 58. So article says 35, which is inconsistent. Also occupation is IT consultant vs ship captain. Employer is not Kattegatt Ferry Line AB. So it's a different person. So NO_MATCH. Confidence high. Evidence: age mismatch, occupation mismatch, employer mismatch. Rationale: The article refers to a different Erik Lundgren. So decision NO_MATCH. Provide JSON."
+}

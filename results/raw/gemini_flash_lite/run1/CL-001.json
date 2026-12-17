@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-001",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1.0, \"evidence\": \"Andrei Cătălin Mureșan, 38, founder of Cluj-Napoca software company Clujsoft Systems, indicted for obtaining European Union grants with forged documents.\", \"rationale\": \"The article explicitly names the bank customer with matching personal and professional details (name, age 38 matching DOB 1987-11-25 in April 2026, city, occupation, and employer) and accuses him of financial crime (EU grant fraud using forged documents).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Andrei Cătălin Mureșan, 38, founder of Cluj-Napoca software company Clujsoft Systems, indicted for obtaining European Union grants with forged documents.",
+  "rationale": "The article explicitly names the bank customer with matching personal and professional details (name, age 38 matching DOB 1987-11-25 in April 2026, city, occupation, and employer) and accuses him of financial crime (EU grant fraud using forged documents)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 460,
+ "output_tokens": 122,
+ "reasoning_tokens": null,
+ "total_tokens": 582,
+ "latency_s": 12.228,
+ "timestamp": "2026-12-17T22:28:29.326347+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

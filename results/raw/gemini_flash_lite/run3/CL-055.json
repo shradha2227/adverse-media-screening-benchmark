@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-055",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Bernhard Kogler, 48, a site manager at construction company Murtal Bau in Graz, went on trial on Wednesday accused of bribing two municipal building inspectors.\", \"rationale\": \"The article's subject matches the customer profile by name, age (48 in Nov 2025 corresponds to a 1977 birth date), occupation (construction site manager), employer (Murtal Bau), and city (Graz), and directly accuses him of bribery, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Bernhard Kogler, 48, a site manager at construction company Murtal Bau in Graz, went on trial on Wednesday accused of bribing two municipal building inspectors.",
+  "rationale": "The article's subject matches the customer profile by name, age (48 in Nov 2025 corresponds to a 1977 birth date), occupation (construction site manager), employer (Murtal Bau), and city (Graz), and directly accuses him of bribery, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 444,
+ "output_tokens": 122,
+ "reasoning_tokens": null,
+ "total_tokens": 566,
+ "latency_s": 0.892,
+ "timestamp": "2026-12-17T23:05:30.034597+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

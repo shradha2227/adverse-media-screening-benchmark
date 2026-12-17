@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-077",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name matches but date of birth (1985 vs 1978), occupation (accountant vs pharmacist), and employer (construction company vs Apteka Mokotów) differ.\",\"rationale\":\"The article refers to a different individual with the same name but distinct personal details, so it does not pertain to the customer in the profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name matches but date of birth (1985 vs 1978), occupation (accountant vs pharmacist), and employer (construction company vs Apteka Mokotów) differ.",
+  "rationale": "The article refers to a different individual with the same name but distinct personal details, so it does not pertain to the customer in the profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 253,
+ "reasoning_tokens": 160,
+ "total_tokens": 772,
+ "latency_s": 0.38,
+ "timestamp": "2026-12-17T22:34:05.363340+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Katarzyna Nowakowska, born 1978-02-14, Polish, Warsaw, pharmacist, employer Apteka Mokotów Sp. z o.o.\n\nArticle: says \"Katarzyna Nowakowska, born 3 November 1985, an accountant at a construction company in Wola district, charged with invoice fraud.\" So name matches but DOB differs (1985 vs 1978). Occupation differs (accountant vs pharmacist). Employer differs. So it's a different person. So NO_MATCH. Confidence high. Evidence: name matches but DOB, occupation, employer differ. Rationale: mismatch in key identifiers. So decision NO_MATCH. Provide JSON."
+}

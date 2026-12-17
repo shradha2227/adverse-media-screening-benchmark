@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-079",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"Jens Hartmann, 44, born on 2 September 1980, car dealer in Dresden, accused of VAT fraud.\", \"rationale\": \"Although the name is identical, the date of birth (2 September 1980 vs 19 July 1980), profession (car dealer vs logistics coordinator), and city (Dresden vs Cologne) do not match the customer profile, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "Jens Hartmann, 44, born on 2 September 1980, car dealer in Dresden, accused of VAT fraud.",
+  "rationale": "Although the name is identical, the date of birth (2 September 1980 vs 19 July 1980), profession (car dealer vs logistics coordinator), and city (Dresden vs Cologne) do not match the customer profile, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 441,
+ "output_tokens": 113,
+ "reasoning_tokens": null,
+ "total_tokens": 554,
+ "latency_s": 2.375,
+ "timestamp": "2026-12-17T23:01:11.450374+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

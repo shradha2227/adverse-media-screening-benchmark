@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-101",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\n  \"decision\": \"MATCH\",\n  \"confidence\": 1.0,\n  \"evidence\": \"Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, charged with commercial fraud and money laundering by Frankfurt prosecutors.\",\n  \"rationale\": \"The article explicitly names the bank customer, matching her name, age (35 on the publication date of 2025-10-09, born 1990-09-14), city, and occupation as the founder of Mainbit Exchange, and accuses her of financial crimes including fraud and money laundering.\"\n}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1.0,
+  "evidence": "Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, charged with commercial fraud and money laundering by Frankfurt prosecutors.",
+  "rationale": "The article explicitly names the bank customer, matching her name, age (35 on the publication date of 2025-10-09, born 1990-09-14), city, and occupation as the founder of Mainbit Exchange, and accuses her of financial crimes including fraud and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 439,
+ "output_tokens": 134,
+ "reasoning_tokens": null,
+ "total_tokens": 573,
+ "latency_s": 0.943,
+ "timestamp": "2026-12-17T23:02:03.457497+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

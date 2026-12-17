@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-029",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 1, \"evidence\": \"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, appeared in the specialised commercial crimes court on charges of corruption and money laundering involving 11 million rand in bribes.\", \"rationale\": \"The identifying details in the article (name, age 50 in 2026 corresponding to DOB 1975-04-02, city of Johannesburg, and employer Highveld Civils) precisely match the customer profile, and the article accuses him of financial crimes including bribery/corruption and money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 1,
+  "evidence": "Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, appeared in the specialised commercial crimes court on charges of corruption and money laundering involving 11 million rand in bribes.",
+  "rationale": "The identifying details in the article (name, age 50 in 2026 corresponding to DOB 1975-04-02, city of Johannesburg, and employer Highveld Civils) precisely match the customer profile, and the article accuses him of financial crimes including bribery/corruption and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 451,
+ "output_tokens": 132,
+ "reasoning_tokens": null,
+ "total_tokens": 583,
+ "latency_s": 1.523,
+ "timestamp": "2026-12-17T22:43:35.422495+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

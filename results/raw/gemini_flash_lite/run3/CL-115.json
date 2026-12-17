@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-115",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"MATCH\", \"confidence\": 0.98, \"evidence\": \"Sasha Ilieva, born in 1974, private notary in Sofia, suspected of certifying forged powers of attorney for selling apartments and moving proceeds through shell companies\", \"rationale\": \"The identifying details (name variant Sasha for Alexandra, birth year 1974, profession as a notary in Sofia) match the customer profile, and the article accuses her of participating in property fraud and money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.98,
+  "evidence": "Sasha Ilieva, born in 1974, private notary in Sofia, suspected of certifying forged powers of attorney for selling apartments and moving proceeds through shell companies",
+  "rationale": "The identifying details (name variant Sasha for Alexandra, birth year 1974, profession as a notary in Sofia) match the customer profile, and the article accuses her of participating in property fraud and money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 437,
+ "output_tokens": 104,
+ "reasoning_tokens": null,
+ "total_tokens": 541,
+ "latency_s": 0.763,
+ "timestamp": "2026-12-17T23:05:58.040639+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

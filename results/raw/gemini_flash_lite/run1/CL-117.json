@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-117",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NO_MATCH\", \"confidence\": 1.0, \"evidence\": \"tax adviser Anna Schmidt, 61, who has run her own practice in the Schwabing district since 1995\", \"rationale\": \"Although the name Anna Schmidt matches, the age (61 vs born in 1999) and occupation (tax adviser running her own practice vs junior UX designer) clearly indicate this is a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 1.0,
+  "evidence": "tax adviser Anna Schmidt, 61, who has run her own practice in the Schwabing district since 1995",
+  "rationale": "Although the name Anna Schmidt matches, the age (61 vs born in 1999) and occupation (tax adviser running her own practice vs junior UX designer) clearly indicate this is a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 434,
+ "output_tokens": 96,
+ "reasoning_tokens": null,
+ "total_tokens": 530,
+ "latency_s": 2.385,
+ "timestamp": "2026-12-17T22:32:06.752152+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

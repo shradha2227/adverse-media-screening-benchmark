@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-001",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Mateo Valenzuela Ortiz, states he is 46 years old, identifies him as the infrastructure procurement director at VíaNorte Concesiones in Guadalajara, and accuses him of bribery and related crimes.\",\"rationale\":\"The article directly matches the customer’s identifying details and accuses him of financial wrongdoing, qualifying it as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Mateo Valenzuela Ortiz, states he is 46 years old, identifies him as the infrastructure procurement director at VíaNorte Concesiones in Guadalajara, and accuses him of bribery and related crimes.",
+  "rationale": "The article directly matches the customer’s identifying details and accuses him of financial wrongdoing, qualifying it as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 546,
+ "output_tokens": 177,
+ "reasoning_tokens": 81,
+ "total_tokens": 723,
+ "latency_s": 0.587,
+ "timestamp": "2026-12-17T22:38:10.528402+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON with decision, confidence, evidence, rationale. The article is about Mateo Valenzuela Ortiz, matches profile. It accuses him of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses him of financial crime. Provide JSON. Ensure compact formatting."
+}

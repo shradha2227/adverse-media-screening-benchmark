@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-084",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name: Dimitrios Papakostas; Age: 51 (DOB 1973-01-22); Occupation: fuel trader; Employer: Thermaikos Energy Trading; City: Thessaloniki; Article accuses him of carousel VAT fraud.\",\"rationale\":\"The article directly references the customer’s name, age, occupation, employer, and location, and accuses him of financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name: Dimitrios Papakostas; Age: 51 (DOB 1973-01-22); Occupation: fuel trader; Employer: Thermaikos Energy Trading; City: Thessaloniki; Article accuses him of carousel VAT fraud.",
+  "rationale": "The article directly references the customer’s name, age, occupation, employer, and location, and accuses him of financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 273,
+ "reasoning_tokens": 164,
+ "total_tokens": 802,
+ "latency_s": 0.511,
+ "timestamp": "2026-12-17T22:29:28.550283+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about a fuel trader named Dimitrios Papakostas, 51, chief executive of Thermaikos Energy Trading, arrested over alleged carousel VAT fraud. The customer profile: Full name: Dimitrios Papakostas, DOB 1973-01-22 (so age 51 in 2024). Nationality Greek. City Thessaloniki. Occupation Fuel trader. Employer Thermaikos Energy Trading S.A. So matches. The article accuses him of financial crime (carousel VAT fraud). So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, city, occupation. Rationale: article matches profile and accuses him of financial crime. Provide JSON. Ensure compact JSON."
+}

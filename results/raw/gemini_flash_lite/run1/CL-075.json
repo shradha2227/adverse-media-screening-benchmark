@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-075",
+ "model_key": "gemini_flash_lite",
+ "model_id": "models/gemini-3.5-flash-lite",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\": \"NOT_ADVERSE\", \"confidence\": 1.0, \"evidence\": \"Bodega Sierras Chicas, the family winery run by Rafael Domínguez Ortiz, 57, has signed agreements to export its red wines to Japan and South Korea.\", \"rationale\": \"The article is about the correct customer, Rafael Domínguez Ortiz, but it is a positive business story regarding the expansion of his winery's exports and contains no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 1.0,
+  "evidence": "Bodega Sierras Chicas, the family winery run by Rafael Domínguez Ortiz, 57, has signed agreements to export its red wines to Japan and South Korea.",
+  "rationale": "The article is about the correct customer, Rafael Domínguez Ortiz, but it is a positive business story regarding the expansion of his winery's exports and contains no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 439,
+ "output_tokens": 99,
+ "reasoning_tokens": null,
+ "total_tokens": 538,
+ "latency_s": 0.952,
+ "timestamp": "2026-12-17T22:36:03.670916+00:00",
+ "finish_reason": "FinishReason.STOP",
+ "reasoning_text": null
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-026",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Ananya Deshmukh, a 42-year-old CTO at Veloce Logic Dynamics in Pune, and honors her for a green computing initiative; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The profile matches the individual in the article, but the content is positive and does not allege any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Ananya Deshmukh, a 42-year-old CTO at Veloce Logic Dynamics in Pune, and honors her for a green computing initiative; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The profile matches the individual in the article, but the content is positive and does not allege any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 538,
+ "output_tokens": 230,
+ "reasoning_tokens": 127,
+ "total_tokens": 768,
+ "latency_s": 0.548,
+ "timestamp": "2026-12-17T22:33:14.324416+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Ananya Deshmukh, matches name, age 42 (DOB 1982 => in 2024 age 42), city Pune, occupation CTO at Veloce Logic Dynamics. The article is positive, honoring for green computing. No accusation of financial crime. So decision: NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions her name, title, employer, age, city, and that she is honored, no accusations. Rationale: matches profile, but no adverse content. Provide JSON."
+}

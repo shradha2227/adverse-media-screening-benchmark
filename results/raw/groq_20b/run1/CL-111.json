@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-111",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Prosecutors in Santiago charged Carlos Ibarra Rojas, 59, procurement director of Cordillera Cobre Andina, with bribery\",\"rationale\":\"The article identifies the same individual with matching name, age, occupation, employer, and accuses him of bribery.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Prosecutors in Santiago charged Carlos Ibarra Rojas, 59, procurement director of Cordillera Cobre Andina, with bribery",
+  "rationale": "The article identifies the same individual with matching name, age, occupation, employer, and accuses him of bribery."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 393,
+ "reasoning_tokens": 313,
+ "total_tokens": 926,
+ "latency_s": 0.738,
+ "timestamp": "2026-12-17T22:31:32.372472+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Carlos Ibarra Rojas, DOB 1964-09-09, age 59 in 2024. City Santiago. Occupation procurement director. Employer Cordillera Cobre Andina S.A.\n\nArticle: \"Mining procurement chief formalised for kickbacks\" - says prosecutors in Santiago charged Carlos Ibarra Rojas, 59, procurement director of copper miner Cordillera Cobre Andina, with bribery. So matches. It's adverse media: accuses him of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: article says prosecutors charged him, etc. Rationale: article matches name, age, occupation, employer, location, and accuses him of bribery.\n\nReturn JSON. Ensure no extra text. Use compact formatting: no line breaks? But JSON can have line breaks but it's okay. But \"compact\" means minimal whitespace. We'll produce single line JSON.\n\nLet's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Prosecutors in Santiago charged Carlos Ibarra Rojas, 59, procurement director of Cordillera Cobre Andina, with bribery\",\"rationale\":\"The article identifies the same individual with matching name, age, occupation, employer, and accuses him of bribery.\"}\n\nCheck JSON: keys are strings. Values: decision string, confidence number, evidence string, rationale string. All good."
+}

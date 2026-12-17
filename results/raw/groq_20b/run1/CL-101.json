@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-101",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Frankfurt prosecutors have charged Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, with commercial fraud and money laundering.\",\"rationale\":\"The article matches the customer’s name, age, occupation, employer, and city, and it accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Frankfurt prosecutors have charged Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, with commercial fraud and money laundering.",
+  "rationale": "The article matches the customer’s name, age, occupation, employer, and city, and it accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 374,
+ "reasoning_tokens": 291,
+ "total_tokens": 894,
+ "latency_s": 0.541,
+ "timestamp": "2026-12-17T22:38:16.529208+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Hannah Feldmann, born 1990-09-14, German, Frankfurt, Crypto exchange founder, employer Mainbit Exchange GmbH.\n\nArticle: \"Mainbit founder charged with fraud and money laundering\". Body: Frankfurt prosecutors have charged Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, with commercial fraud and money laundering. The indictment alleges that Mainbit used customer deposits to cover trading losses while publishing false reserve reports, and that the exchange knowingly processed payments for online investment scams. About 18,000 customers lost access to their funds when the platform froze withdrawals last spring. The financial regulator had earlier ordered Mainbit to strengthen its customer checks. Feldmann has said through her lawyer that the losses were the result of a market crash, not deliberate deception.\n\nWe compare: name matches, age 35 matches birth year 1990 (2025-09-14 would be 35). City Frankfurt matches. Occupation: founder of crypto exchange matches. Employer: Mainbit Exchange GmbH matches. So it's a match. The article accuses her of fraud and money laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article: name, age, founder, managing director, charges. Rationale: matches all identifying details and accuses of financial crime. Provide JSON."
+}

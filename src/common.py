@@ -64,6 +64,25 @@ def classify_error(status, message):
     return "fatal"
 
 
+REDACTIONS = [
+    (re.compile(r"org_[0-9A-Za-z]{10,}"), "org_REDACTED"),                     # Groq organisation IDs
+    (re.compile(r"projects/[0-9A-Za-z_-]+"), "projects/REDACTED"),              # Google Cloud project IDs/numbers
+    (re.compile(r"(project[_ ]?(?:id|number)[\"' :=]+)[0-9A-Za-z_-]+", re.I), r"\1REDACTED"),
+    (re.compile(r"\b\d{10,}\b"), "<number REDACTED>"),                         # long numbers, e.g. project numbers
+    (re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}"), "<email REDACTED>"),
+    (re.compile(r"gsk_[A-Za-z0-9]{10,}|AIza[0-9A-Za-z_-]{20,}"), "<key REDACTED>"),
+]
+
+
+def redact(text):
+    """Remove account identifiers (Groq org IDs, Google project IDs/numbers, emails, keys) from error text
+    before it is written to any log."""
+    text = str(text or "")
+    for pattern, replacement in REDACTIONS:
+        text = pattern.sub(replacement, text)
+    return text
+
+
 def retry_after_seconds(message, headers=None):
     """Read a server-suggested wait from a retry-after header or a 'retryDelay: 30s' / 'retry in 30s' text."""
     if headers:
