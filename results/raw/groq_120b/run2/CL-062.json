@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-062",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Normand Gagnon-Roy, a 59‑year‑old construction executive, as the person convicted of bribery and fraud; none of the identifying details (name, age, occupation, employer) match Chloé Lemaire.\",\"rationale\":\"The article concerns a different individual, so it does not pertain to the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Normand Gagnon-Roy, a 59‑year‑old construction executive, as the person convicted of bribery and fraud; none of the identifying details (name, age, occupation, employer) match Chloé Lemaire.",
+  "rationale": "The article concerns a different individual, so it does not pertain to the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 526,
+ "output_tokens": 250,
+ "reasoning_tokens": 151,
+ "total_tokens": 776,
+ "latency_s": 0.803,
+ "timestamp": "2026-12-18T23:35:00.795070+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Chloé Lemaire, 1990-01-17, Canadian, Montreal, graphic designer, employer Studio Mile-End Design.\n\nArticle: about Normand Gagnon-Roy, 59, construction executive, guilty of bribery and fraud. No mention of Chloé. So not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Normand Gagnon-Roy, age 59, construction executive, not matching name, age, occupation, employer.\n\nRationale: No identifying details match.\n\nReturn JSON."
+}

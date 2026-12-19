@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-114",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ramón Esquivel Trejo, age 52, owner of Monterrey fuel distributor Norte Combustibles Regios, and accuses him of laundering money for a criminal organisation, matching the profile details (name, age, city, occupation, employer).\",\"rationale\":\"The identified individual in the article is the same as the customer and is accused of money laundering, a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ramón Esquivel Trejo, age 52, owner of Monterrey fuel distributor Norte Combustibles Regios, and accuses him of laundering money for a criminal organisation, matching the profile details (name, age, city, occupation, employer).",
+  "rationale": "The identified individual in the article is the same as the customer and is accused of money laundering, a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 239,
+ "reasoning_tokens": 134,
+ "total_tokens": 772,
+ "latency_s": 0.588,
+ "timestamp": "2026-12-18T23:27:44.306723+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Ramón Esquivel Trejo, DOB 1972-10-19, age 52 in 2024 (makes sense), city Monterrey, occupation fuel distributor, employer Norte Combustibles Regios S.A. de C.V. Article mentions \"owner of Monterrey fuel distributor Norte Combustibles Regios\" and name matches. Accuses him of laundering money for a criminal organization. That's financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, company, location, accusation. Rationale: matches details and accusations. Provide JSON."
+}

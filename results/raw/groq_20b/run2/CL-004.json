@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-004",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Juliana Mendez da Rocha, a 29‑year‑old investment promoter, whereas the customer profile is Juliana Mendes, a physiotherapist born in 1986 and employed at Clínica Movimento Botafogo.\",\"rationale\":\"The name, age, occupation, and employer in the article do not match those of the customer, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Juliana Mendez da Rocha, a 29‑year‑old investment promoter, whereas the customer profile is Juliana Mendes, a physiotherapist born in 1986 and employed at Clínica Movimento Botafogo.",
+  "rationale": "The name, age, occupation, and employer in the article do not match those of the customer, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 252,
+ "reasoning_tokens": 148,
+ "total_tokens": 761,
+ "latency_s": 0.699,
+ "timestamp": "2026-12-18T23:41:50.566143+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Juliana Mendes, born 1986-11-12, Brazilian, Rio de Janeiro, physiotherapist, employer: Clínica Movimento Botafogo.\n\nArticle: \"Juliana Mendez da Rocha, 29, investment promoter, charged with fraud.\" Name: Juliana Mendez da Rocha. Age 29. Born? Not given. Occupation: investment promoter. Not physiotherapist. Employer not mentioned. So it's a different person. So NO_MATCH. Confidence high. Evidence: name mismatch, occupation mismatch. Rationale: The article refers to a different Juliana Mendez da Rocha, not the physiotherapist. So decision NO_MATCH. Provide JSON."
+}

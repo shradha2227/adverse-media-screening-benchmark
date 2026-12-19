@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-054",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes a 27‑year‑old Michael Brennan living in Tallaght and working part‑time at a gym, whereas the customer profile is a 1958‑born retired civil engineer from Dublin.\",\"rationale\":\"The age, occupation, and residence details do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes a 27‑year‑old Michael Brennan living in Tallaght and working part‑time at a gym, whereas the customer profile is a 1958‑born retired civil engineer from Dublin.",
+  "rationale": "The age, occupation, and residence details do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 218,
+ "reasoning_tokens": 123,
+ "total_tokens": 747,
+ "latency_s": 2.213,
+ "timestamp": "2026-12-18T23:41:56.566261+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Michael Brennan, born 1958-03-14, Irish, Dublin, retired civil engineer, no employer. The article: \"Dublin man, 27, charged with laundering scam proceeds\" - age 27, not 1958 birth. So it's a different Michael Brennan. So NO_MATCH. Confidence high. Evidence: age mismatch, occupation mismatch. Rationale: article refers to a 27-year-old, not the retired civil engineer born 1958. So decision NO_MATCH. Provide JSON."
+}

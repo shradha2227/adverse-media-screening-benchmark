@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-057",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.98,\"evidence\":\"The article names Sandeep Varma, age 28, a real estate agent, whereas the customer is Sandeep Varma, born 1971 (age 55 in 2026), a bank auditor at Deccan Cooperative Bank.\",\"rationale\":\"Age and occupation differences show the person in the article is not the same as the customer, so the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.98,
+  "evidence": "The article names Sandeep Varma, age 28, a real estate agent, whereas the customer is Sandeep Varma, born 1971 (age 55 in 2026), a bank auditor at Deccan Cooperative Bank.",
+  "rationale": "Age and occupation differences show the person in the article is not the same as the customer, so the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 284,
+ "reasoning_tokens": 177,
+ "total_tokens": 793,
+ "latency_s": 0.982,
+ "timestamp": "2026-12-18T23:31:38.287639+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Sandeep Varma, DOB 1971-05-30, age 55 in 2026, lives in Hyderabad, occupation bank auditor, employer Deccan Cooperative Bank.\n\nArticle: Hyderabad real estate agent arrested in land fraud. Name Sandeep Varma, age 28, occupation real estate agent, not auditor. Age mismatch (28 vs 55). Occupation mismatch. So not same person. The article accuses someone of financial crime (land fraud). That person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.98.\n\nEvidence: name matches but age and occupation differ; customer is 55-year-old bank auditor, article describes 28-year-old real estate agent.\n\nRationale: mismatch in age and occupation indicates different individual.\n\nReturn JSON."
+}

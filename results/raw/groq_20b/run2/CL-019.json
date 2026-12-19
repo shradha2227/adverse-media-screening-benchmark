@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-019",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Mei-Hua Chen, 45, factory manager at Dadu Precision Bicycle in Taichung, promoted to general manager of new plant; article highlights achievements and future plans, no mention of wrongdoing\",\"rationale\":\"The article is a positive profile of the customer with no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Mei-Hua Chen, 45, factory manager at Dadu Precision Bicycle in Taichung, promoted to general manager of new plant; article highlights achievements and future plans, no mention of wrongdoing",
+  "rationale": "The article is a positive profile of the customer with no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 519,
+ "output_tokens": 182,
+ "reasoning_tokens": 96,
+ "total_tokens": 701,
+ "latency_s": 1.225,
+ "timestamp": "2026-12-18T23:40:52.555745+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Mei-Hua Chen, a factory manager at Dadu Precision Bicycle Co. in Taichung. The article is positive, about promotion. No accusations of financial crime. So it's NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article is positive, no wrongdoing. Provide JSON. Ensure compact JSON."
+}

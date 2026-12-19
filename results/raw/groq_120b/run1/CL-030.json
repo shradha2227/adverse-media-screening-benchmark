@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-030",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ebenezer Quaye, a 54‑year‑old timber exporter in Takoradi, charged with bribery; the customer is Kofi Boateng, a 45‑year‑old secondary school headmaster at Sekondi Methodist Secondary School.\",\"rationale\":\"Since the person accused is different from the customer in name, age, occupation, and employer, the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ebenezer Quaye, a 54‑year‑old timber exporter in Takoradi, charged with bribery; the customer is Kofi Boateng, a 45‑year‑old secondary school headmaster at Sekondi Methodist Secondary School.",
+  "rationale": "Since the person accused is different from the customer in name, age, occupation, and employer, the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 248,
+ "reasoning_tokens": 138,
+ "total_tokens": 768,
+ "latency_s": 1.529,
+ "timestamp": "2026-12-18T23:24:42.322534+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Kofi Boateng. Article is about Ebenezer Quaye, timber exporter, age 54, in Takoradi. Customer is Kofi Boateng, headmaster, born 1979 (age 45 in 2024). Different name, occupation, employer. So not match. The article accuses someone of financial crime (bribery). That person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name mismatch, occupation mismatch, age mismatch.\n\nRationale: The article mentions Ebenezer Quaye, not Kofi Boateng, etc.\n\nReturn JSON."
+}

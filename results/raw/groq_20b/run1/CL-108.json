@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-108",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Christian Bækgaard, a former shipping executive, and contains no reference to Margarethe Holm or any of her identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Christian Bækgaard, a former shipping executive, and contains no reference to Margarethe Holm or any of her identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 186,
+ "reasoning_tokens": 110,
+ "total_tokens": 708,
+ "latency_s": 0.563,
+ "timestamp": "2026-12-18T23:31:48.797400+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Margarethe Holm, born 1962-11-30, Danish, Odense, librarian, employer Odense Central Library.\n\nArticle: about Christian Bækgaard, 61, former shipping executive, fined for bribery. No mention of Margarethe Holm. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Christian Bækgaard, not Margarethe. Rationale: no matching details. Provide JSON."
+}

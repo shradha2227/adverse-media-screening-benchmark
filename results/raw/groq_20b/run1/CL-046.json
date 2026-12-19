@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-046",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses shipping broker Dieter Wollmann, 58, charged with sanctions breaches, with no mention of Laura Kessler or any matching personal details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses shipping broker Dieter Wollmann, 58, charged with sanctions breaches, with no mention of Laura Kessler or any matching personal details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 168,
+ "reasoning_tokens": 89,
+ "total_tokens": 690,
+ "latency_s": 0.426,
+ "timestamp": "2026-12-18T23:29:08.628824+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Laura Kessler, marine biologist, born 1984, Hamburg. Article: about shipping broker Dieter Wollmann, 58, charged with sanctions breaches. No mention of Laura Kessler. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Dieter Wollmann, not Laura. Rationale: no matching details."
+}

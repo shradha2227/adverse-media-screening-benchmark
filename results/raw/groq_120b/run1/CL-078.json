@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-078",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to a 49‑year‑old Hans Peter Keller who is a commodity trader, implying a birth year around 1976, whereas the customer is Hans‑Peter Keller born in 1957, a retired chemist. The occupations and ages do not align.\",\"rationale\":\"Because the identifying details (age, occupation) differ, the person in the article is not the same as the customer, so the article does not constitute adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to a 49‑year‑old Hans Peter Keller who is a commodity trader, implying a birth year around 1976, whereas the customer is Hans‑Peter Keller born in 1957, a retired chemist. The occupations and ages do not align.",
+  "rationale": "Because the identifying details (age, occupation) differ, the person in the article is not the same as the customer, so the article does not constitute adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 289,
+ "reasoning_tokens": 169,
+ "total_tokens": 803,
+ "latency_s": 0.871,
+ "timestamp": "2026-12-18T23:28:44.309672+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer. Customer: Hans-Peter Keller, born 1957-10-03, retired chemist, Swiss, Basel. Article: Hans Peter Keller, 49, commodity trader at Basel trading house, charged with bribery. Age 49 in 2025 => birth year ~1976, not 1957. Occupation different (commodity trader vs retired chemist). Also name missing hyphen? \"Hans Peter Keller\" vs \"Hans-Peter Keller\". Could be same person? But age mismatch and occupation mismatch. So likely NO_MATCH. The article accuses someone of financial crime, but not this customer. So decision NO_MATCH. Confidence maybe 0.95. Evidence: age 49, occupation commodity trader, not retired chemist, birth year mismatch. Provide JSON."
+}

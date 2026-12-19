@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-043",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Naveed Siddiqui, a Karachi currency dealer, and contains no reference to Tariq Hussain or any of his identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile, so it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Naveed Siddiqui, a Karachi currency dealer, and contains no reference to Tariq Hussain or any of his identifying details.",
+  "rationale": "The subject of the article does not match the customer profile, so it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 513,
+ "output_tokens": 182,
+ "reasoning_tokens": 105,
+ "total_tokens": 695,
+ "latency_s": 0.856,
+ "timestamp": "2026-12-18T23:43:29.249148+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Tariq Hussain, born 1988-06-02, Pakistani, Lahore, textile engineer, employer Ravi Weaving Mills Ltd. Article: about Karachi currency dealer Naveed Siddiqui, 57, arrested for illegal transfers. No mention of Tariq Hussain. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Naveed Siddiqui, not Tariq. Rationale: no matching details."
+}

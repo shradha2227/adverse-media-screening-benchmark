@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-090",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Leila Bensaid, 40, manager of a boutique hotel run by Riad Zitoun Hospitality in Marrakesh, receiving an international award for sustainable tourism and describing her initiatives; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive profile highlighting her achievements, not alleging any financial crime, thus it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Leila Bensaid, 40, manager of a boutique hotel run by Riad Zitoun Hospitality in Marrakesh, receiving an international award for sustainable tourism and describing her initiatives; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive profile highlighting her achievements, not alleging any financial crime, thus it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 533,
+ "output_tokens": 219,
+ "reasoning_tokens": 105,
+ "total_tokens": 752,
+ "latency_s": 6.703,
+ "timestamp": "2026-12-18T23:30:38.287270+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is positive, about sustainable tourism award. No accusation of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Leila Bensaid, 40, manager of boutique hotel run by Riad Zitoun Hospitality in Marrakesh, award for sustainable tourism, etc.\n\nRationale: article is positive, no allegations.\n\nReturn JSON."
+}

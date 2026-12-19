@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-015",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Min-Jun Hwang, a 45-year-old hedge fund founder of Apex Digital Capital, whereas the customer is Sun-Woo Park, a 1991-born software developer at NexaWave Tech in Busan.\",\"rationale\":\"The identified individual, name, age, occupation, and employer do not match the customer's profile, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Min-Jun Hwang, a 45-year-old hedge fund founder of Apex Digital Capital, whereas the customer is Sun-Woo Park, a 1991-born software developer at NexaWave Tech in Busan.",
+  "rationale": "The identified individual, name, age, occupation, and employer do not match the customer's profile, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 205,
+ "reasoning_tokens": 103,
+ "total_tokens": 743,
+ "latency_s": 0.619,
+ "timestamp": "2026-12-18T23:34:45.794558+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Sun-Woo Park, born 1991-08-22, South Korean, Busan, software developer at NexaWave Tech.\n\nArticle: about Min-Jun Hwang, 45, hedge fund founder, Apex Digital Capital, in Seoul. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, age, occupation, employer. Rationale: article concerns different person.\n\nReturn JSON."
+}

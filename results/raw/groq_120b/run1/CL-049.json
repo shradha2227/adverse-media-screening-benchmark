@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-049",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Kwabena Owusu as a 69‑year‑old retired schoolteacher and council adviser, whereas the customer is a 38‑year‑old mobile phone retailer born in 1988; the ages and occupations do not match despite sharing a name and city.\",\"rationale\":\"Key identifying details (age and occupation) differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Kwabena Owusu as a 69‑year‑old retired schoolteacher and council adviser, whereas the customer is a 38‑year‑old mobile phone retailer born in 1988; the ages and occupations do not match despite sharing a name and city.",
+  "rationale": "Key identifying details (age and occupation) differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 260,
+ "reasoning_tokens": 156,
+ "total_tokens": 782,
+ "latency_s": 0.696,
+ "timestamp": "2026-12-18T23:29:23.284075+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Kwabena Owulo? Actually profile: Kwabena Owusu, DOB 1988-11-11, age would be 38 in 2026. City Kumasi, occupation mobile phone retailer, employer Owusu Mobile World.\n\nArticle: Kwabena Owusu, 69, adviser to council, retired schoolteacher. Different age (69 vs 38), different occupation, different employer. Same name and city Kumasi, but age mismatch and occupation mismatch. Likely not same person. So NO_MATCH. Confidence high maybe 0.95. Evidence: age 69 vs 38, retired schoolteacher vs mobile phone retailer. Rationale: mismatched identifying details.\n\nReturn JSON."
+}

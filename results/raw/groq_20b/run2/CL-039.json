@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-039",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Article states that customs review found no irregularities at Omar Haddadi’s company and he was cleared to resume shipments.\",\"rationale\":\"The piece reports a positive outcome for the customer, with no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Article states that customs review found no irregularities at Omar Haddadi’s company and he was cleared to resume shipments.",
+  "rationale": "The piece reports a positive outcome for the customer, with no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 522,
+ "output_tokens": 152,
+ "reasoning_tokens": 83,
+ "total_tokens": 674,
+ "latency_s": 0.289,
+ "timestamp": "2026-12-18T23:36:39.645749+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Omar Haddadi, an olive oil exporter, but it says he was cleared, no accusations. So it's NOT_ADVERSE. Provide JSON with confidence. The evidence: article says no irregularities found, cleared. Rationale: article is about him but no accusations. Confidence maybe 0.95. Ensure JSON is compact."
+}

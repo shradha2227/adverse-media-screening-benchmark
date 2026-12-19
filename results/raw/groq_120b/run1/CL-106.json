@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-106",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article charges fuel company owner Zbigniew Pawlak, age 49, with VAT fraud; there is no mention of Agnieszka Wrona or any matching identifiers.\",\"rationale\":\"The names, ages, and occupations do not match the customer profile, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article charges fuel company owner Zbigniew Pawlak, age 49, with VAT fraud; there is no mention of Agnieszka Wrona or any matching identifiers.",
+  "rationale": "The names, ages, and occupations do not match the customer profile, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 524,
+ "output_tokens": 233,
+ "reasoning_tokens": 145,
+ "total_tokens": 757,
+ "latency_s": 1.13,
+ "timestamp": "2026-12-18T23:25:58.117537+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Agnieszka Wrona. Article is about Zbigniew Pawlak, fuel company owner, age 49, in Kraków. Customer is Agnieszka Wrona, born 1975-12-05 (age 50 in 2026), city Kraków, occupation university lecturer. No match on name. So it's not about the customer. The article accuses someone of financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Zbigniew Pawlak, not Agnieszka Wrona.\n\nRationale: No identifying details match.\n\nReturn JSON."
+}

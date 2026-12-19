@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-104",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Mehmet Yalçınkaya, 45, customs broker at Egeport Customs Services in Izmir, detained for bribery allegations\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, employer, and location, and accuses him of bribery, meeting the criteria for adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Mehmet Yalçınkaya, 45, customs broker at Egeport Customs Services in Izmir, detained for bribery allegations",
+  "rationale": "The article directly identifies the customer by name, age, occupation, employer, and location, and accuses him of bribery, meeting the criteria for adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 217,
+ "reasoning_tokens": 126,
+ "total_tokens": 760,
+ "latency_s": 0.678,
+ "timestamp": "2026-12-18T23:30:56.991965+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. The article is about Mehmet Yalçınkaya, matches name, age 45 (born 1980-12-14 would be 45 in Feb 2026). Occupation customs broker, employer Egeport Customs Services Ltd. City Izmir. The article accuses him of bribery. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city, bribery allegations. Rationale: article matches profile and accuses him of bribery. Provide JSON. Ensure compact formatting."
+}

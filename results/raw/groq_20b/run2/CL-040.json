@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-040",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with embezzlement; matches Margaret Anne Holloway (born 1958-12-03, Halifax, bookkeeper, Harbourview Dental Clinic).\",\"rationale\":\"All identifying details align and the article accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with embezzlement; matches Margaret Anne Holloway (born 1958-12-03, Halifax, bookkeeper, Harbourview Dental Clinic).",
+  "rationale": "All identifying details align and the article accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 247,
+ "reasoning_tokens": 155,
+ "total_tokens": 770,
+ "latency_s": 0.433,
+ "timestamp": "2026-12-18T23:35:17.286962+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. Customer profile: Margaret Anne Holloway, born 1958-12-03, Canadian, Halifax, bookkeeper, Harbourview Dental Clinic.\n\nArticle: Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with embezzlement. Peggy is likely Margaret? Peggy is nickname for Margaret. Age 65 matches birth year 1958-12-03 (2024-06-12 age 65). So matches. Article accuses her of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: matches all identifying details and accuses of fraud. Provide JSON."
+}

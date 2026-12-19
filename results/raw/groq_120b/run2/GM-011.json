@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-011",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.98,\"evidence\":\"The article identifies a 35-year-old chief mining engineer for Zimbazi Mineral Resources in Harare named \\\"T.C. Mutambara\\\", matching the customer's name, age, occupation, employer, and city, and accuses him of sanctions evasion and illegal mineral export schemes.\",\"rationale\":\"The details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.98,
+  "evidence": "The article identifies a 35-year-old chief mining engineer for Zimbazi Mineral Resources in Harare named \"T.C. Mutambara\", matching the customer's name, age, occupation, employer, and city, and accuses him of sanctions evasion and illegal mineral export schemes.",
+  "rationale": "The details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 549,
+ "output_tokens": 243,
+ "reasoning_tokens": 140,
+ "total_tokens": 792,
+ "latency_s": 2.606,
+ "timestamp": "2026-12-18T23:35:08.295513+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Tariro Chiedza Mutambara, DOB 1989-08-05, age would be 35 in 2024 (2024-08-05 would be 35). Article says 35-year-old, chief mining engineer for Zimbazi Mineral Resources, identified as \"T.C. Mutambara\". That matches initials and surname. Likely same person. Accusations: sanctions evasion, illegal mineral export, financial crime. So decision MATCH. Confidence high, maybe 0.98. Evidence: name, age, occupation, employer, location. Provide JSON."
+}

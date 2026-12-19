@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-020",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Nomvula Dlamini, a senior finance official, as the person arrested for fraud; Sipho Ndlovu is not mentioned and has different name, occupation (electrician), and employer.\",\"rationale\":\"Since the accused individual does not match the customer's identifying details, the article does not pertain to Sipho Ndlovu.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Nomvula Dlamini, a senior finance official, as the person arrested for fraud; Sipho Ndlovu is not mentioned and has different name, occupation (electrician), and employer.",
+  "rationale": "Since the accused individual does not match the customer's identifying details, the article does not pertain to Sipho Ndlovu."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 218,
+ "reasoning_tokens": 123,
+ "total_tokens": 736,
+ "latency_s": 0.886,
+ "timestamp": "2026-12-18T23:30:08.285887+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Sipho Ndlovu. Article is about Nomvula Dlamini, a senior finance official, age 47, arrested for fraud. No mention of Sipho Ndlovu. So it's not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision = NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Nomvula Dlamini, not Sipho Ndlovu; details differ (name, occupation, city). Rationale: No matching identifiers.\n\nReturn JSON."
+}

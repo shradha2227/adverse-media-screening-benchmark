@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-036",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, accused of bribery\",\"rationale\":\"The article matches the customer’s name (nickname), age, occupation, employer, and city, and it accuses him of financial crime (bribery).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, accused of bribery",
+  "rationale": "The article matches the customer’s name (nickname), age, occupation, employer, and city, and it accuses him of financial crime (bribery)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 531,
+ "output_tokens": 341,
+ "reasoning_tokens": 257,
+ "total_tokens": 872,
+ "latency_s": 0.497,
+ "timestamp": "2026-12-18T23:33:34.665852+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Francisco Javier Ruiz Ortega, born 1976-09-28, Spanish, Seville, Business development director, employer Bética Solar S.L.\n\nArticle: \"Solar executive 'Paco' Ruiz investigated for bribing council officials\". Body: \"Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, for allegedly bribing local officials to speed up planning permits.\" So Paco Ruiz is 48. The birth date: 1976-09-28. In 2025, age would be 48 (2025-1976=49, but before September 28, 2025, age 48). So matches age. Name: Francisco Javier Ruiz Ortega. Article uses Paco Ruiz. Paco is nickname for Francisco. So matches. Occupation: business development director. Employer: Bética Solar. City: Seville. So matches. The article accuses him of bribery. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article: name, age, occupation, employer. Rationale: matches all identifying details and accuses of bribery. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-045",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article mentions Tomás Ó Dálaigh, a 60‑year‑old retired Garda detective from Limerick, publishing a memoir about his fraud investigations; it does not allege any wrongdoing by him.\",\"rationale\":\"The piece profiles the customer’s career and book launch, with no accusations of financial crime, so it is not adverse media.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article mentions Tomás Ó Dálaigh, a 60‑year‑old retired Garda detective from Limerick, publishing a memoir about his fraud investigations; it does not allege any wrongdoing by him.",
+  "rationale": "The piece profiles the customer’s career and book launch, with no accusations of financial crime, so it is not adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 523,
+ "output_tokens": 260,
+ "reasoning_tokens": 163,
+ "total_tokens": 783,
+ "latency_s": 1.136,
+ "timestamp": "2026-12-18T23:28:51.810088+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. Customer: Tomás Ó Dálaigh, born 1964-02-07, age 60 in 2024, retired police detective, Limerick.\n\nArticle: about Tomás Ó Dálaigh, 60, retired Garda detective from Limerick, published memoir about fraud investigations. It does not accuse him of financial crime; rather he is describing his investigations. So it's about the customer, but not adverse (no accusation). So decision: NOT_ADVERSE.\n\nConfidence high, maybe 0.98.\n\nEvidence: article mentions his name, age, retired detective, Limerick, memoir about fraud investigations, not accusing him.\n\nRationale: The article is about his memoir, not accusing him.\n\nReturn JSON."
+}

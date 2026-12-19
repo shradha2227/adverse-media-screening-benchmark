@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-060",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Neil Parker as a 54‑year‑old financial adviser from Reading, born 4 February 1970, who ran a wealth‑management firm. The customer profile lists Neil Parker as a 53‑year‑old hospital porter living in Newcastle, born 21 October 1970, employed by Tyneside General Hospital. Occupation, city, employer and date of birth do not match.\",\"rationale\":\"Despite sharing the same name, the differing personal details show the article refers to a different individual, so it is not adverse media about the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Neil Parker as a 54‑year‑old financial adviser from Reading, born 4 February 1970, who ran a wealth‑management firm. The customer profile lists Neil Parker as a 53‑year‑old hospital porter living in Newcastle, born 21 October 1970, employed by Tyneside General Hospital. Occupation, city, employer and date of birth do not match.",
+  "rationale": "Despite sharing the same name, the differing personal details show the article refers to a different individual, so it is not adverse media about the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 323,
+ "reasoning_tokens": 178,
+ "total_tokens": 845,
+ "latency_s": 0.924,
+ "timestamp": "2026-12-18T23:32:15.790364+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Neil Parker, DOB 1970-10-21, British, city Newcastle, occupation hospital porter, employer Tyneside General Hospital.\n\nArticle: Neil Parker, 54, financial adviser from Reading, born 4 February 1970, runs Parker & Partners Wealth, location Reading. Different occupation, location, employer, DOB different (article says 4 Feb 1970 vs profile 21 Oct 1970). Age matches roughly (54 in 2024). Name same but other details differ. So not same person. The article accuses financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nEvidence: name same but DOB different, occupation different, city different.\n\nRationale: mismatched personal details indicate different individual.\n\nReturn JSON."
+}

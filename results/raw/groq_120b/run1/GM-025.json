@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-025",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Farid Mansoor as a 38-year-old operations manager for Aerotech Matrix FZE in Singapore, whereas the customer is a 59-year-old petroleum geologist living in Calgary and employed by Athabasca Energy Exploration.\",\"rationale\":\"The name matches but the age, occupation, employer, and location differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Farid Mansoor as a 38-year-old operations manager for Aerotech Matrix FZE in Singapore, whereas the customer is a 59-year-old petroleum geologist living in Calgary and employed by Athabasca Energy Exploration.",
+  "rationale": "The name matches but the age, occupation, employer, and location differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 546,
+ "output_tokens": 274,
+ "reasoning_tokens": 174,
+ "total_tokens": 820,
+ "latency_s": 0.83,
+ "timestamp": "2026-12-18T23:30:15.786273+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Farid Mansoor, DOB 1965-09-18, age would be 59 in 2025 (2025-1965=60, but birthday Sep 18, article published Aug 11, so age 59). Occupation: Petroleum Geologist, employer Athabasca Energy Exploration, city Calgary, nationality Canadian.\n\nArticle: Farid Mansoor, 38-year-old operations manager for Aerotech Matrix FZE, procurement specialist, charges in Singapore. Age 38, different occupation, employer, location. Name matches but other details differ significantly. Likely not same person. So decision NO_MATCH. Confidence high maybe 0.95. Evidence: age mismatch, occupation, employer, location. Rationale: despite same name, details don't align.\n\nReturn JSON."
+}

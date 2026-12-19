@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-014",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name \\\"Mo Rashidi\\\" matches Mohammed Tariq Al‑Rashidi; age 40 in 2024 matches birth 1983‑11‑04; employer Irwell Motors Ltd and Manchester location match; article accuses him of money laundering.\",\"rationale\":\"All key identifiers align and the article accuses the customer of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name \"Mo Rashidi\" matches Mohammed Tariq Al‑Rashidi; age 40 in 2024 matches birth 1983‑11‑04; employer Irwell Motors Ltd and Manchester location match; article accuses him of money laundering.",
+  "rationale": "All key identifiers align and the article accuses the customer of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 334,
+ "reasoning_tokens": 241,
+ "total_tokens": 861,
+ "latency_s": 0.559,
+ "timestamp": "2026-12-18T23:29:40.963889+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Mohammed Tariq Al-Rashidi, born 1983-11-04, British, Manchester, Car dealership director, employer Irwell Motors Ltd.\n\nArticle: \"Car dealer 'Mo' Rashidi charged with laundering cash for gang\". Body: director of a Salford Road car dealership, Mo Rashidi, 40, charged with money laundering. He runs Irwell Motors, the Manchester dealership. He is from Didsbury. Age 40. Born 1983? 2024-09-05, age 40? 2024-09-05 minus 1983-11-04 = 40 years old (almost 41). So matches age. Name: Mo Rashidi, likely Mohammed Tariq Al-Rashidi. Employer: Irwell Motors. City: Manchester. So article is about this customer and accuses them of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, location. Rationale: article matches all identifying details and accuses him of money laundering. So produce JSON."
+}

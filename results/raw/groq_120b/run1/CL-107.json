@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-107",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Stefan Lindqvist, a 56‑year‑old car dealer in Malmö who owns Öresund Bilhandel, matching the profile's name, age, city, occupation and employer, and accuses him of aggravated money laundering.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Stefan Lindqvist, a 56‑year‑old car dealer in Malmö who owns Öresund Bilhandel, matching the profile's name, age, city, occupation and employer, and accuses him of aggravated money laundering.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 249,
+ "reasoning_tokens": 149,
+ "total_tokens": 772,
+ "latency_s": 0.807,
+ "timestamp": "2026-12-18T23:23:49.819172+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article vs profile. The article mentions Stefan Lindqvist, 56, owner of Öresund Bilhandel, car dealer in Malmö. Profile: Stefan Lindqvist, DOB 1968-08-29, Swedish, city Malmö, occupation car dealer, employer Öresund Bilhandel AB. Age: In 2024, born 1968 => age 56 (2024-1968=56). So matches. Article accuses him of aggravated money laundering, which is financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer match, and accusation. Rationale: matches details and accusations. Provide JSON."
+}

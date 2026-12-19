@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-012",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to \\\"Dima Boyko\\\", a 32‑year‑old quantitative developer at Veles Algorithmics in Prague, matching the customer’s name, age (born 1993), occupation, employer and city, and accuses him of securities fraud.\",\"rationale\":\"The article directly identifies the customer and charges him with financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to \"Dima Boyko\", a 32‑year‑old quantitative developer at Veles Algorithmics in Prague, matching the customer’s name, age (born 1993), occupation, employer and city, and accuses him of securities fraud.",
+  "rationale": "The article directly identifies the customer and charges him with financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 249,
+ "reasoning_tokens": 148,
+ "total_tokens": 787,
+ "latency_s": 0.443,
+ "timestamp": "2026-12-18T23:40:46.554877+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about \"Dima Boyko\" who is a software specialist, 32-year-old quantitative developer at Veles Algorithmics. The customer profile: Dmytro Oleksiyovych Boyko, born 1993-02-14 (so age 32 in 2025). City Prague. Occupation Quantitative Developer. Employer Veles Algorithmics. So matches. The article accuses him of financial crime: market manipulation, securities fraud. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches profile and accuses him. Provide JSON."
+}

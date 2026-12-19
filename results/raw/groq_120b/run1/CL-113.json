@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-113",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, matching the profile's name, age, city, occupation and employer, and accuses him of arranging port services and false paperwork for sanctioned oil cargoes, i.e., sanctions evasion.\",\"rationale\":\"The identified individual is the same as the customer and is accused of financial crime, so the article is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, matching the profile's name, age, city, occupation and employer, and accuses him of arranging port services and false paperwork for sanctioned oil cargoes, i.e., sanctions evasion.",
+  "rationale": "The identified individual is the same as the customer and is accused of financial crime, so the article is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 272,
+ "reasoning_tokens": 158,
+ "total_tokens": 793,
+ "latency_s": 2.003,
+ "timestamp": "2026-12-18T23:24:12.320764+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Ahmed Farouk El-Sayed, DOB 1969-07-21, age 55 in 2024 (2024-09-24, age 55 matches). City Alexandria, occupation shipping agent, employer Pharos Maritime Agencies. Article says \"Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies\". Accuses him of arranging port services and false paperwork for sanctioned oil cargoes, added to sanctions list. That's financial crime (sanctions evasion). So MATCH. Provide confidence high, maybe 0.99. Evidence: name, age, role, employer, accusations. Rationale: matches profile and article accuses of sanctions evasion. Provide JSON."
+}

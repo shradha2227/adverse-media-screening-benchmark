@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-027",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Article identifies Magnus Lindt, 48, as Head of Marine Logistics at NordVind Shipping in Gothenburg, describing his promotion and positive achievements.\",\"rationale\":\"The piece is a positive career announcement with no allegations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Article identifies Magnus Lindt, 48, as Head of Marine Logistics at NordVind Shipping in Gothenburg, describing his promotion and positive achievements.",
+  "rationale": "The piece is a positive career announcement with no allegations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 536,
+ "output_tokens": 143,
+ "reasoning_tokens": 71,
+ "total_tokens": 679,
+ "latency_s": 0.695,
+ "timestamp": "2026-12-18T23:43:35.250057+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Magnus Lindt, a promotion. No accusations of financial crime. So NOT_ADVERSE. Confidence high, maybe 0.95. Evidence: article mentions name, age, city, occupation, employer. Rationale: positive story, no accusations. Provide JSON."
+}

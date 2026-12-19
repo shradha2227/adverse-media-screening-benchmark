@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-080",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Wenjun Li, a 40‑year‑old Vancouver real estate agent of Fraser Crest Realty, and states she faces charges of mortgage fraud and laundering the proceeds of crime.\",\"rationale\":\"The name, age, city, occupation, and employer match the customer profile, and the article accuses her of financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Wenjun Li, a 40‑year‑old Vancouver real estate agent of Fraser Crest Realty, and states she faces charges of mortgage fraud and laundering the proceeds of crime.",
+  "rationale": "The name, age, city, occupation, and employer match the customer profile, and the article accuses her of financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 514,
+ "output_tokens": 276,
+ "reasoning_tokens": 180,
+ "total_tokens": 790,
+ "latency_s": 1.23,
+ "timestamp": "2026-12-18T23:27:06.791678+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Wenjun Li, DOB 1984-10-10, Canadian, Vancouver, real estate agent, employer Fraser Crest Realty Inc.\n\nArticle: \"Vancouver realtor charged in mortgage fraud and laundering case\". Body: \"Vancouver real estate agent Wenjun Li, 40, of Fraser Crest Realty, faces charges of mortgage fraud and laundering the proceeds of crime.\" Age 40 matches 2025-04-22, born 1984 => age 40. City Vancouver, occupation real estate agent, employer Fraser Crest Realty. So matches. Accuses of financial crime (mortgage fraud, laundering). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: mention of name, age, employer, charges.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-021",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Zachary Sterling, a 58‑year‑old aviation consultant and founder of Sterling Flight Dynamics, whereas the customer is Zachary Vance Sterling, born 1993 (age 32 in 2025), a research biochemist at Apex Biomaterials in Bristol.\",\"rationale\":\"Key identifiers such as age, occupation, employer, and likely location differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Zachary Sterling, a 58‑year‑old aviation consultant and founder of Sterling Flight Dynamics, whereas the customer is Zachary Vance Sterling, born 1993 (age 32 in 2025), a research biochemist at Apex Biomaterials in Bristol.",
+  "rationale": "Key identifiers such as age, occupation, employer, and likely location differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 533,
+ "output_tokens": 258,
+ "reasoning_tokens": 147,
+ "total_tokens": 791,
+ "latency_s": 3.316,
+ "timestamp": "2026-12-18T23:28:59.310397+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Zachary Vance Sterling, born 1993-01-18, British, city Bristol, occupation Research Biochemist, employer Apex Biomaterials.\n\nArticle: Zachary Sterling, 58-year-old aviation consultant, founder of Sterling Flight Dynamics, detained for sanctions evasion. Different age (58 vs 1993 birth would be 32 in 2025). Different occupation, employer, city. Name similar but missing middle name, age mismatch, occupation mismatch. Likely not same person. So NO_MATCH. Provide confidence maybe 0.95. Evidence: name similarity but age/occupation differ. Rationale: mismatched identifying details.\n\nReturn JSON."
+}

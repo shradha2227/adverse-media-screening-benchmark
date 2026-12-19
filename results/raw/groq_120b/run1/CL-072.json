@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-072",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.85,\"evidence\":\"The article names the individual as Siobhan O'Brien, age 42, owner of Lee Quay Pharmacy in Cork, whereas the customer is Siobhán Ní Bhriain, born 1984, also a pharmacist in Cork at the same pharmacy. The surname differs, indicating a different person despite matching age, city, and employer.\",\"rationale\":\"Because the surname in the article does not match the customer's surname, the article is judged to refer to a different individual, resulting in a NO_MATCH decision.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.85,
+  "evidence": "The article names the individual as Siobhan O'Brien, age 42, owner of Lee Quay Pharmacy in Cork, whereas the customer is Siobhán Ní Bhriain, born 1984, also a pharmacist in Cork at the same pharmacy. The surname differs, indicating a different person despite matching age, city, and employer.",
+  "rationale": "Because the surname in the article does not match the customer's surname, the article is judged to refer to a different individual, resulting in a NO_MATCH decision."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 528,
+ "reasoning_tokens": 400,
+ "total_tokens": 1051,
+ "latency_s": 2.424,
+ "timestamp": "2026-12-18T23:31:15.788854+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Siobhán Ní Bhriain, DOB 1984-03-09, Irish, city Cork, occupation pharmacist and pharmacy owner, employer Lee Quay Pharmacy.\n\nArticle: mentions \"Siobhan O'Brien, 42, the owner of Lee Quay Pharmacy in Cork city\". Name differs: Siobhan O'Brien vs Siobhán Ní Bhriain. Age 42 matches birth year 1984 (2026-06-02, age 42). Location matches Cork, pharmacy matches Lee Quay Pharmacy. Name variation could be anglicized version? Siobhán O'Brien could be an English version of Siobhán Ní Bhriain? Actually O'Brien is a different surname. Could be a different person. Need to compare identifying details: name is different, but other details match. The question: \"Compare the identifying details in the article (name, date of birth or age at the publication date, city, occupation, employer) with the customer profile.\" If any mismatch? Name mismatch is significant. Age matches. City matches. Occupation matches. Employer matches. Name is different. Could be same person using anglicized name? But O'Brien vs Ní Bhriain are different surnames; they are not direct translations (Ní Bhriain is \"daughter of Brian\", O'Brien is \"descendant of Brian\". They are similar root but not same. Could be a mistake? Usually we require strong match. Since name differs, likely NO_MATCH. However could be same person with different spelling? The article uses \"Siobhan O'Brien\" which is not the same as \"Siobhán Ní Bhriain\". I'd lean NO_MATCH.\n\nThus decision: NO_MATCH. Confidence maybe 0.85.\n\nEvidence: name mismatch, etc.\n\nRationale: name differs, despite matching age, city, employer, the surname is different, indicating a different individual.\n\nReturn JSON."
+}

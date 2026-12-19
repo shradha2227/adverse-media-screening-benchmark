@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-044",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Darren Whitcombe, 56, Leeds financial adviser, director of Whitcombe Wealth Partners, accused of pension fraud\",\"rationale\":\"The article directly references the customer’s name, age, occupation, employer, and accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Darren Whitcombe, 56, Leeds financial adviser, director of Whitcombe Wealth Partners, accused of pension fraud",
+  "rationale": "The article directly references the customer’s name, age, occupation, employer, and accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 515,
+ "output_tokens": 184,
+ "reasoning_tokens": 110,
+ "total_tokens": 699,
+ "latency_s": 0.557,
+ "timestamp": "2026-12-18T23:30:25.879597+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Check validity. Provide decision: The article is about Darren Whitcombe, a Leeds financial adviser, director of Whitcombe Wealth Partners, age 56 (born 1967-12-30 would be 56 in 2024). The article accuses him of fraud. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses of fraud. Provide JSON. Ensure compact formatting."
+}

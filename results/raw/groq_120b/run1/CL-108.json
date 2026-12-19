@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-108",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article concerns Christian Bækgaard, a 61‑year‑old former shipping executive, whereas the customer is Margarethe Holm, a 62‑year‑old librarian from Odense; names, ages, occupations and employers do not match.\",\"rationale\":\"Since the person named in the article is different from the customer, the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article concerns Christian Bækgaard, a 61‑year‑old former shipping executive, whereas the customer is Margarethe Holm, a 62‑year‑old librarian from Odense; names, ages, occupations and employers do not match.",
+  "rationale": "Since the person named in the article is different from the customer, the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 197,
+ "reasoning_tokens": 95,
+ "total_tokens": 719,
+ "latency_s": 3.008,
+ "timestamp": "2026-12-18T23:31:45.788019+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Margarethe Holm, born 1962-11-30, Danish, city Odense, librarian at Odense Central Library.\n\nArticle: about Christian Bækgaard, former shipping executive, 61, Danish, former shipping exec, not librarian. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, occupation mismatch, etc. Provide JSON."
+}

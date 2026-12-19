@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-086",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article identifies Erik Lundgren as a 35‑year‑old IT consultant, whereas the customer profile lists Erik Lundgren born in 1966 (age 58 in 2024), a ship captain employed by Kattegatt Ferry Line AB.\",\"rationale\":\"The name matches but age, occupation, and employer differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article identifies Erik Lundgren as a 35‑year‑old IT consultant, whereas the customer profile lists Erik Lundgren born in 1966 (age 58 in 2024), a ship captain employed by Kattegatt Ferry Line AB.",
+  "rationale": "The name matches but age, occupation, and employer differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 242,
+ "reasoning_tokens": 142,
+ "total_tokens": 756,
+ "latency_s": 1.34,
+ "timestamp": "2026-12-18T23:37:01.324941+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Erik Lundgren, born 1966-04-18, Swedish, Gothenburg, ship captain, employer Kattegatt Ferry Line AB. The article: Erik Lundgren, 35, IT consultant, charged with invoice fraud. The article says Erik Lundgren, 35, IT consultant. That is inconsistent with profile: age 35 vs born 1966 would be 58 in 2024. Also occupation mismatch: ship captain vs IT consultant. So it's not the same person. So NO_MATCH. Confidence high. Evidence: age, occupation mismatch. Rationale: mismatch. Provide JSON."
+}

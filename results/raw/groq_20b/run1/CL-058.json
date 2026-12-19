@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-058",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Annika Lund, 43, portfolio manager at Norrsken Asset Management, formerly known as Bergström, matches the customer’s name, age (born 1981-10-30), occupation, and employer.\",\"rationale\":\"All identifying details align, and the article accuses her of fraud and market abuse.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Annika Lund, 43, portfolio manager at Norrsken Asset Management, formerly known as Bergström, matches the customer’s name, age (born 1981-10-30), occupation, and employer.",
+  "rationale": "All identifying details align, and the article accuses her of fraud and market abuse."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 270,
+ "reasoning_tokens": 181,
+ "total_tokens": 790,
+ "latency_s": 0.415,
+ "timestamp": "2026-12-18T23:33:40.666450+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer: Annika Bergström, born 1981-10-30, Swedish, Stockholm, portfolio manager, employer Norrsken Asset Management AB.\n\nArticle: Annika Lund, 43, portfolio manager at Stockholm fund house Norrsken Asset Management, charged with fraud. She worked under maiden name Bergström until marriage last year. So she is same person: Annika Bergström, now Annika Lund. Age 43 in 2025: born 1981-10-30 would be 43 in 2025. Yes. Employer matches. So article is about this customer and accuses them of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, maiden name. Rationale: matches all identifying details. Provide JSON."
+}

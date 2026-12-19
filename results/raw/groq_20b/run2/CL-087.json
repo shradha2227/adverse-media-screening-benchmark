@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-087",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article identifies Wei Zhang as a 40‑year‑old owner of a Guangzhou electronics export company born on 8 May 1985, whereas the customer profile lists Wei Zhang born 30 January 1985, a mechanical engineer working for Jinjiang Turbine Manufacturing Co. in Chengdu.\",\"rationale\":\"The name matches but all other identifying details (DOB, occupation, employer, city) differ, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article identifies Wei Zhang as a 40‑year‑old owner of a Guangzhou electronics export company born on 8 May 1985, whereas the customer profile lists Wei Zhang born 30 January 1985, a mechanical engineer working for Jinjiang Turbine Manufacturing Co. in Chengdu.",
+  "rationale": "The name matches but all other identifying details (DOB, occupation, employer, city) differ, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 317,
+ "reasoning_tokens": 201,
+ "total_tokens": 840,
+ "latency_s": 0.56,
+ "timestamp": "2026-12-18T23:45:03.289190+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described in the profile. The customer profile: Wei Zhang, born 1985-01-30, Chinese, Chengdu, mechanical engineer, employer Jinjiang Turbine Manufacturing Co.\n\nArticle: Wei Zhang, 40, owner of a Guangzhou electronics export company, charged with sanctions evasion. Born 8 May 1985. So date of birth: 1985-05-08. Age 40 in 2025. The article says he is 40, born 8 May 1985. The profile says born 1985-01-30. So DOB mismatch. Also occupation: mechanical engineer vs owner of electronics export company. Employer: Jinjiang Turbine Manufacturing Co. vs Guangzhou electronics export company. City: Chengdu vs Guangzhou. So not matching. So NO_MATCH. Confidence high. Evidence: mismatched DOB, occupation, employer, city. Rationale: details don't match. So JSON."
+}

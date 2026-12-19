@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-034",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Viktor Halvorsen, 65, retired engineer from Aarhus, former Jyllandsk Vindkraft employee, rowed across the Kattegat for charity\",\"rationale\":\"The article describes a charitable rowing event and contains no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Viktor Halvorsen, 65, retired engineer from Aarhus, former Jyllandsk Vindkraft employee, rowed across the Kattegat for charity",
+  "rationale": "The article describes a charitable rowing event and contains no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 544,
+ "output_tokens": 161,
+ "reasoning_tokens": 82,
+ "total_tokens": 705,
+ "latency_s": 0.591,
+ "timestamp": "2026-12-18T23:28:38.735565+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Viktor Halvorsen, retired engineer from Aarhus, 65, rowed across Kattegat for charity. No accusations of financial crime. So it's NOT_ADVERSE. Confidence high. Evidence: name, age, city, occupation, employer. Rationale: article is positive, no financial crime. Provide JSON."
+}

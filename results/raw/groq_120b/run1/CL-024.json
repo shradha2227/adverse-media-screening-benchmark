@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-024",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Mohamed Ali Hassan as a 44‑year‑old money‑transfer agent based in Mogadishu with a DOB of 1 Mar 1981, whereas the customer is a 42‑year‑old hotel receptionist living in Nairobi, born 9 Sep 1981.\",\"rationale\":\"Key identifiers (occupation, city of residence, date of birth) do not match the customer profile, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Mohamed Ali Hassan as a 44‑year‑old money‑transfer agent based in Mogadishu with a DOB of 1 Mar 1981, whereas the customer is a 42‑year‑old hotel receptionist living in Nairobi, born 9 Sep 1981.",
+  "rationale": "Key identifiers (occupation, city of residence, date of birth) do not match the customer profile, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 251,
+ "reasoning_tokens": 137,
+ "total_tokens": 786,
+ "latency_s": 0.637,
+ "timestamp": "2026-12-18T23:32:38.289121+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Mohamed Ali Hassan, DOB 1981-09-09, nationality Somali, city Nairobi, occupation hotel receptionist, employer Eastleigh Grand Hotel.\n\nArticle: Mohamed Ali Hassan, 44, money transfer agent based in Mogadishu, sanctions for financing armed group. DOB given as 1 March 1981, lived and worked in Mogadishu since 1990s. Occupation different, location different (Mogadishu vs Nairobi), employer different. Name matches but other details differ. Likely not same person. So decision NO_MATCH. Confidence high maybe 0.95.\n\nProvide JSON."
+}

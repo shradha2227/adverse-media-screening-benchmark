@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-096",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Youssef Bennani-Rami, a real estate promoter, and contains no reference to Fatima Zahra Idrissi or any of her identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Youssef Bennani-Rami, a real estate promoter, and contains no reference to Fatima Zahra Idrissi or any of her identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 187,
+ "reasoning_tokens": 103,
+ "total_tokens": 706,
+ "latency_s": 1.056,
+ "timestamp": "2026-12-18T23:37:20.518664+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. Customer: Fatima Zahra Idrissi, pharmacist, born 1977, Casablanca. Article: about Youssef Bennani-Rami, real estate promoter, 55, jailed for laundering drug money. No mention of Fatima. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Youssef Bennani-Rami, not Fatima. Rationale: no matching name or details. Provide JSON."
+}

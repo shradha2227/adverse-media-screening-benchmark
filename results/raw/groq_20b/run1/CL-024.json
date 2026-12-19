@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-024",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name matches but birth date (1 March 1981 vs 9 September 1981), location (Mogadishu vs Nairobi), occupation (money transfer agent vs hotel receptionist) and employer differ.\",\"rationale\":\"The article refers to a different individual with the same name but distinct biographical details.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name matches but birth date (1 March 1981 vs 9 September 1981), location (Mogadishu vs Nairobi), occupation (money transfer agent vs hotel receptionist) and employer differ.",
+  "rationale": "The article refers to a different individual with the same name but distinct biographical details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 287,
+ "reasoning_tokens": 201,
+ "total_tokens": 822,
+ "latency_s": 0.389,
+ "timestamp": "2026-12-18T23:32:40.592255+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Mohamed Ali Hassan, born 1981-09-09, Somali, Nairobi, hotel receptionist at Eastleigh Grand Hotel.\n\nArticle: Mohamed Ali Hassan, 44, money transfer agent in Mogadishu, sanctions list, born 1 March 1981, works in Mogadishu. So name matches but other details differ: age 44 vs 44? Actually 44 matches 2025-10-14: born 1981-09-09 would be 44 years old. Article says 44. But birth date differs: article says 1 March 1981. Also location: Mogadishu vs Nairobi. Occupation: money transfer agent vs hotel receptionist. Employer: not mentioned. So it's a different person. So NO_MATCH. Confidence high, maybe 0.95. Evidence: name same but DOB, location, occupation differ. Rationale: details mismatch."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-001",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Andrei Cătălin Mureșan, age 38, founder of Clujsoft Systems in Cluj-Napoca, matching the profile, and accuses him of EU grant fraud involving forged documents and inflated invoices.\",\"rationale\":\"The identified details align with the customer profile and the article alleges financial crime, thus it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Andrei Cătălin Mureșan, age 38, founder of Clujsoft Systems in Cluj-Napoca, matching the profile, and accuses him of EU grant fraud involving forged documents and inflated invoices.",
+  "rationale": "The identified details align with the customer profile and the article alleges financial crime, thus it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 548,
+ "output_tokens": 213,
+ "reasoning_tokens": 114,
+ "total_tokens": 761,
+ "latency_s": 1.44,
+ "timestamp": "2026-12-18T23:37:02.669811+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile matches name, DOB (1987-11-25, age 38 in 2026). Article says Andrei Cătălin Mureșan, 38, founder of Clujsoft Systems, matches. Accusation: indictment for EU grant fraud (financial crime). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, company, location, indictment. Rationale: matches details and accusations. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-040",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Peggy Holloway, 65, is described as the bookkeeper at Harbourview Dental Clinic in Halifax, matching Margaret Anne Holloway's age, occupation, employer and location; she is charged with fraud (embezzlement).\",\"rationale\":\"The article refers to the same person and accuses her of financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Peggy Holloway, 65, is described as the bookkeeper at Harbourview Dental Clinic in Halifax, matching Margaret Anne Holloway's age, occupation, employer and location; she is charged with fraud (embezzlement).",
+  "rationale": "The article refers to the same person and accuses her of financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 277,
+ "reasoning_tokens": 183,
+ "total_tokens": 800,
+ "latency_s": 1.49,
+ "timestamp": "2026-12-18T23:35:15.795741+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Margaret Anne Holloway, DOB 1958-12-03, Canadian, Halifax, occupation Bookkeeper, employer Harbourview Dental Clinic.\n\nArticle: Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with fraud. Peggy likely a nickname for Margaret. Age 65 matches birth year 1958 (2024-06-12, age 65). Same employer, same city, same occupation. So it's the same person. Accused of fraud (embezzlement). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name Peggy Holloway (nickname), age 65 matches DOB, bookkeeper at Harbourview Dental Clinic in Halifax, charged with fraud.\n\nRationale: The article describes the same individual and alleges financial crime.\n\nReturn JSON."
+}

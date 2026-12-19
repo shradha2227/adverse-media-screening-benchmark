@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-025",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Mariana Costa Leal, age 37, a São Paulo investment adviser who worked at Paulista Horizonte Investimentos, and accuses her of running a pyramid scheme, which is a financial crime.\",\"rationale\":\"The identifying details (name, age, occupation, employer, city) match the customer profile, and the article alleges financial wrongdoing, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Mariana Costa Leal, age 37, a São Paulo investment adviser who worked at Paulista Horizonte Investimentos, and accuses her of running a pyramid scheme, which is a financial crime.",
+  "rationale": "The identifying details (name, age, occupation, employer, city) match the customer profile, and the article alleges financial wrongdoing, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 246,
+ "reasoning_tokens": 144,
+ "total_tokens": 767,
+ "latency_s": 6.633,
+ "timestamp": "2026-12-18T23:26:44.289779+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Mariana Costa Leal, DOB 1988-03-03, age would be 37 in 2025 (2025-05-06, age 37). City São Paulo, occupation investment adviser, employer Paulista Horizonte Investimentos Ltda.\n\nArticle: mentions \"investment adviser Mariana Costa Leal, 37, ... worked at Paulista Horizonte Investimentos\". That matches. Accused of running pyramid scheme (financial crime). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, employer, accusation. Rationale: matches details and accusations.\n\nReturn JSON."
+}

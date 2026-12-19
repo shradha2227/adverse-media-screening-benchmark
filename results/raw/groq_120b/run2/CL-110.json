@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-110",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Markus Engels, a 50‑year‑old car export firm owner in Cologne, as the person charged with sanctions evasion; the customer is Nadia Rahimi, a 42‑year‑old interpreter employed by Rhein Sprachdienste GmbH.\",\"rationale\":\"Since the individual described in the article does not match the customer's identifying details, the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Markus Engels, a 50‑year‑old car export firm owner in Cologne, as the person charged with sanctions evasion; the customer is Nadia Rahimi, a 42‑year‑old interpreter employed by Rhein Sprachdienste GmbH.",
+  "rationale": "Since the individual described in the article does not match the customer's identifying details, the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 224,
+ "reasoning_tokens": 120,
+ "total_tokens": 738,
+ "latency_s": 0.773,
+ "timestamp": "2026-12-18T23:34:38.294038+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Nadia Rahimi. Article is about Markus Engels, owner of car export firm, age 50, Cologne. Customer is Nadia Rahimi, interpreter, born 1983 (age 42 in 2025). Different name, occupation, employer. So not match. The article accuses someone of financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name mismatch, age, occupation.\n\nRationale: The article mentions Markus Engels, not Nadia Rahimi.\n\nReturn JSON."
+}

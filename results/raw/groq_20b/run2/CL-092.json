@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-092",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Stuart Pemberton, a payday lender director, and contains no reference to Amara Okeke-Jones or any related details.\",\"rationale\":\"The subject of the article does not match the customer’s name, occupation, or any identifying details, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Stuart Pemberton, a payday lender director, and contains no reference to Amara Okeke-Jones or any related details.",
+  "rationale": "The subject of the article does not match the customer’s name, occupation, or any identifying details, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 178,
+ "reasoning_tokens": 93,
+ "total_tokens": 696,
+ "latency_s": 1.946,
+ "timestamp": "2026-12-18T23:45:50.508625+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. The customer is Amara Okeke-Jones, a primary school teacher in Birmingham. The article is about Stuart Pemberton, director of a payday lending company, banned for fraud. No mention of Amara. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Stuart Pemberton, not Amara. Rationale: no matching name, occupation, etc."
+}

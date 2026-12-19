@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-004",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Leong Kah Seng, 45, senior investment consultant at Apex Crest Capital, charged with securities fraud\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, and employer, and accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Leong Kah Seng, 45, senior investment consultant at Apex Crest Capital, charged with securities fraud",
+  "rationale": "The article directly identifies the customer by name, age, occupation, and employer, and accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 542,
+ "output_tokens": 148,
+ "reasoning_tokens": 76,
+ "total_tokens": 690,
+ "latency_s": 3.965,
+ "timestamp": "2026-12-18T23:41:32.564359+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Check validity. Provide decision. The article is about Leong Kah Seng, matches profile. Accuses him of securities fraud. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses of financial crime. Provide JSON. Ensure compact formatting."
+}

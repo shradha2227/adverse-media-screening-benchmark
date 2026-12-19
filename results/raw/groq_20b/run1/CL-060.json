@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-060",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name matches but birth date (4 Feb 1970 vs 21 Oct 1970), occupation (financial adviser vs hospital porter), city (Reading vs Newcastle), and employer (Parker & Partners Wealth vs Tyneside General Hospital) differ.\",\"rationale\":\"The article refers to a different Neil Parker with distinct personal and professional details, so it does not pertain to the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name matches but birth date (4 Feb 1970 vs 21 Oct 1970), occupation (financial adviser vs hospital porter), city (Reading vs Newcastle), and employer (Parker & Partners Wealth vs Tyneside General Hospital) differ.",
+  "rationale": "The article refers to a different Neil Parker with distinct personal and professional details, so it does not pertain to the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 322,
+ "reasoning_tokens": 217,
+ "total_tokens": 844,
+ "latency_s": 0.449,
+ "timestamp": "2026-12-18T23:32:17.333948+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Neil Parker, born 1970-10-21, British, Newcastle, hospital porter, employer Tyneside General Hospital. Article: Neil Parker, 54, born 4 February 1970, financial adviser from Reading, jailed for stealing client funds. So name matches but other details differ: age 54 vs 54? Actually born 1970-10-21 would be 54 in 2024-11-19? Let's calculate: 2024-11-19 minus 1970-10-21 = 54 years and 29 days. So age matches. But birth date differs: article says 4 February 1970. So birth date mismatch. Also occupation and employer differ: hospital porter vs financial adviser. City: Newcastle vs Reading. So not same person. So NO_MATCH. Confidence high. Evidence: name matches but other details differ. Rationale: mismatch in birth date, occupation, city, employer. So decision NO_MATCH. Provide JSON."
+}

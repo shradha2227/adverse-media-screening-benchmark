@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-088",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article identifies Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, as the person who uncovered a money‑laundering network and was praised by prosecutors and the bank’s CEO; it does not accuse her of any wrongdoing.\",\"rationale\":\"The piece is about the customer but portrays her positively as a whistleblower/compliance officer, not as a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article identifies Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, as the person who uncovered a money‑laundering network and was praised by prosecutors and the bank’s CEO; it does not accuse her of any wrongdoing.",
+  "rationale": "The piece is about the customer but portrays her positively as a whistleblower/compliance officer, not as a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 520,
+ "output_tokens": 238,
+ "reasoning_tokens": 126,
+ "total_tokens": 758,
+ "latency_s": 4.37,
+ "timestamp": "2026-12-18T23:24:19.820851+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article mentions Ana Lucía Paredes, compliance analyst at Banco Pacífico Andino, age 35, matches DOB (1990-05-08 => age 35 in 2025). It says she uncovered money laundering network, credited by prosecutors. She is not accused of wrongdoing; she is praised for uncovering. So it's about her but not accusing her of financial crime. That is NOT_ADVERSE. Provide confidence high, maybe 0.98. Evidence: article says she uncovered network, praised. Rationale: not accused."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-028",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Gonzalo Echeverría, a 36-year-old managing architect at Cordillera Urbanismo, winning a design contract for a civic center; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive report about a professional achievement and does not allege any financial crime, so it is not adverse media.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Gonzalo Echeverría, a 36-year-old managing architect at Cordillera Urbanismo, winning a design contract for a civic center; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive report about a professional achievement and does not allege any financial crime, so it is not adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 546,
+ "output_tokens": 213,
+ "reasoning_tokens": 108,
+ "total_tokens": 759,
+ "latency_s": 0.775,
+ "timestamp": "2026-12-18T23:27:29.293022+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Gonzalo Echeverría unveiling winning design, positive story, no accusation of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions his name, age 36, managing architect, employer Cordillera Urbanismo, no mention of fraud etc.\n\nRationale: It's a positive news about design award, no financial crime allegations.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-096",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses real estate promoter Youssef Bennani-Rami, age 55, convicted of money laundering, with no mention of Fatima Zahra Idrissi or any matching identifying details.\",\"rationale\":\"The subject of the article is a different person, so it does not pertain to the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses real estate promoter Youssef Bennani-Rami, age 55, convicted of money laundering, with no mention of Fatima Zahra Idrissi or any matching identifying details.",
+  "rationale": "The subject of the article is a different person, so it does not pertain to the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 234,
+ "reasoning_tokens": 146,
+ "total_tokens": 753,
+ "latency_s": 2.845,
+ "timestamp": "2026-12-18T23:37:17.671419+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Fatima Zahra Idrissi, born 1977-08-14, Moroccan, Casablanca, pharmacist, employer Pharmacie Anfa Centre.\n\nArticle: about Youssef Bennani-Rami, 55, real estate promoter, convicted for money laundering. No mention of Fatima. So not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Youssef Bennani-Rami, not Fatima.\n\nRationale: The article does not mention the customer; it's about a different individual.\n\nReturn JSON."
+}

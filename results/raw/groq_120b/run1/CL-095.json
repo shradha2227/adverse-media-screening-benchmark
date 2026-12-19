@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-095",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Javier Montoya Restrepo, age 45, owner of Antioquia Envíos in Medellín, matching the profile, and accuses him of laundering drug‑trafficking proceeds.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Javier Montoya Restrepo, age 45, owner of Antioquia Envíos in Medellín, matching the profile, and accuses him of laundering drug‑trafficking proceeds.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 531,
+ "output_tokens": 240,
+ "reasoning_tokens": 149,
+ "total_tokens": 771,
+ "latency_s": 8.588,
+ "timestamp": "2026-12-18T23:23:41.228489+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile matches: name Javier Montoya Restrepo, DOB 1980-01-09, age 45 in 2025 (2025-09-02, age 45 matches). City Medellín, occupation remittance business owner, employer Antioquia Envíos S.A.S. Article says owner of money transfer company Antioquia Envíos in Medellín, name matches, age 45, accusations of laundering drug money. So it's MATCH. Confidence high, maybe 0.99. Evidence: name, age, company, city, accusation. Rationale: matches all identifiers and accuses of money laundering. Provide JSON."
+}

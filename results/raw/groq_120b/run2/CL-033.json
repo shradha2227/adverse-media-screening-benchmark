@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-033",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Bill Otieno, 51, managing director of Lakeside Nile Perch Exports in Kisumu, matches William Ochieng Otieno (born 1973, age 51 in 2025, fish exporter, same employer) and is charged with bribing fisheries officers\",\"rationale\":\"The article identifies the same individual by name, age, city, occupation and employer and accuses him of bribery, a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Bill Otieno, 51, managing director of Lakeside Nile Perch Exports in Kisumu, matches William Ochieng Otieno (born 1973, age 51 in 2025, fish exporter, same employer) and is charged with bribing fisheries officers",
+  "rationale": "The article identifies the same individual by name, age, city, occupation and employer and accuses him of bribery, a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 329,
+ "reasoning_tokens": 217,
+ "total_tokens": 858,
+ "latency_s": 1.308,
+ "timestamp": "2026-12-18T23:37:25.171604+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: William Ochieng Otieno, DOB 1973-06-15, Kenyan, city Kisumu, occupation fish exporter, employer Lakeside Nile Perch Exports Ltd.\n\nArticle: \"Bill Otieno, 51, managing director of Lakeside Nile Perch Exports\". Bill is likely short for William. Age 51 matches birth year 1973 (2025-01-14, age would be 51). City Kisumu matches. Occupation fish exporter matches. Employer Lakeside Nile Perch Exports matches (though article says \"Lakeside Nile Perch Exports\" not \"Ltd\", but same). Accused of bribing fisheries officers (financial crime: bribery). So it's MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name Bill Otieno, age 51, managing director of Lakeside Nile Perch Exports, Kisumu, bribing fisheries officers.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}

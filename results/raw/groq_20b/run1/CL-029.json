@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-029",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering\",\"rationale\":\"All identifying details match the customer profile and the article accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering",
+  "rationale": "All identifying details match the customer profile and the article accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 402,
+ "reasoning_tokens": 330,
+ "total_tokens": 930,
+ "latency_s": 0.775,
+ "timestamp": "2026-12-18T23:34:17.177702+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON with decision, confidence, evidence, rationale. Must be compact JSON. Let's analyze.\n\nCustomer profile: Thabo Mokoena, born 1975-04-02, age 50 in 2026? 2026-03-12, he would be 50 (since born 1975-04-02, on 2026-03-12 he is 50, turning 51 in April). City: Johannesburg. Occupation: Company director. Employer: Highveld Civils (Pty) Ltd.\n\nArticle: \"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, appeared in the specialised commercial crimes court on charges of corruption and money laundering.\" So matches name, age, city, occupation, employer. Article accuses him of bribery, corruption, money laundering. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article that match. Rationale: matches all identifying details and accuses of financial crime.\n\nReturn JSON. Ensure no extra text. Use compact JSON: no spaces? But can include spaces? \"compact JSON formatting\" means no unnecessary whitespace. We'll produce minimal.\n\nLet's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering\",\"rationale\":\"All identifying details match the customer profile and the article accuses him of financial crime.\"}\n\nCheck JSON: keys are strings, values correct. Good."
+}

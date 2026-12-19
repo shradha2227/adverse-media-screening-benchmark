@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-015",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Min‑Jun Hwang, a 45‑year‑old hedge fund founder, with no reference to Sun‑Woo Park or any matching personal details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Min‑Jun Hwang, a 45‑year‑old hedge fund founder, with no reference to Sun‑Woo Park or any matching personal details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 195,
+ "reasoning_tokens": 111,
+ "total_tokens": 733,
+ "latency_s": 0.39,
+ "timestamp": "2026-12-18T23:34:46.732794+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Sun-Woo Park, born 1991-08-22, South Korean, Busan, software developer, employer NexaWave Tech.\n\nArticle: about Min-Jun Hwang, 45, hedge fund founder, not Sun-Woo Park. No mention of Sun-Woo Park. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Min-Jun Hwang, not Sun-Woo Park. Rationale: no matching details."
+}

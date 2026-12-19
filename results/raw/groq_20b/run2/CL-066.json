@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-066",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Grace Wanjiru Mbugua, 46, senior procurement officer at Athi Basin Water Services Board, charged with receiving bribes for pipeline tenders\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, and employer, and accuses her of bribery, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Grace Wanjiru Mbugua, 46, senior procurement officer at Athi Basin Water Services Board, charged with receiving bribes for pipeline tenders",
+  "rationale": "The article directly identifies the customer by name, age, occupation, and employer, and accuses her of bribery, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 245,
+ "reasoning_tokens": 156,
+ "total_tokens": 783,
+ "latency_s": 0.39,
+ "timestamp": "2026-12-18T23:36:45.646142+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Grace Wanjiru Mbugua, 46, senior procurement officer at Athi Basin Water Services Board, charged with bribery. That matches the customer profile: Grace Wanjiru Mbugua, born 1979-05-12 (makes 46 in 2025-08-19). Occupation: procurement officer. Employer: Athi Basin Water Services Board. So article is about the customer and accuses them of financial crime (bribery). So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, charges. Rationale: article matches profile and accuses them of bribery. Provide JSON."
+}

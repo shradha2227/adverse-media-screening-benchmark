@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-118",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Lucía Ferrandis Mol, age 52, a Valencia property developer and owner of Ferrandis Hábitat, matching the profile, and states she is under a money laundering investigation.\",\"rationale\":\"All identifying details align with the customer profile and the article accuses her of financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Lucía Ferrandis Mol, age 52, a Valencia property developer and owner of Ferrandis Hábitat, matching the profile, and states she is under a money laundering investigation.",
+  "rationale": "All identifying details align with the customer profile and the article accuses her of financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 532,
+ "output_tokens": 271,
+ "reasoning_tokens": 173,
+ "total_tokens": 803,
+ "latency_s": 2.233,
+ "timestamp": "2026-12-18T23:24:34.821888+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. The profile matches: name Lucía Ferrandis Mol, DOB 1972-06-05, age 52 at 2025-01-27 (2025-1972=53, but birthday June 5, so at Jan 27 2025 she is still 52). City Valencia, occupation property developer, employer Ferrandis Hábitat S.L. Article mentions property developer Lucía Ferrandis Mol, 52, owner of Ferrandis Hábitat, investigated for money laundering. So it's about this customer and accuses of financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, employer, investigation. Rationale: matches all identifiers and alleges money laundering."
+}

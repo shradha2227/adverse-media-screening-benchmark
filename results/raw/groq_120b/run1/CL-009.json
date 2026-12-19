@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-009",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article names Sarah Whitfield, but describes her as a 34‑year‑old former sales representative from Joondalup, whereas the customer is a 52‑year‑old high school principal in Perth.\",\"rationale\":\"Despite the identical name, the age, occupation, and employer do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article names Sarah Whitfield, but describes her as a 34‑year‑old former sales representative from Joondalup, whereas the customer is a 52‑year‑old high school principal in Perth.",
+  "rationale": "Despite the identical name, the age, occupation, and employer do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 257,
+ "reasoning_tokens": 157,
+ "total_tokens": 773,
+ "latency_s": 1.653,
+ "timestamp": "2026-12-18T23:32:53.289609+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer described. Customer: Sarah Whitfield, DOB 1972-08-30, age would be 52 in 2024. Occupation: High school principal at Swan Valley Secondary College, city Perth, Australian.\n\nArticle: \"Perth woman, 34, charged over fake charity collections\". Name: Sarah Whitfield, age 34, former sales representative from Joondalup. Not matching age (34 vs 52) and occupation (former sales rep vs high school principal). Also employer different. So it's not the same person. Therefore decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: name matches but age and occupation differ. Rationale: age and occupation mismatch.\n\nReturn JSON."
+}

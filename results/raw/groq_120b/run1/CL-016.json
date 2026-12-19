@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-016",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article identifies Sunita Raghavan, 57, as the company secretary of Straits Harbour Logistics who uncovered fraud and assisted investigators; it does not accuse her of any financial crime.\",\"rationale\":\"She is described as a whistleblower helping the investigation, not as a perpetrator, so the article is not adverse media about her.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article identifies Sunita Raghavan, 57, as the company secretary of Straits Harbour Logistics who uncovered fraud and assisted investigators; it does not accuse her of any financial crime.",
+  "rationale": "She is described as a whistleblower helping the investigation, not as a perpetrator, so the article is not adverse media about her."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 527,
+ "output_tokens": 250,
+ "reasoning_tokens": 156,
+ "total_tokens": 777,
+ "latency_s": 1.072,
+ "timestamp": "2026-12-18T23:27:51.807459+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. Customer: Sunita Raghavan, DOB 1968-08-11, age 58 in 2026? Actually 2026-03-03, she would be 57 (born Aug 1968, so not yet 58). Article says Sunita Raghavan, 57, company secretary, works at Straits Harbour Logistics. The article describes her as helping investigators, not accused of wrongdoing. So it's about her but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.98.\n\nEvidence: article mentions her role, age matches, employer matches, she is not accused.\n\nRationale: She is portrayed positively, not accused.\n\nReturn JSON."
+}

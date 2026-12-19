@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-104",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Mehmet Yalçınkaya, 45, a licensed customs broker at Egeport Customs Services in Izmir, is named and accused of paying bribes to port officials\",\"rationale\":\"The article identifies the same name, age, occupation, employer and city as the customer and alleges bribery, a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Mehmet Yalçınkaya, 45, a licensed customs broker at Egeport Customs Services in Izmir, is named and accused of paying bribes to port officials",
+  "rationale": "The article identifies the same name, age, occupation, employer and city as the customer and alleges bribery, a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 260,
+ "reasoning_tokens": 168,
+ "total_tokens": 803,
+ "latency_s": 0.914,
+ "timestamp": "2026-12-18T23:30:53.287651+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile matches: name Mehmet Yalçınkaya, DOB 1980-12-14, age 45 in 2026 (2026-02-09, age 45 matches). City Izmir, occupation customs broker, employer Egeport Customs Services Ltd. Article says Mehmet Yalçınkaya, 45, licensed customs broker working for Egeport Customs Services in Izmir, detained in bribery probe. That matches. Accusation: bribery (financial crime). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, occupation, employer, city, bribery allegations.\n\nRationale: matches all identifiers and accuses of bribery.\n\nReturn JSON."
+}

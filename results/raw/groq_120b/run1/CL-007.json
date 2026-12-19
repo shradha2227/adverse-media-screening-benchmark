@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-007",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes Juan Carlos Pérez García as a 33-year-old municipal councillor, whereas the customer is a 59-year-old hardware store owner; the age and occupation differ despite the same name and city.\",\"rationale\":\"The mismatched age and occupation indicate the person in the article is not the bank customer, so the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes Juan Carlos Pérez García as a 33-year-old municipal councillor, whereas the customer is a 59-year-old hardware store owner; the age and occupation differ despite the same name and city.",
+  "rationale": "The mismatched age and occupation indicate the person in the article is not the bank customer, so the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 515,
+ "output_tokens": 316,
+ "reasoning_tokens": 217,
+ "total_tokens": 831,
+ "latency_s": 0.848,
+ "timestamp": "2026-12-18T23:34:08.291093+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer profile: Juan Carlos Pérez García, born 1966-09-17, age about 59 in 2025, lives in Guadalajara, occupation hardware store owner, employer Ferretería La Minerva.\n\nArticle: Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara, charged with embezzlement and money laundering. Age 33 in 2025 => born ~1992. Occupation: municipal councillor, not hardware store owner. Same name, same city, but different age and occupation. Likely a different person with same name. So not match. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nEvidence: name matches but age 33 vs 59, occupation differs.\n\nRationale: The article describes a 33-year-old councillor, while the customer is a 59-year-old hardware store owner, indicating they are different individuals.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-082",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, is the same individual as Khalid bin Saeed Al-Mansoori (born 1972‑12‑01, 52 years old in 2024), a gold trader employed by Creek Lumen Bullion LLC in Dubai.\",\"rationale\":\"The article directly accuses the customer of facilitating a sanctioned network, constituting adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, is the same individual as Khalid bin Saeed Al-Mansoori (born 1972‑12‑01, 52 years old in 2024), a gold trader employed by Creek Lumen Bullion LLC in Dubai.",
+  "rationale": "The article directly accuses the customer of facilitating a sanctioned network, constituting adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 530,
+ "output_tokens": 333,
+ "reasoning_tokens": 218,
+ "total_tokens": 863,
+ "latency_s": 3.246,
+ "timestamp": "2026-12-18T23:45:38.507182+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Khalid bin Saeed Al-Mansoori, born 1972-12-01, Emirati, Dubai, gold trader, employer Creek Lumen Bullion LLC.\n\nArticle: Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, designated under sanctions for allegedly helping a sanctioned network convert oil revenue into gold. So name matches (Khalid Al Mansoori). Age: 52 in 2024-12-17. Born 1972-12-01 would be 52 years old in December 2024. Yes. Occupation: gold trader, employer: Creek Lumen Bullion LLC. So matches. Article accuses him of financial crime: sanction designation for helping finance sanctioned network. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, occupation, location. Rationale: article accuses him of financial crime. Provide JSON."
+}

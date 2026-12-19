@@ -1,6 +1,6 @@
 # Adverse Media Screening Benchmark (AMSB)
 
-> **Status: model runs in progress (started 2026-12-17, expected to finish 2026-12-21); results and analysis pending.**
+> **Status: model runs in progress (started 2026-12-17, expected to finish ~2026-12-22); results and analysis pending.**
 > This README describes the dataset, models and method. It contains no accuracy figures yet.
 
 AMSB is a small, free benchmark that tests whether large language models can do one step of bank

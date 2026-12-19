@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-109",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Mohammed Rezaie, 39, an import firm owner, whereas the customer is Mohammad Rezaei, born 1969, a taxi driver employed by Lakeshore Cab Co. The names, ages, occupations, and employers differ.\",\"rationale\":\"The details in the article do not match the customer profile, so the article is not about this customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Mohammed Rezaie, 39, an import firm owner, whereas the customer is Mohammad Rezaei, born 1969, a taxi driver employed by Lakeshore Cab Co. The names, ages, occupations, and employers differ.",
+  "rationale": "The details in the article do not match the customer profile, so the article is not about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 501,
+ "output_tokens": 212,
+ "reasoning_tokens": 111,
+ "total_tokens": 713,
+ "latency_s": 0.408,
+ "timestamp": "2026-12-18T23:33:04.536715+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Mohammad Rezaei, born 1969-07-01, Canadian, Toronto, taxi driver, employer Lakeshore Cab Co. Article: owner of Toronto import company, Mohammed Rezaie, 39, charged with sanctions violations. Age 39 in 2024 => born ~1985. Name similar but not same. Also occupation different. So NO_MATCH. Confidence high. Evidence: name difference, age difference, occupation difference. Rationale: not same person."
+}

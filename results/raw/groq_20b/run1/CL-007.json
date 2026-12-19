@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-007",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 33‑year‑old municipal councillor named Juan Carlos Pérez García, whereas the customer profile is a 1966‑born hardware store owner in Guadalajara.\",\"rationale\":\"The name matches but the age, occupation, and employer differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 33‑year‑old municipal councillor named Juan Carlos Pérez García, whereas the customer profile is a 1966‑born hardware store owner in Guadalajara.",
+  "rationale": "The name matches but the age, occupation, and employer differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 515,
+ "output_tokens": 241,
+ "reasoning_tokens": 158,
+ "total_tokens": 756,
+ "latency_s": 0.352,
+ "timestamp": "2026-12-18T23:34:10.894210+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer profile: Juan Carlos Pérez García, born 1966-09-17, Mexican, Guadalajara, hardware store owner, employer Ferretería La Minerva.\n\nArticle: says Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara, charged with embezzlement and money laundering. So article refers to a person with same name, but age 33. That would be born around 1992. So not same person. Also occupation differs: councillor vs hardware store owner. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.99. Evidence: age mismatch, occupation mismatch. Rationale: name matches but other details differ. So produce JSON."
+}

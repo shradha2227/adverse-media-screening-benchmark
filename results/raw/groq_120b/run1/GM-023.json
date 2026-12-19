@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-023",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes a 58-year-old former logistics director involved in shipping and port operations, whereas the customer is a 36-year-old civil engineer from Belgrade employed by Dunav Infrastructure d.o.o.\",\"rationale\":\"Despite sharing the same name, the age, occupation, employer, and industry differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes a 58-year-old former logistics director involved in shipping and port operations, whereas the customer is a 36-year-old civil engineer from Belgrade employed by Dunav Infrastructure d.o.o.",
+  "rationale": "Despite sharing the same name, the age, occupation, employer, and industry differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 547,
+ "output_tokens": 259,
+ "reasoning_tokens": 164,
+ "total_tokens": 806,
+ "latency_s": 5.355,
+ "timestamp": "2026-12-18T23:26:29.288942+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Goran Vuković, born 1988-04-12, Serbian, city Belgrade, occupation civil engineer, employer Dunav Infrastructure d.o.o.\n\nArticle: Former Logistics Chief Goran Vuković, former Adriatic Port Logistics director, shipping executive, 58-year-old, location Podgorica prosecutors, overseeing maritime cargo operations in Bar, etc. Age 58, but customer would be 36 in 2024 (born 1988). Different occupation (civil engineer vs shipping executive). Different employer. So not same person. Therefore NO_MATCH. Provide confidence high, maybe 0.95. Evidence: name matches but other details differ (age, occupation, employer, location). Rationale: mismatch.\n\nReturn JSON."
+}

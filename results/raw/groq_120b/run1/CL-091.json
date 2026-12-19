@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-091",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 1,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Elena Popescu as a 47‑year‑old head of building permits at a Bucharest town hall, with a date of birth listed as 2 October 1976, whereas the customer is a 48‑year‑old dentist in Timișoara born on 14 June 1976 and works at Clinica Dentară Bega.\",\"rationale\":\"Despite sharing the same name and birth year, the differing occupation, employer, city, and exact date of birth indicate the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Elena Popescu as a 47‑year‑old head of building permits at a Bucharest town hall, with a date of birth listed as 2 October 1976, whereas the customer is a 48‑year‑old dentist in Timișoara born on 14 June 1976 and works at Clinica Dentară Bega.",
+  "rationale": "Despite sharing the same name and birth year, the differing occupation, employer, city, and exact date of birth indicate the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 536,
+ "output_tokens": 304,
+ "reasoning_tokens": 167,
+ "total_tokens": 840,
+ "latency_s": 1.012,
+ "timestamp": "2026-12-18T23:26:36.789143+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Elena Popescu, DOB 1976-06-14, Romanian, city Timișoara, occupation dentist, employer Clinica Dentară Bega.\n\nArticle: Elena Popescu, 47, head of building permits at Bucharest district town hall, accused of taking bribes. DOB recorded as 2 October 1976. So same name, same birth year but different DOB day/month, different occupation, employer, city. The profile says dentist in Timișoara. Article says government official in Bucharest. Likely different person. So NO_MATCH. Confidence high, maybe 0.95. Evidence: name matches but other details differ. Rationale: mismatched occupation, employer, city, DOB.\n\nReturn JSON."
+}
