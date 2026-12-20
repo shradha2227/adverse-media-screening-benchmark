@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-016",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"The article identifies Sunita Raghavan as the company secretary of Straits Harbour Logistics, mentions her age (57) and her role in uncovering fraud, but does not accuse her of any wrongdoing.\",\"rationale\":\"The piece portrays Sunita Raghavan positively as an investigator, not as a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "The article identifies Sunita Raghavan as the company secretary of Straits Harbour Logistics, mentions her age (57) and her role in uncovering fraud, but does not accuse her of any wrongdoing.",
+  "rationale": "The piece portrays Sunita Raghavan positively as an investigator, not as a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 527,
+ "output_tokens": 249,
+ "reasoning_tokens": 157,
+ "total_tokens": 776,
+ "latency_s": 1.324,
+ "timestamp": "2026-12-20T00:23:30.717062+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article: \"Logistics firm's ex-manager charged; company secretary helped investigators\". The customer profile: Sunita Raghavan, company secretary at Straits Harbour Logistics. Article says: \"The fraud was uncovered by the firm's company secretary, Sunita Raghavan, 57, who noticed ... Raghavan reported her findings to the board.\" So article is about Sunita Raghavan, but it does not accuse her of financial crime. It's a positive story: she helped investigators. So decision: NOT_ADVERSE. Confidence high, maybe 0.95. Evidence: mention of her name, role, age, etc. Rationale: article describes her as helpful, not accused. So JSON."
+}

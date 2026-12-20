@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-051",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Nguyen Thi Hoa, 48, chairwoman of Saigon Lotus Real Estate, and accuses her of fraud in bond issuance, matching the customer’s name, age, occupation, and employer.\",\"rationale\":\"The article directly refers to the customer and alleges financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Nguyen Thi Hoa, 48, chairwoman of Saigon Lotus Real Estate, and accuses her of fraud in bond issuance, matching the customer’s name, age, occupation, and employer.",
+  "rationale": "The article directly refers to the customer and alleges financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 255,
+ "reasoning_tokens": 167,
+ "total_tokens": 776,
+ "latency_s": 2.892,
+ "timestamp": "2026-12-20T00:27:34.836133+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Nguyen Thi Hoa, born 1976-06-18, age 48 in 2024. Occupation: company chairwoman, employer: Saigon Lotus Real Estate JSC. Article: \"Real estate chairwoman arrested over bond fraud\" - Police in Ho Chi Minh City have arrested Nguyen Thi Hoa, 48, chairwoman of Saigon Lotus Real Estate, on charges of fraud in the issuance of corporate bonds. That matches name, age, occupation, employer. The article accuses her of financial crime (fraud). So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, charges. Rationale: article matches profile and accuses of fraud. Provide JSON."
+}

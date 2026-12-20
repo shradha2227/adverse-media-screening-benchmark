@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-100",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ingrid Solheim, 46, chief financial officer of Bergen-based Fjordlaks Holding, and accuses her of fraud.\",\"rationale\":\"The article directly accuses the customer in the profile of financial crime, matching all identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ingrid Solheim, 46, chief financial officer of Bergen-based Fjordlaks Holding, and accuses her of fraud.",
+  "rationale": "The article directly accuses the customer in the profile of financial crime, matching all identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 205,
+ "reasoning_tokens": 130,
+ "total_tokens": 728,
+ "latency_s": 0.373,
+ "timestamp": "2026-12-20T00:21:35.808476+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Ingrid Solheim, CFO of Fjordlaks Holding, charged with loan fraud. That matches the customer profile: name, DOB 1979-02-25 (age 46 in 2025 matches), city Bergen, occupation CFO, employer Fjordlaks Holding AS. So it's a match. It's adverse because it accuses them of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article directly accuses the customer of fraud. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-021",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Zachary Sterling as a 58‑year‑old aviation consultant and founder of Sterling Flight Dynamics, whereas the customer profile lists Zachary Vance Sterling as a 1993‑born research biochemist working for Apex Biomaterials in Bristol.\",\"rationale\":\"The name matches but the age, occupation, employer, and location differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Zachary Sterling as a 58‑year‑old aviation consultant and founder of Sterling Flight Dynamics, whereas the customer profile lists Zachary Vance Sterling as a 1993‑born research biochemist working for Apex Biomaterials in Bristol.",
+  "rationale": "The name matches but the age, occupation, employer, and location differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 533,
+ "output_tokens": 231,
+ "reasoning_tokens": 126,
+ "total_tokens": 764,
+ "latency_s": 3.219,
+ "timestamp": "2026-12-20T00:24:24.723032+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Zachary Vance Sterling, born 1993-01-18, British, Bristol, Research Biochemist, employer Apex Biomaterials.\n\nArticle: Zachary Sterling, 58-year-old aviation consultant, founder of Sterling Flight Dynamics, detained at Newcastle Airport. So name matches but age and occupation differ. Also employer different. So it's not the same person. So NO_MATCH. Confidence high. Evidence: name matches but age, occupation, employer differ. Rationale: mismatch in age, occupation, employer. So JSON."
+}

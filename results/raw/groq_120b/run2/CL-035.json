@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-035",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article reports the arrest of Mumbai jeweller Haresh Lakhani, age 63, with no mention of Rohan Mehta, his name, age, city (Pune), occupation (data scientist), or employer (Sahyadri Analytics).\",\"rationale\":\"Since the person named in the article does not match any identifying details of the customer profile, the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article reports the arrest of Mumbai jeweller Haresh Lakhani, age 63, with no mention of Rohan Mehta, his name, age, city (Pune), occupation (data scientist), or employer (Sahyadri Analytics).",
+  "rationale": "Since the person named in the article does not match any identifying details of the customer profile, the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 209,
+ "reasoning_tokens": 102,
+ "total_tokens": 731,
+ "latency_s": 0.453,
+ "timestamp": "2026-12-20T00:08:14.430259+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Rohan Mehta. Article is about Haresh Lakhani, a Mumbai jeweller, age 63. Customer is Rohan Mehta, 1991-born, age 33 in 2024, lives in Pune, data scientist. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Haresh Lakhani, not Rohan Mehta. Rationale: no identifying details match."
+}

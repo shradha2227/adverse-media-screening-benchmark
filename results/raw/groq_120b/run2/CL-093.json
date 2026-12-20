@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-093",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses a 66-year-old construction tycoon named Hüseyin Karakaya, a male contractor in Ankara, with no mention of Zeynep Arslan or any matching personal details.\",\"rationale\":\"The subject of the article does not match the customer's name, age, gender, occupation, or employer, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses a 66-year-old construction tycoon named Hüseyin Karakaya, a male contractor in Ankara, with no mention of Zeynep Arslan or any matching personal details.",
+  "rationale": "The subject of the article does not match the customer's name, age, gender, occupation, or employer, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 180,
+ "reasoning_tokens": 82,
+ "total_tokens": 694,
+ "latency_s": 0.604,
+ "timestamp": "2026-12-19T23:56:17.928176+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Zeynep Arslan. Article is about Hüseyin Karakaya, a 66-year-old construction tycoon. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, etc differ. Rationale: article does not mention Zeynep Arslan; different person."
+}

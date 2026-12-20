@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-097",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.92,\"evidence\":\"The article describes Priya Sharma as a 38-year-old Delhi travel agency owner with a listed birthdate of 21 November 1986, whereas the customer is a 38-year-old software tester from Bengaluru born on 9 March 1987 and employed by Nandi Hills Technologies.\",\"rationale\":\"Key identifiers (occupation, city, employer, and date of birth) do not match the customer profile, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.92,
+  "evidence": "The article describes Priya Sharma as a 38-year-old Delhi travel agency owner with a listed birthdate of 21 November 1986, whereas the customer is a 38-year-old software tester from Bengaluru born on 9 March 1987 and employed by Nandi Hills Technologies.",
+  "rationale": "Key identifiers (occupation, city, employer, and date of birth) do not match the customer profile, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 293,
+ "reasoning_tokens": 181,
+ "total_tokens": 822,
+ "latency_s": 0.812,
+ "timestamp": "2026-12-20T00:04:40.553145+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Priya Sharma, DOB 1987-03-09, age would be 38 in 2025? Let's calculate: Born March 9 1987, in July 2025 she would be 38 (2025-1987=38). Article says Priya Sharma, 38, date of birth listed as 21 November 1986. Slight mismatch in DOB (off by about 4 months and year). Also occupation: article says runs a travel agency in Delhi, not software tester in Bengaluru. City: article location Delhi, not Bengaluru. Employer: not Nandi Hills Technologies. So identity mismatch. Could be a different Priya Sharma. So decision: NO_MATCH (article accuses someone of financial crime, but not this customer). Confidence moderate-high maybe 0.9.\n\nProvide JSON."
+}

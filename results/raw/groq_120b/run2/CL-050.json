@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-050",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to a 58‑year‑old Limerick solicitor named Seán O'Connor, whereas the customer is a 42‑year‑old plumber from Limerick named Sean O'Connor; occupations and ages do not align.\",\"rationale\":\"Despite the name similarity, the differing profession and age indicate the article is about a different individual, so it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to a 58‑year‑old Limerick solicitor named Seán O'Connor, whereas the customer is a 42‑year‑old plumber from Limerick named Sean O'Connor; occupations and ages do not align.",
+  "rationale": "Despite the name similarity, the differing profession and age indicate the article is about a different individual, so it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 275,
+ "reasoning_tokens": 167,
+ "total_tokens": 796,
+ "latency_s": 0.657,
+ "timestamp": "2026-12-20T00:04:03.050627+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Sean O'Connor, DOB 1983-08-20, age would be 42 in 2025. Occupation plumber, employer O'Connor Plumbing & Heating, city Limerick, Irish.\n\nArticle: Limerick solicitor, Seán O'Connor, 58, solicitor, not plumber. Different occupation, age mismatch (58 vs 42). Name similar but different profession and age. So not same person. The article accuses someone of fraud, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nEvidence: name matches but occupation and age differ; customer is plumber, article about solicitor aged 58.\n\nRationale: mismatch in occupation and age indicates different individual.\n\nReturn JSON."
+}

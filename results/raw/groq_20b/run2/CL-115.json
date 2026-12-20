@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-115",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"Article refers to Sasha Ilieva, born 1974, a notary in Sofia’s Lozenets district, matching the customer’s name (Alexandra Petrova Ilieva), birth year, occupation, and private notary office; the article accuses her of certifying forged deeds and facilitating illicit property sales.\",\"rationale\":\"The article describes the same individual and accuses her of financial crime, qualifying it as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "Article refers to Sasha Ilieva, born 1974, a notary in Sofia’s Lozenets district, matching the customer’s name (Alexandra Petrova Ilieva), birth year, occupation, and private notary office; the article accuses her of certifying forged deeds and facilitating illicit property sales.",
+  "rationale": "The article describes the same individual and accuses her of financial crime, qualifying it as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 524,
+ "output_tokens": 434,
+ "reasoning_tokens": 322,
+ "total_tokens": 958,
+ "latency_s": 5.253,
+ "timestamp": "2026-12-20T00:27:02.068478+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer: Alexandra Petrova Ilieva, born 1974-03-21, Bulgarian, Sofia, Notary, employer Ilieva Notary Office.\n\nArticle: \"Notary detained over forged property deeds\". It says prosecutors in Sofia detained a notary identified as Sasha Ilieva, born in 1974, runs a private notary office in Lozenets district. She is suspected of certifying forged powers of attorney that allowed a criminal group to sell apartments. The notary chamber suspended her licence. Lawyer says client checked documents.\n\nWe need to see if Sasha Ilieva matches Alexandra Petrova Ilieva. The name is similar: Sasha is a diminutive of Alexandra? Sasha is a common nickname for Alexandra in Russian and Bulgarian. The article says \"Sasha Ilieva\" born in 1974. The customer is Alexandra Petrova Ilieva, born 1974-03-21. So same year, same last name, same occupation (notary), same city (Sofia). The article says she runs a private notary office. The customer profile says employer: Ilieva Notary Office. So likely same person. The article accuses her of financial crime: forging deeds, facilitating sale of apartments, money laundering. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.95. Evidence: name, birth year, occupation, location. Rationale: article matches profile and accuses her of financial crime. So produce JSON."
+}

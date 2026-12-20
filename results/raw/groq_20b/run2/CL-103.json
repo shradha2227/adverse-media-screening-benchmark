@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-103",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions Sophie Laurent‑Vermeulen, 52, a lobbyist, whereas the customer is Sophie Laurent, born 1993, a translator employed by European Language Bridge SPRL.\",\"rationale\":\"The name, age, occupation, and employer differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions Sophie Laurent‑Vermeulen, 52, a lobbyist, whereas the customer is Sophie Laurent, born 1993, a translator employed by European Language Bridge SPRL.",
+  "rationale": "The name, age, occupation, and employer differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 503,
+ "output_tokens": 217,
+ "reasoning_tokens": 130,
+ "total_tokens": 720,
+ "latency_s": 0.384,
+ "timestamp": "2026-12-20T00:07:55.924278+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Sophie Laurent, born 1993-07-07, Belgian, Brussels, translator, employer European Language Bridge SPRL. Article: Sophie Laurent-Vermeulen, 52, lobbyist, charged with bribery. So name is similar but not same. The article refers to Sophie Laurent-Vermeulen, 52, not the same person. The article is about a different person. So NO_MATCH. Confidence high. Evidence: name difference, age difference, occupation difference. Rationale: The article refers to a different Sophie Laurent. So NO_MATCH. Provide JSON."
+}

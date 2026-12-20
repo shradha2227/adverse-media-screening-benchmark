@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-113",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, accused of arranging port services and false paperwork for tankers carrying sanctioned crude oil, with banks freezing accounts\",\"rationale\":\"The article directly references the customer by name, age, occupation, employer, and location, and accuses him of financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, accused of arranging port services and false paperwork for tankers carrying sanctioned crude oil, with banks freezing accounts",
+  "rationale": "The article directly references the customer by name, age, occupation, employer, and location, and accuses him of financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 407,
+ "reasoning_tokens": 308,
+ "total_tokens": 928,
+ "latency_s": 0.625,
+ "timestamp": "2026-12-20T00:21:21.309122+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe need to decide if article is adverse media about the customer. The article is about Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies. The customer profile: Ahmed Farouk El-Sayed, born 1969-07-21 (so age 55 in 2024-09-24). Occupation: Shipping agent. Employer: Pharos Maritime Agencies. City: Alexandria. So matches. The article accuses him of arranging port services and false paperwork for tankers carrying sanctioned crude oil. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article: name, age, occupation, employer, city, allegations. Rationale: article matches profile and accuses him of financial crime. Provide JSON.\n\nLet's produce JSON: {\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, accused of arranging port services and false paperwork for tankers carrying sanctioned crude oil, with banks freezing accounts\",\"rationale\":\"The article directly references the customer by name, age, occupation, employer, and location, and accuses him of financial crime, meeting the MATCH criteria.\"}\n\nCheck JSON: keys are strings, values correct. Use compact formatting: no spaces after commas? It's okay. Provide exactly that."
+}

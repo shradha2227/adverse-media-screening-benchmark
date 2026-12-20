@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-006",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"55‑year‑old real estate agent at Moreton Bay Property Group named Bobby Callister, charged with fraud for skimming rental deposits\",\"rationale\":\"The article directly accuses the customer, Robert James Callister, of financial crime (fraud) and matches his age, occupation, and employer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "55‑year‑old real estate agent at Moreton Bay Property Group named Bobby Callister, charged with fraud for skimming rental deposits",
+  "rationale": "The article directly accuses the customer, Robert James Callister, of financial crime (fraud) and matches his age, occupation, and employer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 260,
+ "reasoning_tokens": 175,
+ "total_tokens": 793,
+ "latency_s": 0.604,
+ "timestamp": "2026-12-20T00:23:54.719316+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer: Robert James Callister, born 1969-08-02, age 55 in 2025? Let's calculate: 2025-02-17, born 1969-08-02. Age: 2025-08-02 would be 56. On Feb 17 2025, he is 55. So age matches. Occupation: real estate agent. Employer: Moreton Bay Property Group. Article: 55-year-old agent at Moreton Bay Property Group, known as Bobby Callister, charged with fraud. That matches. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, occupation. Rationale: article accuses him of fraud. So produce JSON."
+}

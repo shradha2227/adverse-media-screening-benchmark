@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-103",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.98,\"evidence\":\"The article refers to Sophie Laurent‑Vermeulen, a 52‑year‑old lobbyist, whereas the customer is Sophie Laurent, born 1993 (age 31 in 2025), a translator employed by European Language Bridge SPRL.\",\"rationale\":\"Name, age, occupation and employer differ, so the accused individual is not the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.98,
+  "evidence": "The article refers to Sophie Laurent‑Vermeulen, a 52‑year‑old lobbyist, whereas the customer is Sophie Laurent, born 1993 (age 31 in 2025), a translator employed by European Language Bridge SPRL.",
+  "rationale": "Name, age, occupation and employer differ, so the accused individual is not the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 503,
+ "output_tokens": 238,
+ "reasoning_tokens": 137,
+ "total_tokens": 741,
+ "latency_s": 0.507,
+ "timestamp": "2026-12-20T00:07:51.928967+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Sophie Laurent, DOB 1993-07-07, age 31 in 2025. Occupation translator, employer European Language Bridge SPRL, city Brussels.\n\nArticle: mentions Sophie Laurent-Vermeulen, 52, lobbyist, Brussels public affairs firm. Different surname (Laurent-Vermeulen vs Laurent). Age mismatch (52 vs 31). Occupation mismatch (lobbyist vs translator). Employer mismatch. So not same person. Therefore NO_MATCH. Provide confidence high, e.g., 0.98. Evidence: name differs, age, occupation. Rationale: details don't match."
+}

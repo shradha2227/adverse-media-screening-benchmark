@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-037",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Gregory Tallis, a 52‑year‑old medical billing company owner in Colorado Springs, with no reference to Emily Carter‑Shaw or any of her identifying details.\",\"rationale\":\"The subject of the article does not match the customer’s name, age, location, occupation, or employer, so it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Gregory Tallis, a 52‑year‑old medical billing company owner in Colorado Springs, with no reference to Emily Carter‑Shaw or any of her identifying details.",
+  "rationale": "The subject of the article does not match the customer’s name, age, location, occupation, or employer, so it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 511,
+ "output_tokens": 199,
+ "reasoning_tokens": 101,
+ "total_tokens": 710,
+ "latency_s": 0.386,
+ "timestamp": "2026-12-20T00:04:57.249321+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer. Customer: Emily Carter-Shaw, born 1993-02-12, American, Denver, nurse, employer Front Range Community Hospital.\n\nArticle: about Gregory Tallis, 52, owner of medical billing company in Colorado Springs. No mention of Emily Carter-Shaw. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Gregory Tallis, not Emily. Rationale: no matching details."
+}

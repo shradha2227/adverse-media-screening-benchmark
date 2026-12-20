@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-044",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Darren Whitcombe, a 56‑year‑old Leeds financial adviser and director of Whitcombe Wealth Partners, and accuses him of pension fraud and false representation.\",\"rationale\":\"The article directly refers to the customer by name, occupation, employer, and location, and charges him with financial crime, meeting the criteria for adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Darren Whitcombe, a 56‑year‑old Leeds financial adviser and director of Whitcombe Wealth Partners, and accuses him of pension fraud and false representation.",
+  "rationale": "The article directly refers to the customer by name, occupation, employer, and location, and charges him with financial crime, meeting the criteria for adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 515,
+ "output_tokens": 203,
+ "reasoning_tokens": 109,
+ "total_tokens": 718,
+ "latency_s": 2.051,
+ "timestamp": "2026-12-20T00:25:51.408126+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Darren Whitcombe, a Leeds financial adviser, director of Whitcombe Wealth Partners, age 56 (born 1967-12-30 would be 56 in 2024). The article accuses him of fraud. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: article mentions name, age, occupation, employer. Rationale: matches profile and accuses of financial crime. Provide JSON."
+}

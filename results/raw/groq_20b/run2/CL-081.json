@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-081",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Domingos Kalunga, a former state oil manager, and contains no reference to Paulo Henrique Batista or any of his identifying details.\",\"rationale\":\"The subject of the article is not the customer in the profile, so it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Domingos Kalunga, a former state oil manager, and contains no reference to Paulo Henrique Batista or any of his identifying details.",
+  "rationale": "The subject of the article is not the customer in the profile, so it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 524,
+ "output_tokens": 184,
+ "reasoning_tokens": 107,
+ "total_tokens": 708,
+ "latency_s": 0.838,
+ "timestamp": "2026-12-20T00:22:57.738391+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Paulo Henrique Batista, born 1973-09-12, Angolan, Luanda, hospital administrator, employer: Clínica Sagrada Esperança Sul.\n\nArticle: about Domingos Kalunga, former state oil manager, 58, charged with embezzlement. No mention of Paulo. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name Domingos Kalunga, not Paulo. Rationale: article does not mention the customer."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-082",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Khalid Al Mansoori, age 52, managing partner of Creek Lumen Bullion in Dubai, matching the profile's name, age (born 1972), occupation as gold trader, and employer. It accuses him of helping a sanctioned network convert oil revenue into gold, a financial crime allegation.\",\"rationale\":\"The identifying details align with the customer profile and the article alleges financial wrongdoing, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Khalid Al Mansoori, age 52, managing partner of Creek Lumen Bullion in Dubai, matching the profile's name, age (born 1972), occupation as gold trader, and employer. It accuses him of helping a sanctioned network convert oil revenue into gold, a financial crime allegation.",
+  "rationale": "The identifying details align with the customer profile and the article alleges financial wrongdoing, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 530,
+ "output_tokens": 334,
+ "reasoning_tokens": 218,
+ "total_tokens": 864,
+ "latency_s": 2.774,
+ "timestamp": "2026-12-20T00:03:09.146370+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile: Khalid bin Saeed Al-Mansoori, DOB 1972-12-01, Emirati, Dubai, gold trader, employer Creek Lumen Bullion LLC.\n\nArticle: \"Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, has been designated under sanctions for allegedly helping a sanctioned network convert oil revenue into gold.\" Age 52 matches birth year 1972 (2024-12-17, age 52). Name matches (Khalid Al Mansoori vs Khalid bin Saeed Al-Mansoori). Occupation matches gold trader, employer matches Creek Lumen Bullion. Accusation: designated for helping finance sanctioned network, i.e., financial crime. So MATCH.\n\nConfidence high, maybe 0.99.\n\nProvide evidence: name, age, employer, location, accusation.\n\nRationale: article matches profile and accuses of sanctions violation, financial crime.\n\nReturn JSON."
+}

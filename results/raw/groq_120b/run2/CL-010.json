@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-010",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Kim Do-hyeon as a 40-year-old fund manager born on 13 November 1984 working in Seoul's finance sector, whereas the customer is a ferry engineer born on 27 May 1984 in Busan working for Haeundae Coastal Ferries.\",\"rationale\":\"Key identifiers (date of birth, occupation, employer, and city) do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Kim Do-hyeon as a 40-year-old fund manager born on 13 November 1984 working in Seoul's finance sector, whereas the customer is a ferry engineer born on 27 May 1984 in Busan working for Haeundae Coastal Ferries.",
+  "rationale": "Key identifiers (date of birth, occupation, employer, and city) do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 267,
+ "reasoning_tokens": 150,
+ "total_tokens": 802,
+ "latency_s": 0.749,
+ "timestamp": "2026-12-20T00:08:06.929895+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Kim Do-hyeon, DOB 1984-05-27, nationality South Korean, city Busan, occupation ferry engineer, employer Haeundae Coastal Ferries Co.\n\nArticle: Kim Do-hyeon, 40, fund manager at private equity firm in Seoul, born 13 November 1984. Different occupation, employer, city, DOB mismatch (different month/day). Same name and year of birth but day/month differ. The profile says born 27 May 1984. Article says 13 Nov 1984. Also occupation different. Likely not same person. So NO_MATCH. Confidence high maybe 0.95.\n\nProvide JSON."
+}

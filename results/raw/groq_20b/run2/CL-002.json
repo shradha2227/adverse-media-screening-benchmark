@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-002",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Rebecca Thorne, a Bristol accountant, and contains no reference to Owen Llewellyn or any of his identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile, so it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Rebecca Thorne, a Bristol accountant, and contains no reference to Owen Llewellyn or any of his identifying details.",
+  "rationale": "The subject of the article does not match the customer profile, so it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 510,
+ "output_tokens": 183,
+ "reasoning_tokens": 108,
+ "total_tokens": 693,
+ "latency_s": 4.354,
+ "timestamp": "2026-12-20T00:26:42.171733+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. The customer is Owen Llewellyn, born 1985-07-29, British, from Swansea, paramedic, employer Welsh Coastal Ambulance Trust. The article is about a Bristol accountant named Rebecca Thorne, 41, jailed for laundering fraud proceeds. No mention of Owen. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Rebecca Thorne, Bristol accountant, no mention of Owen. Rationale: no matching details."
+}

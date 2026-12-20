@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-057",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions Sandeep Varma, 28, a real estate agent, whereas the customer profile lists Sandeep Varma born in 1971, a bank auditor at Deccan Cooperative Bank.\",\"rationale\":\"The name matches but age, occupation, and employer differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions Sandeep Varma, 28, a real estate agent, whereas the customer profile lists Sandeep Varma born in 1971, a bank auditor at Deccan Cooperative Bank.",
+  "rationale": "The name matches but age, occupation, and employer differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 310,
+ "reasoning_tokens": 219,
+ "total_tokens": 819,
+ "latency_s": 0.684,
+ "timestamp": "2026-12-20T00:27:16.477292+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer profile: Sandeep Varma, born 1971-05-30, Indian, Hyderabad, occupation Bank auditor, employer Deccan Cooperative Bank.\n\nArticle: \"Hyderabad real estate agent arrested in land fraud\". Body: \"Hyderabad police have arrested Sandeep Varma, 28, a real estate agent, for allegedly selling plots of government land to buyers using forged documents.\" So article mentions Sandeep Varma, age 28, real estate agent. That does not match the profile: age 28 vs 1971-05-30 would be 55 years old in 2026. Occupation mismatch: real estate agent vs bank auditor. Employer mismatch: none. So it's a different person. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: name matches but age and occupation differ. Rationale: The article refers to a different Sandeep Varma, age 28, real estate agent, not the bank auditor. So NO_MATCH."
+}

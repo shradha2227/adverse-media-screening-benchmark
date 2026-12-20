@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-005",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Yoav Mizrahi as a 31‑year‑old cryptocurrency trader, whereas the customer profile lists a 49‑year‑old cardiologist employed at Yarkon Heart Institute.\",\"rationale\":\"The age, occupation, and employer details do not match, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Yoav Mizrahi as a 31‑year‑old cryptocurrency trader, whereas the customer profile lists a 49‑year‑old cardiologist employed at Yarkon Heart Institute.",
+  "rationale": "The age, occupation, and employer details do not match, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 288,
+ "reasoning_tokens": 198,
+ "total_tokens": 817,
+ "latency_s": 0.445,
+ "timestamp": "2026-12-20T00:05:13.627351+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer profile: Yoav Mizrahi, born 1975-02-01, Israeli, Tel Aviv, cardiologist, employer Yarkon Heart Institute.\n\nArticle: \"Tel Aviv crypto trader, 31, indicted for investment fraud\". Body: Prosecutors indicted Yoav Mizrahi, 31, a cryptocurrency trader, for defrauding investors. He is 31, but profile says born 1975, so age in 2024 would be 49. So mismatch. Also occupation mismatch: cardiologist vs crypto trader. Also employer mismatch. So article is about someone named Yoav Mizrahi but not the same person. So NO_MATCH. Confidence high, maybe 0.95. Evidence: age mismatch, occupation mismatch. Rationale: The article refers to a 31-year-old crypto trader, whereas the customer is a 49-year-old cardiologist. So NO_MATCH."
+}

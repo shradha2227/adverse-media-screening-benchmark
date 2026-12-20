@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-017",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Walter Van Eyck, a 62‑year‑old former maritime logistics director convicted of bribery, which does not match the customer's name, age, occupation, or employer (Simon Pierre Ndayizeye, a 39‑year‑old civil engineer at EuroRail Infrastructure).\",\"rationale\":\"Since none of the identifying details align with the customer profile, the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Walter Van Eyck, a 62‑year‑old former maritime logistics director convicted of bribery, which does not match the customer's name, age, occupation, or employer (Simon Pierre Ndayizeye, a 39‑year‑old civil engineer at EuroRail Infrastructure).",
+  "rationale": "Since none of the identifying details align with the customer profile, the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 526,
+ "output_tokens": 208,
+ "reasoning_tokens": 99,
+ "total_tokens": 734,
+ "latency_s": 0.614,
+ "timestamp": "2026-12-19T23:55:46.439993+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Simon Pierre Ndayizeye, born 1985-04-12, Belgian, Brussels, civil engineer, employer EuroRail Infrastructure.\n\nArticle: about Walter Van Eyck, former maritime logistics director, 62-year-old, convicted bribery. No match to name, age, occupation, employer. So it's NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, etc. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-013",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Masaru Ogawa, president of a seafood processing company, not Yuki Takahashi.\",\"rationale\":\"No name, occupation, employer, or other identifying details match the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Masaru Ogawa, president of a seafood processing company, not Yuki Takahashi.",
+  "rationale": "No name, occupation, employer, or other identifying details match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 171,
+ "reasoning_tokens": 104,
+ "total_tokens": 687,
+ "latency_s": 1.51,
+ "timestamp": "2026-12-20T00:24:36.724139+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer Yuki Takahashi. The article is about Masaru Ogawa, president of a seafood processing company, arrested for subsidy fraud. Yuki Takahashi is a dairy farmer in Sapporo, employer Takahashi Family Dairy. No match. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Masaru Ogawa, not Yuki Takahashi. Rationale: no identifying details match."
+}

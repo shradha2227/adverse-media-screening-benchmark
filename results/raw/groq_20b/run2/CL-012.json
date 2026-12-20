@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-012",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Adalberto Fontoura, a soy trader, and does not mention Gabriela Nowak-Santos or any related details.\",\"rationale\":\"No identifying details of the customer appear in the article, so it is not about her.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Adalberto Fontoura, a soy trader, and does not mention Gabriela Nowak-Santos or any related details.",
+  "rationale": "No identifying details of the customer appear in the article, so it is not about her."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 524,
+ "output_tokens": 173,
+ "reasoning_tokens": 99,
+ "total_tokens": 697,
+ "latency_s": 2.306,
+ "timestamp": "2026-12-20T00:24:56.459482+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer. The customer is Gabriela Nowak-Santos, a veterinarian in Porto Alegre. The article is about Adalberto Fontoura, a soy trader, 60, charged with tax fraud and money laundering. No mention of Gabriela. So it's NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Adalberto Fontoura, not Gabriela. Rationale: no overlap. Provide JSON."
+}

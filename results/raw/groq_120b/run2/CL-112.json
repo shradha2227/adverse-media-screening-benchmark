@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-112",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.97,\"evidence\":\"The article describes Aliyu Abubakar as a 37‑year‑old bank branch manager in Kano, whereas the customer is a 50‑year‑old groundnut trader from Kano; occupations, ages, and likely identity differ despite the same name.\",\"rationale\":\"The mismatched age and occupation indicate the person in the article is not the customer, so the article does not pertain to the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.97,
+  "evidence": "The article describes Aliyu Abubakar as a 37‑year‑old bank branch manager in Kano, whereas the customer is a 50‑year‑old groundnut trader from Kano; occupations, ages, and likely identity differ despite the same name.",
+  "rationale": "The mismatched age and occupation indicate the person in the article is not the customer, so the article does not pertain to the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 238,
+ "reasoning_tokens": 129,
+ "total_tokens": 747,
+ "latency_s": 0.49,
+ "timestamp": "2026-12-20T00:08:29.430772+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer described. Customer: Aliyu Abubakar, DOB 1975-01-15, age would be 50 in 2025 (2025-1975=50). City Kano, occupation groundnut trader, employer Abubakar Agro Produce.\n\nArticle: mentions a bank branch manager in Kano, Aliyu Abubakar, 37, charged with stealing deposits. Age 37 does not match 50. Occupation is bank manager, not groundnut trader. So it's a different person with same name but different details. Therefore NO_MATCH. Confidence high.\n\nProvide JSON."
+}

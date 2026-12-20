@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-047",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Rui Manuel Sequeira, age 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, and accuses him of fraud and money laundering related to player transfer fees.\",\"rationale\":\"The name, age, occupation, and employer match the customer profile, and the article alleges financial crime, so it is a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Rui Manuel Sequeira, age 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, and accuses him of fraud and money laundering related to player transfer fees.",
+  "rationale": "The name, age, occupation, and employer match the customer profile, and the article alleges financial crime, so it is a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 530,
+ "output_tokens": 243,
+ "reasoning_tokens": 144,
+ "total_tokens": 773,
+ "latency_s": 2.932,
+ "timestamp": "2026-12-20T00:22:42.802404+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Rui Manuel Sequeira, DOB 1962-02-14, age would be 63 in 2025 (2025-02-14 would be 63). City Porto, occupation football club treasurer, employer Clube Desportivo Ribeira Norte. Article: mentions Rui Manuel Sequeira, 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, charged with fraud and money laundering. This matches. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, position, club. Rationale: matches details and accusations. Provide JSON."
+}

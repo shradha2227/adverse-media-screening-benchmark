@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-002",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Article identifies 39‑year‑old treasury director Niamh Connolly of Dunmore Marine Logistics in Cork, matching the customer’s name, age (born 1985‑11‑20), occupation, employer and city, and accuses her of money laundering.\",\"rationale\":\"All identifying details align and the article alleges financial crime, so it is adverse media for the customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Article identifies 39‑year‑old treasury director Niamh Connolly of Dunmore Marine Logistics in Cork, matching the customer’s name, age (born 1985‑11‑20), occupation, employer and city, and accuses her of money laundering.",
+  "rationale": "All identifying details align and the article alleges financial crime, so it is adverse media for the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 539,
+ "output_tokens": 241,
+ "reasoning_tokens": 140,
+ "total_tokens": 780,
+ "latency_s": 1.112,
+ "timestamp": "2026-12-20T00:25:08.460290+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Niamh Connolly, 39-year-old treasury director at Dunmore Marine Logistics, in Cork. The customer profile: Niamh Connolly, born 1985-11-20 (so age 39 in March 2025). Occupation: Treasury Director. Employer: Dunmore Marine Logistics. City: Cork. So matches. The article accuses her of money laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: article details. Rationale: matches name, age, occupation, employer, city, and accuses of financial crime. Provide JSON."
+}

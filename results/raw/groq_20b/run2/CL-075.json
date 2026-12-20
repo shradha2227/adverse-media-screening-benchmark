@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-075",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Article mentions Rafael Domínguez Ortiz, 57, owner of Bodega Sierras Chicas S.A., expanding exports to Asia, with no allegations of wrongdoing.\",\"rationale\":\"The piece is a positive business development story and does not accuse the customer of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Article mentions Rafael Domínguez Ortiz, 57, owner of Bodega Sierras Chicas S.A., expanding exports to Asia, with no allegations of wrongdoing.",
+  "rationale": "The piece is a positive business development story and does not accuse the customer of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 521,
+ "output_tokens": 153,
+ "reasoning_tokens": 71,
+ "total_tokens": 674,
+ "latency_s": 0.398,
+ "timestamp": "2026-12-20T00:07:13.405928+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about the winery expanding exports, positive story. No accusations of financial crime. So it's NOT_ADVERSE. Confidence high, maybe 0.95. Evidence: article mentions name, age, occupation, employer. Rationale: positive story, no accusations. Provide JSON."
+}

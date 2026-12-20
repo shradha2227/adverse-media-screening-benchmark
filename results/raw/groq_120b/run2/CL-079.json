@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-079",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Jens Hartmann born 2 September 1980, a car dealer living in Dresden, whereas the customer is born 19 July 1980, lives in Cologne, works as a logistics coordinator for Rheinfracht Spedition GmbH.\",\"rationale\":\"Key identifiers (date of birth, city, occupation, employer) do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Jens Hartmann born 2 September 1980, a car dealer living in Dresden, whereas the customer is born 19 July 1980, lives in Cologne, works as a logistics coordinator for Rheinfracht Spedition GmbH.",
+  "rationale": "Key identifiers (date of birth, city, occupation, employer) do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 527,
+ "output_tokens": 263,
+ "reasoning_tokens": 155,
+ "total_tokens": 790,
+ "latency_s": 8.473,
+ "timestamp": "2026-12-20T00:07:35.446406+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Jens Hartmann, DOB 1980-07-19, city Cologne, occupation logistics coordinator, employer Rheinfracht Spedition GmbH.\n\nArticle: Jens Hartmann, 44, born 2 September 1980, owns used car dealership in Dresden, lives in Dresden all his life. Different DOB (2 Sep vs 19 Jul). Different city (Dresden vs Cologne). Different occupation (car dealer vs logistics coordinator). Different employer. So not same person. Therefore NO_MATCH. It's about a different Jens Hartmann. Provide confidence high, maybe 0.95. Evidence: mismatched DOB, city, occupation, employer. Rationale: details don't align.\n\nReturn JSON."
+}

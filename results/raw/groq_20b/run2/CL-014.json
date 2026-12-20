@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-014",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name: Mo Rashidi (short for Mohammed Tariq Al‑Rashidi), age 40 (born 1983‑11‑04), Manchester, director of Irwell Motors Ltd, charged with money laundering\",\"rationale\":\"All identifying details match the customer profile and the article accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name: Mo Rashidi (short for Mohammed Tariq Al‑Rashidi), age 40 (born 1983‑11‑04), Manchester, director of Irwell Motors Ltd, charged with money laundering",
+  "rationale": "All identifying details match the customer profile and the article accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 382,
+ "reasoning_tokens": 294,
+ "total_tokens": 909,
+ "latency_s": 0.663,
+ "timestamp": "2026-12-20T00:25:02.460052+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Mohammed Tariq Al-Rashidi, born 1983-11-04, British, Manchester, Car dealership director, employer Irwell Motors Ltd.\n\nArticle: \"Car dealer 'Mo' Rashidi charged with laundering cash for gang\". Body: director of a Salford Road car dealership, Mo Rashidi, 40, charged with money laundering. He runs Irwell Motors, the Manchester dealership. He is from Didsbury. He denies charges.\n\nWe need to match identifying details: name: \"Mo Rashidi\" likely short for Mohammed Tariq Al-Rashidi. Age: 40. Born 1983-11-04 would be 40 in 2024? Let's calculate: Born 1983-11-04. On 2024-09-05, he would be 40 years old (turn 41 in November). So age matches. City: Manchester. Occupation: Car dealership director. Employer: Irwell Motors Ltd. The article says he runs Irwell Motors, the Manchester dealership. So matches. So it's about the customer. The article accuses him of money laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer. Rationale: The article matches all identifying details and accuses him of financial crime. So produce JSON."
+}

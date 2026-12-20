@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-089",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes Nikolaos Georgiou as a 63‑year‑old shipowner with a family tanker business in Piraeus, whereas the customer is a 36‑year‑old hotel chef employed by Acropolis View Hotel in Athens.\",\"rationale\":\"The mismatched age, occupation, and employer indicate the article refers to a different individual despite sharing the same name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes Nikolaos Georgiou as a 63‑year‑old shipowner with a family tanker business in Piraeus, whereas the customer is a 36‑year‑old hotel chef employed by Acropolis View Hotel in Athens.",
+  "rationale": "The mismatched age, occupation, and employer indicate the article refers to a different individual despite sharing the same name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 267,
+ "reasoning_tokens": 163,
+ "total_tokens": 783,
+ "latency_s": 0.905,
+ "timestamp": "2026-12-20T00:03:55.549917+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer. Customer: Nikolaos Georgiou, DOB 1990-03-03, age would be 36 in 2026. Occupation: Hotel chef, employer Acropolis View Hotel, city Athens.\n\nArticle: Athens shipowner Nikolaos Georgiou, 63, charged with sanctions oil transfers. Occupation shipowner, age 63, family company in Piraeus, tankers. This does not match occupation, age, employer. Name same but age mismatch and occupation mismatch. Likely different person. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: age 63 vs 36, occupation shipowner vs hotel chef, employer not same. Rationale: despite same name, details differ, indicating different individual."
+}

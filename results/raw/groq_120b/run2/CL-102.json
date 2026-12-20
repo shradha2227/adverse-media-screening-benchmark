@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-102",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.85,\"evidence\":\"The article names Lucas Ferreyra, born 5 January 1992, operating a money‑changing business in Buenos Aires, whereas the customer profile lists Lucas Ferreyra born 17 February 1992, a physical‑education teacher in Rosario; the city, occupation and exact birth date differ.\",\"rationale\":\"Despite the identical name, the differing birth‑date details, location, and occupation indicate the article refers to a different individual, so it is not a match.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.85,
+  "evidence": "The article names Lucas Ferreyra, born 5 January 1992, operating a money‑changing business in Buenos Aires, whereas the customer profile lists Lucas Ferreyra born 17 February 1992, a physical‑education teacher in Rosario; the city, occupation and exact birth date differ.",
+  "rationale": "Despite the identical name, the differing birth‑date details, location, and occupation indicate the article refers to a different individual, so it is not a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 386,
+ "reasoning_tokens": 265,
+ "total_tokens": 909,
+ "latency_s": 1.04,
+ "timestamp": "2026-12-20T00:03:16.646881+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Lucas Ferreyma? Actually profile: Lucas Ferreyra, DOB 1992-02-17, Argentine, city Rosario, occupation physical education teacher, employer Colegio San Martín de Rosario.\n\nArticle: Lucas Ferreyra, 34, born on 5 January 1992, runs informal currency exchange in Buenos Aires, previously bank cashier. Different DOB (5 Jan vs 17 Feb). Age 34 matches 2026-03-17: born 1992 => age 34, okay. Name matches exactly. City: article says Buenos Aires, not Rosario. Occupation: runs money changer, previously bank cashier, not physical education teacher. Employer: none. So mismatched details: city, occupation, employer, DOB day/month differ. The key is to compare identifying details. The name matches, but other details differ. Usually need enough match to consider same person? The profile says physical education teacher in Rosario. Article says money changer in Buenos Aires, previously bank cashier. Likely different person with same name. So decision: NO_MATCH.\n\nConfidence: maybe 0.85.\n\nEvidence: name matches but DOB day/month differs, city and occupation differ.\n\nRationale: mismatched personal details indicate different individual.\n\nReturn JSON."
+}

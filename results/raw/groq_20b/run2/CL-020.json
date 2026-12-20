@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-020",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Nomvula Dlamini, a senior finance official, and contains no reference to Sipho Ndlovu or any of his identifying details.\",\"rationale\":\"The customer’s name, occupation, and employer do not appear in the article, so it is not about him.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Nomvula Dlamini, a senior finance official, and contains no reference to Sipho Ndlovu or any of his identifying details.",
+  "rationale": "The customer’s name, occupation, and employer do not appear in the article, so it is not about him."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 195,
+ "reasoning_tokens": 113,
+ "total_tokens": 713,
+ "latency_s": 2.522,
+ "timestamp": "2026-12-20T00:25:32.656396+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Sipho Ndlovu, born 1986-09-01, South African, Durban, electrician, employer Umgeni Electrical Services.\n\nArticle: about Nomvula Dlamini, 47, senior finance official, arrested for fraud. No mention of Sipho Ndlovu. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Nomvula Dlamini, not Sipho. Rationale: no matching details. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-112",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Aliyu Abubakar, 37, a bank branch manager in Kano, whereas the customer profile lists Aliyu Abubakar born in 1975, a groundnut trader employed by Abubakar Agro Produce.\",\"rationale\":\"The name matches but the age, occupation, and employer differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Aliyu Abubakar, 37, a bank branch manager in Kano, whereas the customer profile lists Aliyu Abubakar born in 1975, a groundnut trader employed by Abubakar Agro Produce.",
+  "rationale": "The name matches but the age, occupation, and employer differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 269,
+ "reasoning_tokens": 171,
+ "total_tokens": 778,
+ "latency_s": 0.445,
+ "timestamp": "2026-12-20T00:08:31.245992+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described in the profile. The profile: Aliyu Abubakar, born 1975-01-15, Nigerian, Kano, groundnut trader, employer Abubakar Agro Produce.\n\nArticle: \"Kano bank manager charged over customer deposits\". Body: \"A bank branch manager in Kano, Aliyu Abubakar, 37, has been charged with stealing customer deposits...\" He is 37 in 2025, so born ~1988. That doesn't match DOB 1975. Also occupation: bank manager, not groundnut trader. Employer: bank, not Abubakar Agro Produce. So it's a different person. So NO_MATCH. Confidence high. Evidence: name matches but age and occupation differ. Rationale: mismatch in age and occupation. So JSON."
+}

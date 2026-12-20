@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-023",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 58‑year‑old former logistics chief and shipping executive, whereas the customer profile lists a 36‑year‑old civil engineer employed by Dunav Infrastructure in Belgrade.\",\"rationale\":\"The name matches but the age, occupation, employer, and location differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 58‑year‑old former logistics chief and shipping executive, whereas the customer profile lists a 36‑year‑old civil engineer employed by Dunav Infrastructure in Belgrade.",
+  "rationale": "The name matches but the age, occupation, employer, and location differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 547,
+ "output_tokens": 285,
+ "reasoning_tokens": 192,
+ "total_tokens": 832,
+ "latency_s": 0.429,
+ "timestamp": "2026-12-20T00:22:15.277696+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Goran Vuković, born 1988-04-12, Serbian, Belgrade, civil engineer, employer Dunav Infrastructure d.o.o.\n\nArticle: Goran Vuković, former logistics chief, indicted. Age 58, shipping executive, former Adriatic Port Logistics director. The article says 58-year-old, shipping executive, former Adriatic Port Logistics director. The article says he oversaw maritime cargo operations in Bar. The article is about a different person: shipping executive, former logistics chief, not a civil engineer, not employer Dunav Infrastructure. Also age mismatch: 58 vs born 1988 would be 36 in 2024. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.99. Evidence: name matches but other details differ. Rationale: age, occupation, employer mismatch. So JSON."
+}

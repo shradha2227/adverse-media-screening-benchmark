@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-025",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Article mentions Mariana Costa Leal, 37, investment adviser at Paulista Horizonte Investimentos in São Paulo, matching name, age, occupation, employer, and city in the profile, and accuses her of running a pyramid scheme.\",\"rationale\":\"The article directly refers to the customer with matching identifying details and accuses her of financial crime, qualifying it as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Article mentions Mariana Costa Leal, 37, investment adviser at Paulista Horizonte Investimentos in São Paulo, matching name, age, occupation, employer, and city in the profile, and accuses her of running a pyramid scheme.",
+  "rationale": "The article directly refers to the customer with matching identifying details and accuses her of financial crime, qualifying it as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 239,
+ "reasoning_tokens": 141,
+ "total_tokens": 760,
+ "latency_s": 0.454,
+ "timestamp": "2026-12-20T00:22:28.301473+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Mariana Costa Leal, investment adviser, 37, works at Paulista Horizonte Investimentos. The customer profile: Mariana Costa Leal, born 1988-03-03 (so age 37 in 2025). City São Paulo. Occupation investment adviser. Employer Paulista Horizonte Investimentos Ltda. So matches. The article accuses her of running a pyramid scheme, which is financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches profile and accuses of financial crime. Provide JSON."
+}

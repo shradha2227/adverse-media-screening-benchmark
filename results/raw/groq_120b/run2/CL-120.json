@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-120",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Gérard Lapeyre-Duval, a 70‑year‑old Bordeaux château owner convicted of wine label fraud; it contains no mention of Isabelle Fontaine or any of her identifying details (name, birth date, occupation, employer).\",\"rationale\":\"Since the subject of the article does not match the customer's profile, the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Gérard Lapeyre-Duval, a 70‑year‑old Bordeaux château owner convicted of wine label fraud; it contains no mention of Isabelle Fontaine or any of her identifying details (name, birth date, occupation, employer).",
+  "rationale": "Since the subject of the article does not match the customer's profile, the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 213,
+ "reasoning_tokens": 112,
+ "total_tokens": 731,
+ "latency_s": 0.712,
+ "timestamp": "2026-12-19T23:49:43.962436+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Isabelle Fontaine. Article is about Gérard Lapeyre-Duval, a 70-year-old owner of a Bordeaux château. Customer is Isabelle Fontaine, born 1971 (age 54 in 2025), French, Bordeaux, wine journalist freelance. No match. The article does not mention Isabelle. So decision is NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Gérard Lapeyre-Duval, not Isabelle. Rationale: no identifying details match."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-107",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Stefan Lindqvist, 56, owner of Öresund Bilhandel, charged with aggravated money laundering in Malmö\",\"rationale\":\"The article directly accuses the customer of money laundering, matching name, age, city, and employer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Stefan Lindqvist, 56, owner of Öresund Bilhandel, charged with aggravated money laundering in Malmö",
+  "rationale": "The article directly accuses the customer of money laundering, matching name, age, city, and employer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 481,
+ "reasoning_tokens": 408,
+ "total_tokens": 1004,
+ "latency_s": 0.702,
+ "timestamp": "2026-12-20T00:09:04.034647+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Stefan Lindqvist, born 1968-08-29, Swedish, Malmö, Car dealer, employer Öresund Bilhandel AB.\n\nArticle: \"Malmö car dealer charged with laundering for criminal network\". Body: \"Prosecutors in Malmö have charged Stefan Lindqvist, 56, owner of the car dealership Öresund Bilhandel, with aggravated money laundering. According to the charge sheet, Lindqvist accepted around 14 million kronor in cash from members of a criminal network and recorded the payments as ordinary vehicle sales. Several luxury cars were then exported to buyers who did not exist. Police first became suspicious when a bank flagged repeated cash deposits just below the reporting threshold. Lindqvist denies the charges, saying he followed the industry's normal practices. The trial is expected to last three weeks.\"\n\nWe need to decide: MATCH, NOT_ADVERSE, NO_MATCH.\n\nThe article is about Stefan Lindqvist, a Malmö car dealer, owner of Öresund Bilhandel. The article accuses him of money laundering. So it's adverse media. So decision: MATCH.\n\nConfidence: high, maybe 0.99.\n\nEvidence: mention of name, age, city, employer, and accusation of money laundering.\n\nRationale: The article directly accuses the customer of financial crime.\n\nReturn JSON. Ensure compact: no line breaks? But JSON can have line breaks but they said compact. We'll produce single line.\n\nLet's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Stefan Lindqvist, 56, owner of Öresund Bilhandel, charged with aggravated money laundering in Malmö\",\"rationale\":\"The article directly accuses the customer of money laundering, matching name, age, city, and employer.\"}\n\nCheck JSON: keys are strings, values: decision string, confidence number, evidence string, rationale string. All good."
+}

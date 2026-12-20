@@ -17,8 +17,13 @@ Rules
   (requests/min and tokens/min) and never goes over requests/day or tokens/day in any rolling 24 hours.
   When one model's daily budget is used up, the other models keep going.
 - Errors: billing / payment required -> stop everything at once, never retried.
-  429 and 5xx -> retry with exponential backoff + jitter, honouring retry-after.
+  429 and 5xx -> retry with exponential backoff + jitter, honouring retry-after; after 6 retries the
+  call is skipped for this session and retried on the next run.
   Daily quota used up -> that model stops for today; the script prints when to resume.
+  Network down (connection/DNS errors or timeouts with no successful call for 5 minutes, or the
+  provider's name failing to resolve 3 checks in a row) -> stops cleanly with "Network unavailable".
+  Attempts that never reached the server are logged but do not use the daily budget; timeouts do,
+  because the server may have received them. Any other API error -> stops cleanly with the message.
 - Free tiers only: no cost estimates. Tokens and latency are logged for every call.
 
 Run (from the project folder):
@@ -128,13 +133,16 @@ class Budget:
         self.events = []  # (time, tokens)
         if self.log_path.exists():
             for r in read_jsonl(self.log_path):
-                self.events.append((datetime.fromisoformat(r["timestamp"]), r.get("total_tokens") or 0))
+                if r.get("counts_toward_budget", True):  # entries before this field existed all count
+                    self.events.append((datetime.fromisoformat(r["timestamp"]), r.get("total_tokens") or 0))
 
     def record(self, record):
+        """Append to the log. Attempts that never reached the server are logged but not counted."""
         self.log_path.parent.mkdir(parents=True, exist_ok=True)
         with open(self.log_path, "a", encoding="utf-8") as fh:
             fh.write(json.dumps(record) + "\n")
-        self.events.append((datetime.fromisoformat(record["timestamp"]), record.get("total_tokens") or 0))
+        if record.get("counts_toward_budget", True):
+            self.events.append((datetime.fromisoformat(record["timestamp"]), record.get("total_tokens") or 0))
 
     def _window(self, seconds):
         now = datetime.now(timezone.utc)
@@ -223,8 +231,93 @@ def error_info(exc):
     return status, str(getattr(exc, "message", "") or exc), headers
 
 
-def call_with_retries(model_key, provider, client, types, model_id, prompt, gen, budget, rng):
-    for attempt in range(MAX_RETRIES + 1):
+class NetworkDownError(Exception):
+    """The internet / DNS looks unavailable. Stop cleanly; the user reruns later."""
+
+
+class SkipForNowError(Exception):
+    """This call kept failing (429/5xx); skip it this session. It is retried on the next run."""
+
+
+class FatalAPIError(Exception):
+    """An error that retrying cannot fix (e.g. HTTP 400/401/404). Stop cleanly with the message."""
+
+
+PROVIDER_HOSTS = {"groq": "api.groq.com", "google": "generativelanguage.googleapis.com"}
+NETWORK_GIVE_UP_SECONDS = 300   # stop after network failures continue this long with no successful call
+DNS_GIVE_UP_CHECKS = 3          # ... or after this many name lookups of the provider fail in a row
+
+
+def network_error_kind(exc):
+    """'timeout', 'connection' (never reached the server, incl. DNS failure) or None (not a network error)."""
+    names = " ".join(c.__name__ for c in type(exc).__mro__)
+    text = str(exc).lower()
+    if "Timeout" in names or "timed out" in text:
+        return "timeout"
+    if ("Connect" in names or isinstance(exc, OSError) or "getaddrinfo" in text
+            or "name resolution" in text or "could not resolve" in text or "connection error" in text):
+        return "connection"
+    return None
+
+
+def dns_ok(host):
+    """True if the provider's host name can be looked up (no request is sent to the provider)."""
+    import socket
+    try:
+        socket.getaddrinfo(host, 443)
+        return True
+    except OSError:
+        return False
+
+
+class NetworkMonitor:
+    """Shared by all models: an outage affects every provider at once.
+
+    Any successful call resets it. While network errors continue, it decides when to give up:
+    after NETWORK_GIVE_UP_SECONDS of failures, or after DNS_GIVE_UP_CHECKS failed name lookups in a row.
+    """
+
+    def __init__(self):
+        self.reset()
+
+    def reset(self):
+        self.first_failure = None
+        self.dns_failures = 0
+
+    def failure(self, host):
+        now = time.time()
+        if self.first_failure is None:
+            self.first_failure = now
+        self.dns_failures = 0 if dns_ok(host) else self.dns_failures + 1
+        down_for = now - self.first_failure
+        if self.dns_failures >= DNS_GIVE_UP_CHECKS:
+            raise NetworkDownError(f"cannot look up {host} ({self.dns_failures} checks in a row)")
+        if down_for >= NETWORK_GIVE_UP_SECONDS:
+            raise NetworkDownError(f"network errors for {down_for / 60:.0f} minutes with no successful call")
+
+
+def call_with_retries(model_key, provider, client, types, model_id, prompt, gen, budget, rng, network):
+    """Make one call, handling every error without crashing.
+
+    - network error: retry with backoff until NetworkMonitor gives up (-> NetworkDownError).
+      Attempts that never reached the server (connection/DNS errors) are logged but do not use the
+      daily budget, and while DNS fails no request is sent at all. Timeouts do count, because the
+      server may have received the request.
+    - 429 / 5xx: retry up to MAX_RETRIES with backoff + jitter, then SkipForNowError (retried next run).
+    - billing -> BillingError; daily quota -> DailyQuotaError; anything else -> FatalAPIError.
+    """
+    host = PROVIDER_HOSTS[provider]
+    api_retries = 0
+    net_attempt = 0
+    while True:
+        if network.first_failure is not None and not dns_ok(host):
+            # network already failing and the provider's name cannot be looked up: don't send anything
+            network.failure(host)  # may raise NetworkDownError
+            delay = min(60, 5 * 2 ** net_attempt) + rng.uniform(0, 3)
+            net_attempt += 1
+            print(f"      no network (cannot look up {host}); checking again in {delay:.0f}s")
+            time.sleep(delay)
+            continue
         wait = budget.wait_seconds()  # may raise DailyQuotaError
         if wait > 0:
             time.sleep(wait)
@@ -236,26 +329,37 @@ def call_with_retries(model_key, provider, client, types, model_id, prompt, gen,
         except Exception as exc:
             status, msg, headers = error_info(exc)
             msg = redact(msg)  # no org/project IDs, emails or keys in logs or on screen
-            budget.record({"timestamp": stamp, "ok": False, "status": status, "error": msg[:300]})
+            net_kind = network_error_kind(exc) if status is None else None
+            budget.record({"timestamp": stamp, "ok": False, "status": status, "error": msg[:300],
+                           "error_type": net_kind or type(exc).__name__,
+                           "counts_toward_budget": net_kind != "connection"})
+            if net_kind:
+                network.failure(host)  # may raise NetworkDownError
+                delay = min(60, 5 * 2 ** net_attempt) + rng.uniform(0, 3)
+                net_attempt += 1
+                print(f"      network {net_kind} ({type(exc).__name__}); retrying in {delay:.0f}s")
+                time.sleep(delay)
+                continue
             kind = classify_error(status, msg)
-            if status is None and any(w in type(exc).__name__ for w in ("Connection", "Timeout")):
-                kind = "retry"
             if kind == "billing":
                 raise BillingError(f"{model_key}: HTTP {status}: {msg[:300]}")
             if kind == "daily_quota":
                 raise DailyQuotaError(f"provider says daily quota reached: {msg[:200]}")
-            if kind == "retry" and attempt < MAX_RETRIES:
-                delay = retry_after_seconds(msg, headers) or min(120, 4 * 2 ** attempt)
+            if kind == "retry":
+                if api_retries >= MAX_RETRIES:
+                    raise SkipForNowError(f"HTTP {status} after {api_retries} retries: {msg[:150]}")
+                delay = retry_after_seconds(msg, headers) or min(120, 4 * 2 ** api_retries)
                 delay += rng.uniform(0, 0.25 * delay + 1)  # jitter
-                print(f"      HTTP {status} ({type(exc).__name__}); retry {attempt + 1} in {delay:.0f}s")
+                api_retries += 1
+                print(f"      HTTP {status} ({type(exc).__name__}); retry {api_retries} in {delay:.0f}s")
                 time.sleep(delay)
                 continue
-            raise
+            raise FatalAPIError(f"{model_key}: HTTP {status} {type(exc).__name__}: {msg[:300]}")
+        network.reset()
         out["latency_s"] = round(time.time() - start, 3)
         out["timestamp"] = stamp
         budget.record({"timestamp": stamp, "ok": True, "total_tokens": out["total_tokens"]})
         return out
-    raise RuntimeError("retries exhausted")
 
 
 # ---------------------------------------------------------------- reporting
@@ -360,7 +464,9 @@ def main():
         clients["google"] = genai.Client(api_key=require_key("GEMINI_API_KEY"))
 
     rng = random.Random(SEED)
+    network = NetworkMonitor()
     stopped = {}  # model_key -> reason it stopped for today
+    skipped = []  # calls skipped this session after repeated 429/5xx; retried on the next run
     made = {m: 0 for m in model_keys}
     total = len(runs) * len(cases) * len(model_keys)
     step = 0
@@ -376,10 +482,14 @@ def main():
                     provider, model_id = cfg["models"][m]["provider"], cfg["models"][m]["model_id"]
                     try:
                         out = call_with_retries(m, provider, clients[provider], types, model_id, prompt,
-                                                gen, budgets[m], rng)
+                                                gen, budgets[m], rng, network)
                     except DailyQuotaError as e:
                         stopped[m] = str(e)
                         print(f"  [{m}] daily budget reached: {e}. Stopping this model for today.")
+                        continue
+                    except SkipForNowError as e:
+                        skipped.append(f"run{run} {m} {case['case_id']}")
+                        print(f"  [{m}] skipping {case['case_id']} for now ({e}); it will be retried next run.")
                         continue
                     parsed, ok, err = parse_reply(out["raw_text"])
                     record = {"case_id": case["case_id"], "model_key": m, "model_id": model_id, "run": run,
@@ -400,12 +510,26 @@ def main():
         print(f"\nSTOPPED - billing/payment error, not retried: {e}")
         summary(model_keys, runs, [c["case_id"] for c in cases])
         sys.exit(2)
+    except NetworkDownError as e:
+        print(f"\nSTOPPED - Network unavailable ({e}).")
+        print("Check your internet connection and rerun the same command: python src/run_models.py")
+        print("Finished answers are saved. Attempts that never reached the server did not use the daily budget.")
+        print(f"\nNew calls this session: {made}")
+        summary(model_keys, runs, [c["case_id"] for c in cases])
+        sys.exit(4)
+    except FatalAPIError as e:
+        print(f"\nSTOPPED - unexpected API error that retrying cannot fix: {e}")
+        print("Finished answers are saved. Fix the cause (or tell Claude) and rerun the same command.")
+        summary(model_keys, runs, [c["case_id"] for c in cases])
+        sys.exit(5)
     except StaleCacheError as e:
         raise SystemExit(f"\nSTOPPED - {e}")
     except KeyboardInterrupt:
         print("\nInterrupted. Finished answers are cached; run the same command to resume.")
 
     print(f"\nNew calls this session: {made}")
+    if skipped:
+        print(f"Skipped for now after repeated 429/5xx errors (retried next run): {', '.join(skipped)}")
     summary(model_keys, runs, [c["case_id"] for c in cases])
     if stopped:
         print("\nSome models hit their daily budget. Resume with the same command after:")

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-013",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Gregory Thornton, a 58‑year‑old former managing director at Vanguard Maritime Solutions, whereas the customer is Beatrix Vance, a 42‑year‑old civil engineer in Manchester employed by Apex Structural Design. No names, ages, occupations or employers match.\",\"rationale\":\"Since the person named in the article is different from the customer profile, the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Gregory Thornton, a 58‑year‑old former managing director at Vanguard Maritime Solutions, whereas the customer is Beatrix Vance, a 42‑year‑old civil engineer in Manchester employed by Apex Structural Design. No names, ages, occupations or employers match.",
+  "rationale": "Since the person named in the article is different from the customer profile, the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 214,
+ "reasoning_tokens": 105,
+ "total_tokens": 743,
+ "latency_s": 0.918,
+ "timestamp": "2026-12-19T23:55:16.437197+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Beatrix Vance. Article is about Gregory Thornton, a defense executive, age 58, managing director at Vanguard Maritime Solutions. Customer is Beatrix Vance, 1982-04-14 (age 42 in 2024), British, Manchester, civil engineer at Apex Structural Design. No matching name, occupation, employer, city. So it's NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, etc. Provide JSON."
+}

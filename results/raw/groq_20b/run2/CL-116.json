@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-116",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings, matches Chukwuemeka Okafor (DOB 1978-07-07, age 47 in 2025, Abuja, agribusiness founder, employer Zuma Agro Holdings Ltd). The article accuses him of fraud and money laundering.\",\"rationale\":\"The article directly refers to the customer by name, age, location, occupation, and employer, and accuses him of financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings, matches Chukwuemeka Okafor (DOB 1978-07-07, age 47 in 2025, Abuja, agribusiness founder, employer Zuma Agro Holdings Ltd). The article accuses him of fraud and money laundering.",
+  "rationale": "The article directly refers to the customer by name, age, location, occupation, and employer, and accuses him of financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 267,
+ "reasoning_tokens": 141,
+ "total_tokens": 800,
+ "latency_s": 0.515,
+ "timestamp": "2026-12-20T00:05:07.627030+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Chukwuemeka Okafor, DOB 1978-07-07, age 47 in 2025? 2025-07-07 would be 47. Article says Emeka Okafor, 47, Abuja-based founder of Zuma Agro Holdings. That matches. The article accuses him of diverting farm loan funds, fraud, money laundering. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer. Rationale: article matches profile and accuses him of financial crime. Provide JSON."
+}

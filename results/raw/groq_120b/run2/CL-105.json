@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-105",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Jakub Novotný, 49, owner of Pivovar Svratka in Brno, celebrating the brewery's 20th anniversary with a new visitor centre, and contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive business feature about the customer's brewery and does not allege any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Jakub Novotný, 49, owner of Pivovar Svratka in Brno, celebrating the brewery's 20th anniversary with a new visitor centre, and contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive business feature about the customer's brewery and does not allege any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 537,
+ "output_tokens": 207,
+ "reasoning_tokens": 101,
+ "total_tokens": 744,
+ "latency_s": 9.653,
+ "timestamp": "2026-12-20T00:03:45.561770+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about brewery celebrating 20 years, no accusation of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions name, age 49, owner of Pivovar Svratka in Brno, etc. No mention of fraud etc.\n\nRationale: It's a positive story, no allegations.\n\nReturn JSON."
+}

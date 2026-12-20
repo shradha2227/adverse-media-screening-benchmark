@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-111",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Carlos Ibarra Rojas, age 59, procurement director of Cordillera Cobre Andina in Santiago, and states he has been formally charged with bribery for kickbacks on equipment contracts.\",\"rationale\":\"All identifying details match the customer profile and the article accuses him of a financial crime (bribery).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Carlos Ibarra Rojas, age 59, procurement director of Cordillera Cobre Andina in Santiago, and states he has been formally charged with bribery for kickbacks on equipment contracts.",
+  "rationale": "All identifying details match the customer profile and the article accuses him of a financial crime (bribery)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 253,
+ "reasoning_tokens": 162,
+ "total_tokens": 786,
+ "latency_s": 1.084,
+ "timestamp": "2026-12-20T00:02:30.559129+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile matches: name Carlos Ibarra Rojas, DOB 1964-09-09, age 59 in 2024 (2024-09-09 would be 60, but article date Aug 13 2024, age 59 matches). City Santiago, occupation procurement director, employer Cordillera Cobre Andina S.A. Article says procurement director of copper miner Cordillera Cobre Andina, charged with bribery. So it's a match and accusations of financial crime (bribery). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, position, employer, bribery charges. Rationale: matches all identifiers and accusations. Provide JSON."
+}

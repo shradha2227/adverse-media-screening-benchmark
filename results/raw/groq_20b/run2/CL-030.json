@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-030",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions Ebenezer Quaye, a timber exporter, not Kofi Boateng.\",\"rationale\":\"The subject of the article is a different individual with a different occupation and name, so it does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions Ebenezer Quaye, a timber exporter, not Kofi Boateng.",
+  "rationale": "The subject of the article is a different individual with a different occupation and name, so it does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 171,
+ "reasoning_tokens": 99,
+ "total_tokens": 691,
+ "latency_s": 0.349,
+ "timestamp": "2026-12-20T00:21:51.090077+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer Kofi Boateng. The article is about a timber exporter named Ebenezer Quaye, 54, in Takoradi. The customer is Kofi Boateng, a secondary school headmaster at Sekondi Methodist Secondary School. No overlap. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name Ebenezer Quaye, not Kofi Boateng. Rationale: article refers to different person."
+}

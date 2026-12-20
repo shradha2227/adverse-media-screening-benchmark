@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-106",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Zbigniew Pawlak, a 49‑year‑old fuel company owner charged with VAT fraud, with no mention of Agnieszka Wrona or her details.\",\"rationale\":\"The subject of the article does not match the customer's name, age, occupation, or employer, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Zbigniew Pawlak, a 49‑year‑old fuel company owner charged with VAT fraud, with no mention of Agnieszka Wrona or her details.",
+  "rationale": "The subject of the article does not match the customer's name, age, occupation, or employer, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 524,
+ "output_tokens": 248,
+ "reasoning_tokens": 154,
+ "total_tokens": 772,
+ "latency_s": 0.503,
+ "timestamp": "2026-12-20T00:22:05.299556+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Agnieszka Wrona, born 1975-12-05, Polish, Kraków, university lecturer at Vistula Institute of Technology.\n\nArticle: about Zbigniew Pawlak, 49, fuel company owner, charged with VAT fraud. No mention of Agnieszka. So not about the customer. It's about someone else, accusing them of financial crime. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Zbigniew Pawlak, age 49, fuel company owner, not matching name, occupation, etc.\n\nRationale: The article does not mention the customer; it's about a different individual.\n\nReturn JSON."
+}

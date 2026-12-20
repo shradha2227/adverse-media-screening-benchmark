@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-068",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Joseph Mensah-Bonsu, age 54, chief executive of Accra-based Ashanti Lumen Gold, matching the profile's name, age, city, occupation and employer, and accuses him of laundering proceeds of illegal mining.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Joseph Mensah-Bonsu, age 54, chief executive of Accra-based Ashanti Lumen Gold, matching the profile's name, age, city, occupation and employer, and accuses him of laundering proceeds of illegal mining.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 535,
+ "output_tokens": 239,
+ "reasoning_tokens": 138,
+ "total_tokens": 774,
+ "latency_s": 0.677,
+ "timestamp": "2026-12-19T23:56:33.593008+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile matches name Joseph Mensah-Bonsu, DOB 1971-03-16, age 54 in 2026 (2026-01-20, age 54 matches). City Accra, occupation gold exporter, employer Ashanti Lumen Gold Ltd. Article says chief executive of Accra-based Ashanti Lumen Gold, same. Accused of laundering proceeds of illegal mining (financial crime). So MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, employer, location, accusation.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-006",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Article names Soraya Benali, 39-year-old chief treasury officer at Carthage Commodity Exchange in Tunis, matching the profile’s name, age, occupation, employer and city, and accuses her of trade-based money laundering.\",\"rationale\":\"The article directly refers to the customer and alleges financial crime, satisfying the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Article names Soraya Benali, 39-year-old chief treasury officer at Carthage Commodity Exchange in Tunis, matching the profile’s name, age, occupation, employer and city, and accuses her of trade-based money laundering.",
+  "rationale": "The article directly refers to the customer and alleges financial crime, satisfying the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 239,
+ "reasoning_tokens": 148,
+ "total_tokens": 767,
+ "latency_s": 5.412,
+ "timestamp": "2026-12-20T00:24:00.720665+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Soraya Benali, 39-year-old chief treasury officer at Carthage Commodity Exchange, arrested for trade-based money laundering. The customer profile: Soraya Benali, born 1985-11-03 (so age 39 in 2025-03-15). Occupation: Chief Treasury Officer. Employer: Carthage Commodity Exchange. City: Tunis. So matches. The article accuses her of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches profile and accuses of financial crime. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-097",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to a Priya Sharma born 21 November 1986, a 38‑year‑old travel agent operating in Delhi, whereas the customer profile lists Priya Sharma born 9 March 1987, a software tester in Bengaluru working for Nandi Hills Technologies Pvt Ltd.\",\"rationale\":\"The identifying details (date of birth, occupation, employer, and city) do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to a Priya Sharma born 21 November 1986, a 38‑year‑old travel agent operating in Delhi, whereas the customer profile lists Priya Sharma born 9 March 1987, a software tester in Bengaluru working for Nandi Hills Technologies Pvt Ltd.",
+  "rationale": "The identifying details (date of birth, occupation, employer, and city) do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 394,
+ "reasoning_tokens": 276,
+ "total_tokens": 923,
+ "latency_s": 0.593,
+ "timestamp": "2026-12-20T00:04:42.661823+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Priya Sharma, born 1987-03-09, Indian, Bengaluru, software tester, employer Nandi Hills Technologies Pvt Ltd.\n\nArticle: Delhi travel agent arrested, name Priya Sharma, 38, runs travel agency in Karol Bagh, Delhi. Date of birth listed as 21 November 1986. So age 38 in 2025 would be born 1986-? Actually 2025-07-08, age 38 means born 1986-? 2025-38 = 1987? Wait 2025-38 = 1987. But article says DOB 21 Nov 1986. That would make age 38 in July 2025? If born 1986-11-21, then in July 2025 she would be 38 (turn 39 in Nov). So age matches. But profile says DOB 1987-03-09. So DOB mismatch. Also occupation and employer differ: travel agency vs software tester at Nandi Hills. City: Delhi vs Bengaluru. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.95. Evidence: name same but DOB, occupation, city, employer differ. Rationale: mismatch.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-078",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Hans Peter Keller, 49, a commodity trader in Basel, whereas the customer profile is Hans-Peter Keller, born 1957 (age 67/68 in 2025), retired chemist from Rheinknie Chemie AG.\",\"rationale\":\"The name, age, occupation, and employment details do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Hans Peter Keller, 49, a commodity trader in Basel, whereas the customer profile is Hans-Peter Keller, born 1957 (age 67/68 in 2025), retired chemist from Rheinknie Chemie AG.",
+  "rationale": "The name, age, occupation, and employment details do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 239,
+ "reasoning_tokens": 132,
+ "total_tokens": 753,
+ "latency_s": 1.81,
+ "timestamp": "2026-12-20T00:24:12.721783+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Hans-Peter Keller, born 1957-10-03, Swiss, Basel, retired chemist, retired from Rheinknie Chemie AG. The article: \"Hans Peter Keller, 49, a commodity trader at a Basel trading house, charged with bribing officials.\" The article says 49 years old, commodity trader, not retired chemist. Also age mismatch: 49 vs born 1957 would be 67 or 68 in 2025. So it's a different person. So NO_MATCH. Confidence high. Provide JSON."
+}

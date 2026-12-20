@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-073",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Olivia Brennan-Harte, 38, a software engineer at Kōwhai Digital, winning a national innovation award for an accessibility app; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive story about an award and does not allege any financial crime, so it is not adverse media regarding the customer.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Olivia Brennan-Harte, 38, a software engineer at Kōwhai Digital, winning a national innovation award for an accessibility app; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive story about an award and does not allege any financial crime, so it is not adverse media regarding the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 526,
+ "output_tokens": 180,
+ "reasoning_tokens": 74,
+ "total_tokens": 706,
+ "latency_s": 0.985,
+ "timestamp": "2026-12-19T23:55:23.937869+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is positive, about winning award, no financial crime. So decision NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions name, age 38, software engineer at Kōwhai Digital, award. Rationale: article is positive, no accusations."
+}

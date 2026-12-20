@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-026",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Adaeze Nwosu, a compliance officer at Meridale Trust Bank in Lagos, aged 39, and accuses her of twelve counts of money laundering involving N4.2bn.\",\"rationale\":\"The name, age, occupation, employer, and city match the customer profile, and the article alleges financial crime, making it adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Adaeze Nwosu, a compliance officer at Meridale Trust Bank in Lagos, aged 39, and accuses her of twelve counts of money laundering involving N4.2bn.",
+  "rationale": "The name, age, occupation, employer, and city match the customer profile, and the article alleges financial crime, making it adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 206,
+ "reasoning_tokens": 105,
+ "total_tokens": 744,
+ "latency_s": 2.553,
+ "timestamp": "2026-12-20T00:05:25.556637+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article mentions Adaeze Nwosu, compliance officer at Meridale Trust Bank, age 39, matches profile (DOB 1985-09-23 => age in 2025 would be 39-40, matches). Accused of money laundering. So it's adverse media about the customer. Decision: MATCH. Confidence high, maybe 0.99. Evidence: name, occupation, employer, location, accusation. Rationale: matches details and accusations. Provide JSON."
+}

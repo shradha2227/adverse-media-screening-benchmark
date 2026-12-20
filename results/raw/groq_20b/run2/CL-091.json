@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-091",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name matches but date of birth (2 Oct 1976 vs 14 Jun 1976), occupation (dentist vs head of building permits), employer (Clinica Dentară Bega vs Bucharest town hall), and city (Timișoara vs Bucharest) differ.\",\"rationale\":\"The article refers to a different Elena Popescu with distinct biographical details, so it does not pertain to the customer in the profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name matches but date of birth (2 Oct 1976 vs 14 Jun 1976), occupation (dentist vs head of building permits), employer (Clinica Dentară Bega vs Bucharest town hall), and city (Timișoara vs Bucharest) differ.",
+  "rationale": "The article refers to a different Elena Popescu with distinct biographical details, so it does not pertain to the customer in the profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 536,
+ "output_tokens": 364,
+ "reasoning_tokens": 249,
+ "total_tokens": 900,
+ "latency_s": 0.437,
+ "timestamp": "2026-12-20T00:22:21.278295+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Elena Popescu, born 1976-06-14, Romanian, Timișoara, dentist, employer Clinica Dentară Bega.\n\nArticle: about Elena Popescu, 47, head of building permits at Bucharest district town hall, charged with bribery. Date of birth listed as 2 October 1976. So name matches, but DOB differs: article says 2 Oct 1976, profile says 14 June 1976. Age: article says 47 (published 2024-04-23). If born 2 Oct 1976, age would be 47 (turn 48 in Oct 2024). If born 14 June 1976, age would be 47 (turn 48 in June 2024). So age matches. But occupation and employer differ: dentist vs head of building permits. City: Timișoara vs Bucharest. So likely not the same person. So NO_MATCH.\n\nConfidence high, maybe 0.95. Evidence: name matches but DOB, occupation, city, employer differ. Rationale: mismatch in key details.\n\nReturn JSON."
+}

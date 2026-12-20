@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-113",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ahmed Farouk El‑Sayed, age 55, managing director of Pharos Maritime Agencies in Alexandria, and accuses him of arranging port services and providing forged paperwork for tankers carrying sanctioned crude oil, leading to sanctions listing and frozen bank accounts.\",\"rationale\":\"The identified details match the customer profile and the article alleges involvement in sanctions evasion, a form of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ahmed Farouk El‑Sayed, age 55, managing director of Pharos Maritime Agencies in Alexandria, and accuses him of arranging port services and providing forged paperwork for tankers carrying sanctioned crude oil, leading to sanctions listing and frozen bank accounts.",
+  "rationale": "The identified details match the customer profile and the article alleges involvement in sanctions evasion, a form of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 199,
+ "reasoning_tokens": 92,
+ "total_tokens": 720,
+ "latency_s": 1.008,
+ "timestamp": "2026-12-20T00:21:20.297631+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Ahmed Farouk El-Sayed, matches name, age 55 (born 1969 => in 2024 age 55). City Alexandria, occupation shipping agent, employer Pharos Maritime Agencies. Article accuses him of arranging services for sanctioned oil cargoes, i.e., financial crime (sanctions evasion). So decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale."
+}

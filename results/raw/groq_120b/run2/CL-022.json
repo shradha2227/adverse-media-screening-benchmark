@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-022",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article describes Patrick Oyelaran, a 43‑year‑old journalist at Western Ledger Newspapers in Ibadan, being honoured for exposing contract fraud; it contains no accusations of financial crime against him.\",\"rationale\":\"The profile matches the person in the article, but the piece praises his investigative work rather than accusing him of wrongdoing, so it is not adverse media.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article describes Patrick Oyelaran, a 43‑year‑old journalist at Western Ledger Newspapers in Ibadan, being honoured for exposing contract fraud; it contains no accusations of financial crime against him.",
+  "rationale": "The profile matches the person in the article, but the piece praises his investigative work rather than accusing him of wrongdoing, so it is not adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 508,
+ "output_tokens": 213,
+ "reasoning_tokens": 113,
+ "total_tokens": 721,
+ "latency_s": 0.426,
+ "timestamp": "2026-12-20T00:07:59.429504+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Patrick Oyelaran, matches name, age 43 (born 1982 => in 2025 age 43), city Ibadan, occupation journalist, employer Western Ledger Newspapers. The article is positive: honoured for exposing contract fraud, not accusing him of financial crime. So it's NOT_ADVERSE. Provide confidence high, e.g., 0.99. Evidence: article says he was honoured, not accused. Rationale: matches profile, but no accusation."
+}

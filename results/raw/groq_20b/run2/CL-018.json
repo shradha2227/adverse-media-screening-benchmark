@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-018",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Jean-Pierre Martin as a 71‑year‑old retired port customs official, whereas the customer profile lists a 1985‑born software developer employed by Calanques Logiciels SAS.\",\"rationale\":\"The age, occupation, and employment details do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Jean-Pierre Martin as a 71‑year‑old retired port customs official, whereas the customer profile lists a 1985‑born software developer employed by Calanques Logiciels SAS.",
+  "rationale": "The age, occupation, and employment details do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 228,
+ "reasoning_tokens": 135,
+ "total_tokens": 747,
+ "latency_s": 0.54,
+ "timestamp": "2026-12-20T00:05:19.627783+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Jean-Pierre Martin, born 1985-01-08, French, Marseille, software developer, employer Calanques Logiciels SAS.\n\nArticle: \"Retired Marseille port official convicted of bribery\". It says \"Jean-Pierre Martin, 71, a retired port customs official\". Age 71 in 2025 means born ~1954. So not same person. Also occupation different. So NO_MATCH. Confidence high. Evidence: age mismatch, occupation mismatch. Rationale: The article refers to a different Jean-Pierre Martin. So decision NO_MATCH. Provide JSON."
+}

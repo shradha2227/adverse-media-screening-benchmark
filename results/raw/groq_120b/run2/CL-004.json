@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-004",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Juliana Mendez da Rocha, a 29‑year‑old investment promoter, whereas the customer is Juliana Mendes, born 1986 (38‑year‑old in 2025) and works as a physiotherapist at a clinic.\",\"rationale\":\"Names, age, and occupation do not match, so the article is not about the listed customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Juliana Mendez da Rocha, a 29‑year‑old investment promoter, whereas the customer is Juliana Mendes, born 1986 (38‑year‑old in 2025) and works as a physiotherapist at a clinic.",
+  "rationale": "Names, age, and occupation do not match, so the article is not about the listed customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 249,
+ "reasoning_tokens": 144,
+ "total_tokens": 758,
+ "latency_s": 8.968,
+ "timestamp": "2026-12-19T23:55:53.940731+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Juliana Mendes, DOB 1986-11-12, age would be 38 in 2025 (2025-1986=39, but birthday November, article May, so age 38). Occupation physiotherapist, employer clinic. Article: Juliana Mendez da Rocha, 29, investment promoter, fraud. Names differ: Juliana Mendes vs Juliana Mendez da Rocha. Different surname, age mismatch (29 vs 38). Occupation different. So not same person. Therefore NO_MATCH. Provide confidence maybe 0.95. Evidence: name mismatch, age, occupation. Rationale: not same individual."
+}

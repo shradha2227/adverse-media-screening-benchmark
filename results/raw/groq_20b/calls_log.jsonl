@@ -198,3 +198,103 @@
 {"timestamp": "2026-12-18T23:45:38.507182+00:00", "ok": true, "total_tokens": 863}
 {"timestamp": "2026-12-18T23:45:44.507886+00:00", "ok": true, "total_tokens": 861}
 {"timestamp": "2026-12-18T23:45:50.508625+00:00", "ok": true, "total_tokens": 696}
+{"timestamp": "2026-12-20T00:03:38.754284+00:00", "ok": true, "total_tokens": 710}
+{"timestamp": "2026-12-20T00:03:55.217188+00:00", "ok": true, "total_tokens": 696}
+{"timestamp": "2026-12-20T00:04:01.217587+00:00", "ok": true, "total_tokens": 724}
+{"timestamp": "2026-12-20T00:04:07.217876+00:00", "ok": true, "total_tokens": 747}
+{"timestamp": "2026-12-20T00:04:13.218178+00:00", "ok": true, "total_tokens": 696}
+{"timestamp": "2026-12-20T00:04:19.218902+00:00", "ok": true, "total_tokens": 678}
+{"timestamp": "2026-12-20T00:04:26.221133+00:00", "ok": true, "total_tokens": 802}
+{"timestamp": "2026-12-20T00:04:36.661209+00:00", "ok": true, "total_tokens": 794}
+{"timestamp": "2026-12-20T00:04:42.661823+00:00", "ok": true, "total_tokens": 923}
+{"timestamp": "2026-12-20T00:04:48.704620+00:00", "ok": true, "total_tokens": 802}
+{"timestamp": "2026-12-20T00:04:57.249321+00:00", "ok": true, "total_tokens": 710}
+{"timestamp": "2026-12-20T00:05:07.627030+00:00", "ok": true, "total_tokens": 800}
+{"timestamp": "2026-12-20T00:05:13.627351+00:00", "ok": true, "total_tokens": 817}
+{"timestamp": "2026-12-20T00:05:19.627783+00:00", "ok": true, "total_tokens": 747}
+{"timestamp": "2026-12-20T00:05:28.112858+00:00", "ok": true, "total_tokens": 730}
+{"timestamp": "2026-12-20T00:05:34.113109+00:00", "ok": true, "total_tokens": 787}
+{"timestamp": "2026-12-20T00:06:00.643705+00:00", "ok": true, "total_tokens": 757}
+{"timestamp": "2026-12-20T00:06:06.644203+00:00", "ok": true, "total_tokens": 909}
+{"timestamp": "2026-12-20T00:06:12.644500+00:00", "ok": true, "total_tokens": 773}
+{"timestamp": "2026-12-20T00:06:21.225810+00:00", "ok": true, "total_tokens": 766}
+{"timestamp": "2026-12-20T00:06:27.226720+00:00", "ok": true, "total_tokens": 753}
+{"timestamp": "2026-12-20T00:06:41.974694+00:00", "ok": true, "total_tokens": 659}
+{"timestamp": "2026-12-20T00:06:47.975331+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-20T00:07:03.091857+00:00", "ok": true, "total_tokens": 779}
+{"timestamp": "2026-12-20T00:07:13.405928+00:00", "ok": true, "total_tokens": 674}
+{"timestamp": "2026-12-20T00:07:23.702966+00:00", "ok": true, "total_tokens": 846}
+{"timestamp": "2026-12-20T00:07:29.703172+00:00", "ok": true, "total_tokens": 686}
+{"timestamp": "2026-12-20T00:07:43.922570+00:00", "ok": true, "total_tokens": 802}
+{"timestamp": "2026-12-20T00:07:49.923325+00:00", "ok": true, "total_tokens": 678}
+{"timestamp": "2026-12-20T00:07:55.924278+00:00", "ok": true, "total_tokens": 720}
+{"timestamp": "2026-12-20T00:08:01.924804+00:00", "ok": true, "total_tokens": 728}
+{"timestamp": "2026-12-20T00:08:07.925144+00:00", "ok": true, "total_tokens": 808}
+{"timestamp": "2026-12-20T00:08:14.885152+00:00", "ok": true, "total_tokens": 678}
+{"timestamp": "2026-12-20T00:08:25.245664+00:00", "ok": true, "total_tokens": 802}
+{"timestamp": "2026-12-20T00:08:31.245992+00:00", "ok": true, "total_tokens": 778}
+{"timestamp": "2026-12-20T00:08:46.033510+00:00", "ok": true, "total_tokens": 955}
+{"timestamp": "2026-12-20T00:08:52.033673+00:00", "ok": true, "total_tokens": 715}
+{"timestamp": "2026-12-20T00:08:58.034346+00:00", "ok": true, "total_tokens": 782}
+{"timestamp": "2026-12-20T00:09:04.034647+00:00", "ok": true, "total_tokens": 1004}
+{"timestamp": "2026-12-20T00:09:10.034974+00:00", "ok": true, "total_tokens": 738}
+{"timestamp": "2026-12-20T00:21:14.491065+00:00", "ok": true, "total_tokens": 685}
+{"timestamp": "2026-12-20T00:21:21.309122+00:00", "ok": true, "total_tokens": 928}
+{"timestamp": "2026-12-20T00:21:29.056214+00:00", "ok": true, "total_tokens": 751}
+{"timestamp": "2026-12-20T00:21:35.808476+00:00", "ok": true, "total_tokens": 728}
+{"timestamp": "2026-12-20T00:21:45.089732+00:00", "ok": true, "total_tokens": 776}
+{"timestamp": "2026-12-20T00:21:51.090077+00:00", "ok": true, "total_tokens": 691}
+{"timestamp": "2026-12-20T00:22:03.275810+00:00", "ok": true, "total_tokens": 818}
+{"timestamp": "2026-12-20T00:22:09.277032+00:00", "ok": true, "total_tokens": 725}
+{"timestamp": "2026-12-20T00:22:15.277696+00:00", "ok": true, "total_tokens": 832}
+{"timestamp": "2026-12-20T00:22:21.278295+00:00", "ok": true, "total_tokens": 900}
+{"timestamp": "2026-12-20T00:22:28.301473+00:00", "ok": true, "total_tokens": 760}
+{"timestamp": "2026-12-20T00:22:36.125839+00:00", "ok": true, "total_tokens": 733}
+{"timestamp": "2026-12-20T00:22:45.736914+00:00", "ok": true, "total_tokens": 768}
+{"timestamp": "2026-12-20T00:22:51.737651+00:00", "ok": true, "total_tokens": 781}
+{"timestamp": "2026-12-20T00:22:57.738391+00:00", "ok": true, "total_tokens": 708}
+{"timestamp": "2026-12-20T00:23:03.739027+00:00", "ok": true, "total_tokens": 852}
+{"timestamp": "2026-12-20T00:23:09.739401+00:00", "ok": true, "total_tokens": 708}
+{"timestamp": "2026-12-20T00:23:15.740136+00:00", "ok": true, "total_tokens": 692}
+{"timestamp": "2026-12-20T00:23:24.716783+00:00", "ok": true, "total_tokens": 841}
+{"timestamp": "2026-12-20T00:23:30.717062+00:00", "ok": true, "total_tokens": 776}
+{"timestamp": "2026-12-20T00:23:36.717332+00:00", "ok": true, "total_tokens": 778}
+{"timestamp": "2026-12-20T00:23:42.717766+00:00", "ok": true, "total_tokens": 818}
+{"timestamp": "2026-12-20T00:23:48.718963+00:00", "ok": true, "total_tokens": 739}
+{"timestamp": "2026-12-20T00:23:54.719316+00:00", "ok": true, "total_tokens": 793}
+{"timestamp": "2026-12-20T00:24:00.720665+00:00", "ok": true, "total_tokens": 767}
+{"timestamp": "2026-12-20T00:24:06.720974+00:00", "ok": true, "total_tokens": 705}
+{"timestamp": "2026-12-20T00:24:12.721783+00:00", "ok": true, "total_tokens": 753}
+{"timestamp": "2026-12-20T00:24:18.722252+00:00", "ok": true, "total_tokens": 731}
+{"timestamp": "2026-12-20T00:24:24.723032+00:00", "ok": true, "total_tokens": 764}
+{"timestamp": "2026-12-20T00:24:30.723879+00:00", "ok": true, "total_tokens": 710}
+{"timestamp": "2026-12-20T00:24:36.724139+00:00", "ok": true, "total_tokens": 687}
+{"timestamp": "2026-12-20T00:24:42.725052+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:24:50.458687+00:00", "ok": true, "total_tokens": 815}
+{"timestamp": "2026-12-20T00:24:56.459482+00:00", "ok": true, "total_tokens": 697}
+{"timestamp": "2026-12-20T00:25:02.460052+00:00", "ok": true, "total_tokens": 909}
+{"timestamp": "2026-12-20T00:25:08.460290+00:00", "ok": true, "total_tokens": 780}
+{"timestamp": "2026-12-20T00:25:14.461048+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:25:20.655291+00:00", "ok": true, "total_tokens": 775}
+{"timestamp": "2026-12-20T00:25:26.655822+00:00", "ok": true, "total_tokens": 660}
+{"timestamp": "2026-12-20T00:25:32.656396+00:00", "ok": true, "total_tokens": 713}
+{"timestamp": "2026-12-20T00:25:38.657495+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:25:45.407383+00:00", "ok": true, "total_tokens": 774}
+{"timestamp": "2026-12-20T00:25:51.408126+00:00", "ok": true, "total_tokens": 718}
+{"timestamp": "2026-12-20T00:25:57.408855+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:26:04.140603+00:00", "ok": true, "total_tokens": 774}
+{"timestamp": "2026-12-20T00:26:10.141323+00:00", "ok": true, "total_tokens": 681}
+{"timestamp": "2026-12-20T00:26:16.141862+00:00", "ok": true, "total_tokens": 808}
+{"timestamp": "2026-12-20T00:26:22.142409+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:26:30.170216+00:00", "ok": true, "total_tokens": 763}
+{"timestamp": "2026-12-20T00:26:36.170948+00:00", "ok": true, "total_tokens": 699}
+{"timestamp": "2026-12-20T00:26:42.171733+00:00", "ok": true, "total_tokens": 693}
+{"timestamp": "2026-12-20T00:26:48.172374+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:26:56.067683+00:00", "ok": true, "total_tokens": 955}
+{"timestamp": "2026-12-20T00:27:02.068478+00:00", "ok": true, "total_tokens": 958}
+{"timestamp": "2026-12-20T00:27:08.069619+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:27:16.477292+00:00", "ok": true, "total_tokens": 819}
+{"timestamp": "2026-12-20T00:27:22.478124+00:00", "ok": true, "total_tokens": 704}
+{"timestamp": "2026-12-20T00:27:28.478830+00:00", "ok": false, "status": 429, "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_REDACTED` service tier `on_demand` on requests per minute (RPM): Limit 10, Used 10, Requested 1. Please try again in 6s. Need more tokens? Upgrade to Dev Tier today at https://console.groq"}
+{"timestamp": "2026-12-20T00:27:34.836133+00:00", "ok": true, "total_tokens": 776}
+{"timestamp": "2026-12-20T00:27:40.836994+00:00", "ok": true, "total_tokens": 765}

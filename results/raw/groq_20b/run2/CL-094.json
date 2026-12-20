@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-094",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Maria Rossi, 78, a retired seamstress, whereas the customer profile lists Maria Rossi born in 1990, an accountant employed by Studio Contabile Po S.r.l. The age and occupation differ, indicating they are not the same individual.\",\"rationale\":\"The name matches but the age and occupation do not, so the article is about a different person.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Maria Rossi, 78, a retired seamstress, whereas the customer profile lists Maria Rossi born in 1990, an accountant employed by Studio Contabile Po S.r.l. The age and occupation differ, indicating they are not the same individual.",
+  "rationale": "The name matches but the age and occupation do not, so the article is about a different person."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 230,
+ "reasoning_tokens": 128,
+ "total_tokens": 739,
+ "latency_s": 4.346,
+ "timestamp": "2026-12-20T00:23:48.718963+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Maria Rossi, born 1990-06-22, Italian, Turin, accountant, employer Studio Contabile Po S.r.l. Article: \"Turin pensioner convicted of benefit fraud\" about Maria Rossi, 78, retired seamstress. So name matches but age and occupation differ. The article says 78-year-old retired seamstress, not accountant. Also birth year would be 1947. So it's not the same person. So NO_MATCH. Confidence high. Evidence: name matches but age and occupation differ. Rationale: mismatch. Provide JSON."
+}

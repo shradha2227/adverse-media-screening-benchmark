@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-053",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Gareth Pryce-Evans, 69, retired Cardiff teacher, former history teacher at Cathays High School, lost £85,000 to a fake cryptocurrency investment scheme\",\"rationale\":\"The article reports him as a victim of a fraud, not accusing him of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Gareth Pryce-Evans, 69, retired Cardiff teacher, former history teacher at Cathays High School, lost £85,000 to a fake cryptocurrency investment scheme",
+  "rationale": "The article reports him as a victim of a fraud, not accusing him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 531,
+ "output_tokens": 242,
+ "reasoning_tokens": 159,
+ "total_tokens": 773,
+ "latency_s": 0.442,
+ "timestamp": "2026-12-20T00:06:12.644500+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about a retired teacher who lost savings to investment scam. The customer profile: Gareth Pryce-Evans, born 1955-01-19, British, Cardiff, retired teacher, former Cathays High School. The article mentions Gareth Pryce-Evans, 69, retired Cardiff teacher, taught history at Cathays High School for thirty years. That matches. The article is about him, but does not accuse him of financial crime; it's about him being victim of a scam. So decision: NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer. Rationale: article describes him as victim, not accused. So JSON."
+}

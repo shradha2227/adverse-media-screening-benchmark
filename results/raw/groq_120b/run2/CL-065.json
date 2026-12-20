@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-065",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Evgeny Kuznetsov, born 19 May 1981, a manager of a Steppe Commercial Bank branch in Almaty, and accuses him of organising fraudulent loans.\",\"rationale\":\"The name, birth date, city, occupation, and employer match the customer profile, and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Evgeny Kuznetsov, born 19 May 1981, a manager of a Steppe Commercial Bank branch in Almaty, and accuses him of organising fraudulent loans.",
+  "rationale": "The name, birth date, city, occupation, and employer match the customer profile, and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 534,
+ "output_tokens": 272,
+ "reasoning_tokens": 174,
+ "total_tokens": 806,
+ "latency_s": 0.667,
+ "timestamp": "2026-12-20T00:04:25.551789+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. Customer profile: Yevgeniy Kuznetsov, DOB 1981-05-19, nationality Kazakh, city Almaty, occupation bank branch manager, employer Steppe Commercial Bank JSC.\n\nArticle: mentions Evgeny Kuznetsov, born 19 May 1981, manager of a Steppe Commercial Bank branch in the city, charged with loan fraud. This matches name (slight spelling variation: Yevgeniy vs Evgeny, same transliteration), DOB matches, city matches, occupation matches, employer matches. Accused of financial crime (loan fraud). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, DOB, manager of Steppe Commercial Bank branch, loan fraud charges.\n\nRationale: matches all identifying details and accuses of financial crime.\n\nReturn JSON."
+}

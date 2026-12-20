@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-001",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Mateo Valenzuela Ortiz, a 46-year-old infrastructure procurement director at VíaNorte Concesiones in Guadalajara, and accuses him of soliciting kickbacks and facing federal charges of commercial bribery, extortion, and conspiracy.\",\"rationale\":\"The identifying details match the customer profile and the article alleges financial crimes, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Mateo Valenzuela Ortiz, a 46-year-old infrastructure procurement director at VíaNorte Concesiones in Guadalajara, and accuses him of soliciting kickbacks and facing federal charges of commercial bribery, extortion, and conspiracy.",
+  "rationale": "The identifying details match the customer profile and the article alleges financial crimes, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 546,
+ "output_tokens": 217,
+ "reasoning_tokens": 117,
+ "total_tokens": 763,
+ "latency_s": 0.678,
+ "timestamp": "2026-12-20T00:09:09.183455+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches name, DOB (1978-04-12 => age 46 in 2024, matches 46-year-old), city Guadalajara, occupation Infrastructure Procurement Director, employer VíaNorte Concesiones. Article mentions same name, age, role, employer, city. Accuses of bribery, extortion, conspiracy – financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, role, employer, indictment. Rationale: matches details and accusations. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-009",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 43-year-old senior procurement director known as \\\"Jarkki P.\\\" at Aallokko Logistics Oy in Helsinki, matching the customer's age, role, employer, and city, and accuses him of bribery.\",\"rationale\":\"The identifying details align with the customer profile and the article alleges financial crime, thus it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 43-year-old senior procurement director known as \"Jarkki P.\" at Aallokko Logistics Oy in Helsinki, matching the customer's age, role, employer, and city, and accuses him of bribery.",
+  "rationale": "The identifying details align with the customer profile and the article alleges financial crime, thus it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 351,
+ "reasoning_tokens": 251,
+ "total_tokens": 894,
+ "latency_s": 3.55,
+ "timestamp": "2026-12-19T23:55:38.939469+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Jarkko Tapani Peltola, born 1981-04-12, Finnish, Helsinki, Senior Procurement Director, employer Aallokko Logistics Oy.\n\nArticle: \"Helsinki Logistics Executive Indicted Over Port Kickback Scheme\". Mentions senior manager known in court documents as \"Jarkki P.\" Age 43 (published 2024-10-15). 2024-10-15, age 43 matches birth 1981 => 2024-04-12 would be 43, so at Oct 2024 still 43. Name similar: Jarkki P. vs Jarkko Tapani Peltola. Occupation: senior procurement director for Aallokko Logistics Oy. That matches. So article is about this customer and accuses of bribery (financial crime). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: mention of \"Jarkki P.\", 43-year-old senior procurement director at Aallokko Logistics Oy, bribery charges.\n\nRationale: matches name, age, occupation, employer, location, and accusations.\n\nReturn JSON."
+}

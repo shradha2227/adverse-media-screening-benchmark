@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-005",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Henrik Vestergaard, a 46‑year‑old procurement director at Nordic Infrastructure Dynamics in Aarhus, and accuses him of accepting kickbacks and bribery, which are financial crimes.\",\"rationale\":\"The identifying details (name, age, occupation, employer, city) match the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Henrik Vestergaard, a 46‑year‑old procurement director at Nordic Infrastructure Dynamics in Aarhus, and accuses him of accepting kickbacks and bribery, which are financial crimes.",
+  "rationale": "The identifying details (name, age, occupation, employer, city) match the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 532,
+ "output_tokens": 237,
+ "reasoning_tokens": 137,
+ "total_tokens": 769,
+ "latency_s": 0.427,
+ "timestamp": "2026-12-20T00:08:46.680876+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Henrik Vestergaard, DOB 1978-04-12, age 46 in 2024 (2024-09-18, age 46 matches). City Aarhus, occupation procurement director, employer Nordic Infrastructure Dynamics. Article says \"Henrik Vestergaard, a 46-year-old procurement director at Nordic Infrastructure Dynamics\" in Aarhus. Accuses him of bribery (financial crime). So it's MATCH. Provide confidence high, maybe 0.99. Evidence: mention name, age, position, employer, bribery charges. Rationale: matches details and accusations. Provide JSON compact."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-016",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Emilio Garza Delgado, a 53‑year‑old exchange house proprietor in Monterrey, with no reference to Valeria Obregon.\",\"rationale\":\"Valeria Obregon is not mentioned or implicated in the article, so it does not pertain to her.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Emilio Garza Delgado, a 53‑year‑old exchange house proprietor in Monterrey, with no reference to Valeria Obregon.",
+  "rationale": "Valeria Obregon is not mentioned or implicated in the article, so it does not pertain to her."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 148,
+ "reasoning_tokens": 67,
+ "total_tokens": 686,
+ "latency_s": 0.371,
+ "timestamp": "2026-12-20T00:07:29.703172+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer Valeria Obregon. The article is about Emilio Garza Delgado, a different person. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Emilio Garza Delgado, not Valeria. Rationale: no mention of Valeria."
+}

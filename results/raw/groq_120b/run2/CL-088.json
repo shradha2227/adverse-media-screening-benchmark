@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-088",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article describes Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, as uncovering a money laundering network and being praised for her diligence; it does not accuse her of any financial crime.\",\"rationale\":\"The customer is the subject of the article, but she is portrayed positively as a whistleblower, not as a perpetrator of fraud, money laundering, sanctions evasion, or bribery.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article describes Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, as uncovering a money laundering network and being praised for her diligence; it does not accuse her of any financial crime.",
+  "rationale": "The customer is the subject of the article, but she is portrayed positively as a whistleblower, not as a perpetrator of fraud, money laundering, sanctions evasion, or bribery."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 520,
+ "output_tokens": 216,
+ "reasoning_tokens": 102,
+ "total_tokens": 736,
+ "latency_s": 1.256,
+ "timestamp": "2026-12-20T00:21:27.797821+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article describes Ana Lucía Paredes, a compliance analyst, credited with uncovering money laundering network. She is not accused of wrongdoing; she is praised. So it's about the customer but not accusing them of financial crime. That is NOT_ADVERSE. Confidence high, maybe 0.98. Evidence: article says she uncovered laundering, praised, not accused. Rationale: she is not accused, just a positive story."
+}

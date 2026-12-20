@@ -51,6 +51,7 @@ rate_limits:
 # errors when calls were spaced exactly 60/RPM = 6 s apart.
 pacing_safety_margin:
   groq_120b: 1.25   # -> one call every 7.5 s and at most 6400 tokens/min
+  groq_20b: 1.25    # added 2026-12-19 after 8 HTTP 429 "requests per minute" errors on day 3
 
 # Tokens (input, output, and reasoning/thinking tokens separately where reported) and latency are logged per call.
 error_policy:

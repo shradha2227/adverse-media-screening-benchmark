@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-117",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Anna Schmidt, a 61‑year‑old tax adviser who runs her own practice, whereas the customer is a 26‑year‑old junior UX designer employed by Isarwerk Digital GmbH.\",\"rationale\":\"Despite the identical name, the age, occupation and employer differ, so the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Anna Schmidt, a 61‑year‑old tax adviser who runs her own practice, whereas the customer is a 26‑year‑old junior UX designer employed by Isarwerk Digital GmbH.",
+  "rationale": "Despite the identical name, the age, occupation and employer differ, so the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 232,
+ "reasoning_tokens": 134,
+ "total_tokens": 748,
+ "latency_s": 8.566,
+ "timestamp": "2026-12-20T00:02:53.060963+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer. Customer: Anna Schmidt, DOB 1999-04-02, age about 26 in 2025, lives in Munich, occupation Junior UX designer, employer Isarwerk Digital GmbH.\n\nArticle: Munich tax adviser, 61, charged with helping clients hide millions. Name Anna Schmidt, age 61, tax adviser, runs own practice since 1995. Different occupation, age, employer. So not same person. Therefore NO_MATCH. Provide confidence high, e.g., 0.99. Evidence: name matches but age and occupation differ. Rationale: mismatch due to age and occupation."
+}

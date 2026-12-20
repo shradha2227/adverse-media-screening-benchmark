@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-047",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Rui Manuel Sequeira, 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, charged with fraud and money laundering\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, and employer, and accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Rui Manuel Sequeira, 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, charged with fraud and money laundering",
+  "rationale": "The article directly identifies the customer by name, age, occupation, and employer, and accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 530,
+ "output_tokens": 238,
+ "reasoning_tokens": 157,
+ "total_tokens": 768,
+ "latency_s": 0.468,
+ "timestamp": "2026-12-20T00:22:45.736914+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Rui Manuel Sequeira, born 1962-02-14, Portuguese, Porto, occupation: Football club treasurer, employer: Clube Desportivo Ribeira Norte.\n\nArticle: \"Former club treasurer accused of diverting player transfer fees\". Body: Rui Manuel Sequeira, 63, treasurer of Porto football club Clube Desportivo Ribeira Norte, charged with fraud and money laundering. He is the same person. The article accuses him of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses him of fraud and money laundering. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-017",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article accuses grain trader Rustam Zhakupov, age 51, in Kostanay of money laundering; the customer is Daniyar Seitkali, born 1992, civil servant in Astana, with no matching name, age, occupation or location.\",\"rationale\":\"Since the person named in the article does not match the customer's identifying details, the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article accuses grain trader Rustam Zhakupov, age 51, in Kostanay of money laundering; the customer is Daniyar Seitkali, born 1992, civil servant in Astana, with no matching name, age, occupation or location.",
+  "rationale": "Since the person named in the article does not match the customer's identifying details, the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 251,
+ "reasoning_tokens": 145,
+ "total_tokens": 767,
+ "latency_s": 0.691,
+ "timestamp": "2026-12-20T00:03:38.061329+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Daniyar Seitkali, born 1992-12-19, Kazakh, city Astana, civil servant, employer Government IT agency.\n\nArticle: about grain trader Rustam Zhakupov, 51, in Kostanay, accused of laundering. No match to name, age, occupation, city. So it's not about the customer. It's about someone else accused of financial crime. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name mismatch, age, occupation, location.\n\nRationale: The article mentions Rustam Zhakupov, not Daniyar Seitkali, etc.\n\nReturn JSON."
+}

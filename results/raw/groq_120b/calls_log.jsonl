@@ -198,3 +198,103 @@
 {"timestamp": "2026-12-18T23:38:33.792057+00:00", "ok": false, "status": null, "error": "Connection error."}
 {"timestamp": "2026-12-18T23:39:19.257950+00:00", "ok": false, "status": null, "error": "Connection error."}
 {"timestamp": "2026-12-18T23:40:43.382773+00:00", "ok": true, "total_tokens": 764}
+{"timestamp": "2026-12-19T23:48:44.538206+00:00", "ok": true, "total_tokens": 735}
+{"timestamp": "2026-12-19T23:48:53.161138+00:00", "ok": true, "total_tokens": 780}
+{"timestamp": "2026-12-19T23:49:00.661354+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:49:15.971582+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:49:34.070731+00:00", "ok": true, "total_tokens": 797}
+{"timestamp": "2026-12-19T23:49:43.962436+00:00", "ok": true, "total_tokens": 731}
+{"timestamp": "2026-12-19T23:49:51.463183+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:50:06.035304+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:50:24.727687+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:50:54.429027+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:51:42.536211+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-19T23:53:01.707167+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-19T23:55:16.437197+00:00", "ok": true, "total_tokens": 743}
+{"timestamp": "2026-12-19T23:55:23.937869+00:00", "ok": true, "total_tokens": 706}
+{"timestamp": "2026-12-19T23:55:31.438428+00:00", "ok": true, "total_tokens": 782}
+{"timestamp": "2026-12-19T23:55:38.939469+00:00", "ok": true, "total_tokens": 894}
+{"timestamp": "2026-12-19T23:55:46.439993+00:00", "ok": true, "total_tokens": 734}
+{"timestamp": "2026-12-19T23:55:53.940731+00:00", "ok": true, "total_tokens": 758}
+{"timestamp": "2026-12-19T23:56:02.927057+00:00", "ok": true, "total_tokens": 762}
+{"timestamp": "2026-12-19T23:56:10.427729+00:00", "ok": true, "total_tokens": 762}
+{"timestamp": "2026-12-19T23:56:17.928176+00:00", "ok": true, "total_tokens": 694}
+{"timestamp": "2026-12-19T23:56:25.429394+00:00", "ok": true, "total_tokens": 727}
+{"timestamp": "2026-12-19T23:56:33.593008+00:00", "ok": true, "total_tokens": 774}
+{"timestamp": "2026-12-19T23:56:41.093726+00:00", "ok": true, "total_tokens": 775}
+{"timestamp": "2026-12-19T23:56:50.283362+00:00", "ok": true, "total_tokens": 746}
+{"timestamp": "2026-12-19T23:56:57.783688+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:57:12.644024+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:57:30.755258+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:57:57.870704+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-19T23:58:44.442147+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-20T00:00:05.626644+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-20T00:02:21.821699+00:00", "ok": true, "total_tokens": 703}
+{"timestamp": "2026-12-20T00:02:30.559129+00:00", "ok": true, "total_tokens": 786}
+{"timestamp": "2026-12-20T00:02:38.059558+00:00", "ok": true, "total_tokens": 804}
+{"timestamp": "2026-12-20T00:02:45.560027+00:00", "ok": true, "total_tokens": 758}
+{"timestamp": "2026-12-20T00:02:53.060963+00:00", "ok": true, "total_tokens": 748}
+{"timestamp": "2026-12-20T00:03:01.645673+00:00", "ok": true, "total_tokens": 740}
+{"timestamp": "2026-12-20T00:03:09.146370+00:00", "ok": true, "total_tokens": 864}
+{"timestamp": "2026-12-20T00:03:16.646881+00:00", "ok": true, "total_tokens": 909}
+{"timestamp": "2026-12-20T00:03:30.559528+00:00", "ok": true, "total_tokens": 730}
+{"timestamp": "2026-12-20T00:03:38.061329+00:00", "ok": true, "total_tokens": 767}
+{"timestamp": "2026-12-20T00:03:45.561770+00:00", "ok": true, "total_tokens": 744}
+{"timestamp": "2026-12-20T00:03:55.549917+00:00", "ok": true, "total_tokens": 783}
+{"timestamp": "2026-12-20T00:04:03.050627+00:00", "ok": true, "total_tokens": 796}
+{"timestamp": "2026-12-20T00:04:10.551011+00:00", "ok": true, "total_tokens": 704}
+{"timestamp": "2026-12-20T00:04:18.051602+00:00", "ok": true, "total_tokens": 735}
+{"timestamp": "2026-12-20T00:04:25.551789+00:00", "ok": true, "total_tokens": 806}
+{"timestamp": "2026-12-20T00:04:33.052235+00:00", "ok": true, "total_tokens": 795}
+{"timestamp": "2026-12-20T00:04:40.553145+00:00", "ok": true, "total_tokens": 822}
+{"timestamp": "2026-12-20T00:04:48.053745+00:00", "ok": true, "total_tokens": 759}
+{"timestamp": "2026-12-20T00:04:55.554307+00:00", "ok": true, "total_tokens": 709}
+{"timestamp": "2026-12-20T00:05:03.054600+00:00", "ok": true, "total_tokens": 775}
+{"timestamp": "2026-12-20T00:05:10.555406+00:00", "ok": true, "total_tokens": 757}
+{"timestamp": "2026-12-20T00:05:18.056079+00:00", "ok": true, "total_tokens": 759}
+{"timestamp": "2026-12-20T00:05:25.556637+00:00", "ok": true, "total_tokens": 744}
+{"timestamp": "2026-12-20T00:05:33.057080+00:00", "ok": true, "total_tokens": 731}
+{"timestamp": "2026-12-20T00:05:40.557736+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-20T00:05:55.889571+00:00", "ok": true, "total_tokens": 759}
+{"timestamp": "2026-12-20T00:06:03.390074+00:00", "ok": true, "total_tokens": 767}
+{"timestamp": "2026-12-20T00:06:10.890750+00:00", "ok": true, "total_tokens": 758}
+{"timestamp": "2026-12-20T00:06:18.391779+00:00", "ok": true, "total_tokens": 725}
+{"timestamp": "2026-12-20T00:06:25.892125+00:00", "ok": true, "total_tokens": 791}
+{"timestamp": "2026-12-20T00:06:33.392444+00:00", "ok": true, "total_tokens": 691}
+{"timestamp": "2026-12-20T00:06:42.339594+00:00", "ok": true, "total_tokens": 805}
+{"timestamp": "2026-12-20T00:07:12.943531+00:00", "ok": true, "total_tokens": 716}
+{"timestamp": "2026-12-20T00:07:20.444109+00:00", "ok": true, "total_tokens": 890}
+{"timestamp": "2026-12-20T00:07:27.945170+00:00", "ok": true, "total_tokens": 738}
+{"timestamp": "2026-12-20T00:07:35.446406+00:00", "ok": true, "total_tokens": 790}
+{"timestamp": "2026-12-20T00:07:44.428608+00:00", "ok": true, "total_tokens": 709}
+{"timestamp": "2026-12-20T00:07:51.928967+00:00", "ok": true, "total_tokens": 741}
+{"timestamp": "2026-12-20T00:07:59.429504+00:00", "ok": true, "total_tokens": 721}
+{"timestamp": "2026-12-20T00:08:06.929895+00:00", "ok": true, "total_tokens": 802}
+{"timestamp": "2026-12-20T00:08:14.430259+00:00", "ok": true, "total_tokens": 731}
+{"timestamp": "2026-12-20T00:08:21.930461+00:00", "ok": true, "total_tokens": 826}
+{"timestamp": "2026-12-20T00:08:29.430772+00:00", "ok": true, "total_tokens": 747}
+{"timestamp": "2026-12-20T00:08:36.951878+00:00", "ok": true, "total_tokens": 890}
+{"timestamp": "2026-12-20T00:08:46.680876+00:00", "ok": true, "total_tokens": 769}
+{"timestamp": "2026-12-20T00:08:54.181277+00:00", "ok": true, "total_tokens": 779}
+{"timestamp": "2026-12-20T00:09:01.682150+00:00", "ok": true, "total_tokens": 705}
+{"timestamp": "2026-12-20T00:09:09.183455+00:00", "ok": true, "total_tokens": 763}
+{"timestamp": "2026-12-20T00:09:16.683681+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-20T00:09:31.143997+00:00", "ok": false, "status": null, "error": "Request timed out."}
+{"timestamp": "2026-12-20T00:09:50.938113+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-20T00:10:10.990724+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-20T00:10:43.054720+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-20T00:12:00.758544+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-20T00:14:22.406389+00:00", "ok": false, "status": null, "error": "Connection error."}
+{"timestamp": "2026-12-20T00:21:12.797185+00:00", "ok": true, "total_tokens": 687}
+{"timestamp": "2026-12-20T00:21:20.297631+00:00", "ok": true, "total_tokens": 720}
+{"timestamp": "2026-12-20T00:21:27.797821+00:00", "ok": true, "total_tokens": 736}
+{"timestamp": "2026-12-20T00:21:35.298293+00:00", "ok": true, "total_tokens": 715}
+{"timestamp": "2026-12-20T00:21:42.798901+00:00", "ok": true, "total_tokens": 750}
+{"timestamp": "2026-12-20T00:21:50.299123+00:00", "ok": true, "total_tokens": 736}
+{"timestamp": "2026-12-20T00:21:57.799337+00:00", "ok": true, "total_tokens": 719}
+{"timestamp": "2026-12-20T00:22:05.299556+00:00", "ok": true, "total_tokens": 772}
+{"timestamp": "2026-12-20T00:22:12.799826+00:00", "ok": true, "total_tokens": 855}
+{"timestamp": "2026-12-20T00:22:20.300362+00:00", "ok": true, "total_tokens": 840}
+{"timestamp": "2026-12-20T00:22:27.800825+00:00", "ok": true, "total_tokens": 704}
+{"timestamp": "2026-12-20T00:22:35.301642+00:00", "ok": true, "total_tokens": 768}
+{"timestamp": "2026-12-20T00:22:42.802404+00:00", "ok": true, "total_tokens": 773}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-101",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Frankfurt prosecutors charged Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, with commercial fraud and money laundering.\",\"rationale\":\"The article directly accuses the customer, Hannah Feldmann, of financial crime, matching her name, age, occupation, and employer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Frankfurt prosecutors charged Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, with commercial fraud and money laundering.",
+  "rationale": "The article directly accuses the customer, Hannah Feldmann, of financial crime, matching her name, age, occupation, and employer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 165,
+ "reasoning_tokens": 82,
+ "total_tokens": 685,
+ "latency_s": 0.477,
+ "timestamp": "2026-12-20T00:21:14.491065+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Check validity. Provide decision: The article is about Hannah Feldmann, founder of Mainbit Exchange, charged with fraud and money laundering. That matches the customer profile. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article accuses her of financial crime. Provide JSON. Ensure compact formatting."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-084",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Dimitrios Papakostas, age 51, chief executive of Thermaikos Energy Trading in Thessaloniki, and accuses him of carousel VAT fraud, matching the profile's name, birth year, city, occupation, and employer.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges a financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Dimitrios Papakostas, age 51, chief executive of Thermaikos Energy Trading in Thessaloniki, and accuses him of carousel VAT fraud, matching the profile's name, birth year, city, occupation, and employer.",
+  "rationale": "All identifying details align with the customer profile and the article alleges a financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 251,
+ "reasoning_tokens": 145,
+ "total_tokens": 780,
+ "latency_s": 0.891,
+ "timestamp": "2026-12-19T23:48:53.161138+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about a fuel trader named Dimitrios Papakostas, age 51, chief executive of Thermaikos Energy Trading, in Thessaloniki. Customer profile matches: full name same, DOB 1973-01-22 => age 51 in 2024 (2024-05-15). City Thessaloniki, occupation fuel trader, employer Thermaikos Energy Trading S.A. The article accuses him of carousel VAT fraud, which is a financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer, accusation. Rationale: matches all identifiers and alleges financial crime. Provide JSON."
+}

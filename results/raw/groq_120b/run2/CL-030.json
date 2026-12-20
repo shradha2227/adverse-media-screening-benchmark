@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-030",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ebenezer Quaye, a 54‑year‑old timber exporter in Takoradi, whereas the customer is Kofi Boateng, a 45‑year‑old secondary school headmaster. The names, ages, and occupations do not match.\",\"rationale\":\"Since the person accused is not the customer, the article is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ebenezer Quaye, a 54‑year‑old timber exporter in Takoradi, whereas the customer is Kofi Boateng, a 45‑year‑old secondary school headmaster. The names, ages, and occupations do not match.",
+  "rationale": "Since the person accused is not the customer, the article is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 216,
+ "reasoning_tokens": 118,
+ "total_tokens": 736,
+ "latency_s": 0.483,
+ "timestamp": "2026-12-20T00:21:50.299123+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Kofi Boateng, born 1979-02-22, Ghanaian, city Takoradi, occupation secondary school headmaster, employer Sekondi Methodist Secondary School.\n\nArticle: about timber exporter Ebenezer Quaye, 54, in Takoradi. Different name, age, occupation. Not the same person. So it's NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, occupation mismatch. Rationale: The article concerns Ebenezer Quaye, not Kofi Boateng."
+}

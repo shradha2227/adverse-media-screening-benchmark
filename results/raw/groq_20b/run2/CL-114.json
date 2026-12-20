@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-114",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ramón Esquivel Trejo, 52, owner of Monterrey fuel distributor Norte Combustibles Regios, matching the profile’s name, age (born 1972), city (Monterrey), occupation (fuel distributor), and employer (Norte Combustibles Regios S.A. de C.V.). It accuses him of laundering money for a criminal organization.\",\"rationale\":\"The article directly refers to the customer and accuses him of financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ramón Esquivel Trejo, 52, owner of Monterrey fuel distributor Norte Combustibles Regios, matching the profile’s name, age (born 1972), city (Monterrey), occupation (fuel distributor), and employer (Norte Combustibles Regios S.A. de C.V.). It accuses him of laundering money for a criminal organization.",
+  "rationale": "The article directly refers to the customer and accuses him of financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 308,
+ "reasoning_tokens": 180,
+ "total_tokens": 841,
+ "latency_s": 0.492,
+ "timestamp": "2026-12-20T00:23:24.716783+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Ramón Esquivel Trejo, 52, owner of Monterrey fuel distributor Norte Combustibles Regios. The customer profile: Ramón Esquivel Trejo, born 1972-10-19 (so age 52 in 2024-10-29). City: Monterrey. Occupation: Fuel distributor. Employer: Norte Combustibles Regios S.A. de C.V. The article says \"owner of Monterrey fuel distributor Norte Combustibles Regios\". So matches. The article accuses him of laundering money for a criminal organization. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer. Rationale: article matches profile and accuses him of financial crime. Provide JSON."
+}

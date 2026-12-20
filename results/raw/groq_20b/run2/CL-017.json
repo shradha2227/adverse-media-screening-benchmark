@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-017",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Rustam Zhakupov, a grain trader in Kostanay, and contains no reference to Daniyar Seitkali or any matching personal details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is not adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Rustam Zhakupov, a grain trader in Kostanay, and contains no reference to Daniyar Seitkali or any matching personal details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is not adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 194,
+ "reasoning_tokens": 111,
+ "total_tokens": 710,
+ "latency_s": 0.471,
+ "timestamp": "2026-12-20T00:03:38.754284+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Daniyar Seitkali, born 1992-12-19, Kazakh, Astana, civil servant, employer: Government IT agency.\n\nArticle: about grain trader Rustam Zhakupov, 51, in Kostanay. No mention of Daniyar. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Rustam Zhakupov, not Daniyar. Rationale: no matching details. Provide JSON."
+}

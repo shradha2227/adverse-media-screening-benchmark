@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-074",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Rania Haddad, age 49, owner of Haddad Exchange Bureau in Beirut, and accuses her of moving money for a designated armed group, leading to sanctions and asset freezes.\",\"rationale\":\"The identifying details match the customer profile and the article alleges financial crime, so it is a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Rania Haddad, age 49, owner of Haddad Exchange Bureau in Beirut, and accuses her of moving money for a designated armed group, leading to sanctions and asset freezes.",
+  "rationale": "The identifying details match the customer profile and the article alleges financial crime, so it is a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 525,
+ "output_tokens": 243,
+ "reasoning_tokens": 155,
+ "total_tokens": 768,
+ "latency_s": 0.821,
+ "timestamp": "2026-12-20T00:22:35.301642+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile: Rania Haddad, DOB 1976-02-08, age 49 in 2025 (makes sense), nationality Lebanese, city Beirut, occupation Money exchange owner, employer Haddad Exchange Bureau S.A.L.\n\nArticle: mentions Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, placed on sanctions list for allegedly moving money on behalf of designated armed group. That's financial crime (sanctions evasion, money laundering). So it's MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, city, employer, accusation.\n\nRationale: matches all identifiers and accuses of financial crime.\n\nReturn JSON."
+}

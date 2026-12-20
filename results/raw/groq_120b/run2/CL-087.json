@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-087",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.9,\"evidence\":\"The article describes Wei Zhang as a 40‑year‑old owner of a Guangzhou electronics export company, born 8 May 1985, residing in Guangzhou, whereas the customer profile lists Wei Zhang as a mechanical engineer born 30 Jan 1985, living in Chengdu and employed by Jinjiang Turbine Manufacturing Co.\",\"rationale\":\"Key identifying details (city, occupation, employer, exact date of birth) do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.9,
+  "evidence": "The article describes Wei Zhang as a 40‑year‑old owner of a Guangzhou electronics export company, born 8 May 1985, residing in Guangzhou, whereas the customer profile lists Wei Zhang as a mechanical engineer born 30 Jan 1985, living in Chengdu and employed by Jinjiang Turbine Manufacturing Co.",
+  "rationale": "Key identifying details (city, occupation, employer, exact date of birth) do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 235,
+ "reasoning_tokens": 108,
+ "total_tokens": 758,
+ "latency_s": 0.685,
+ "timestamp": "2026-12-20T00:02:45.560027+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Wei Zhang, DOB 1985-01-30, city Chengdu, occupation mechanical engineer, employer Jinjiang Turbine Manufacturing Co.\n\nArticle: Wei Zhang, 40, owner of Guangzhou electronics export company, DOB 8 May 1985, city Guangzhou, occupation owner/exporter. Different occupation, employer, city. Name matches but other details differ. Likely not same person. So NO_MATCH. Confidence maybe 0.9.\n\nProvide JSON."
+}

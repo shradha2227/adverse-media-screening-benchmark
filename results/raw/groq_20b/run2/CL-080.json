@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-080",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name: Wenjun Li; Age: 40 (born 1984); City: Vancouver; Occupation: real estate agent; Employer: Fraser Crest Realty; Article accuses Li of mortgage fraud and money laundering.\",\"rationale\":\"All identifying details match the customer profile and the article accuses the individual of financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name: Wenjun Li; Age: 40 (born 1984); City: Vancouver; Occupation: real estate agent; Employer: Fraser Crest Realty; Article accuses Li of mortgage fraud and money laundering.",
+  "rationale": "All identifying details match the customer profile and the article accuses the individual of financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 514,
+ "output_tokens": 267,
+ "reasoning_tokens": 171,
+ "total_tokens": 781,
+ "latency_s": 2.37,
+ "timestamp": "2026-12-20T00:22:51.737651+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Wenjun Li, born 1984-10-10, Canadian, Vancouver, real estate agent, employer Fraser Crest Realty Inc.\n\nArticle: Vancouver realtor Wenjun Li, 40, of Fraser Crest Realty, faces charges of mortgage fraud and laundering. That matches name, age 40 (born 1984 would be 40 in 2025). City Vancouver. Occupation real estate agent. Employer Fraser Crest Realty. So article is about this customer. It accuses them of financial crime: mortgage fraud and laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer, charges. Rationale: article matches all identifying details and accuses them of financial crime. Provide JSON."
+}
