@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-010",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Kim Do-hyeon born 13 November 1984, a fund manager in Seoul, whereas the customer profile is Kim Do-hyeon born 27 May 1984, a ferry engineer in Busan working for Haeundae Coastal Ferries Co.\",\"rationale\":\"The name matches but the birth date, occupation, employer, and location differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Kim Do-hyeon born 13 November 1984, a fund manager in Seoul, whereas the customer profile is Kim Do-hyeon born 27 May 1984, a ferry engineer in Busan working for Haeundae Coastal Ferries Co.",
+  "rationale": "The name matches but the birth date, occupation, employer, and location differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 268,
+ "reasoning_tokens": 157,
+ "total_tokens": 803,
+ "latency_s": 0.424,
+ "timestamp": "2026-12-21T01:37:52.276296+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer profile: Kim Do-hyeon, born 1984-05-27, South Korean, Busan, ferry engineer, employer Haeundae Coastal Ferries Co.\n\nArticle: Kim Do-hyeon, 40, fund manager at private equity firm in Yeouido, indicted for embezzlement. Born 13 November 1984. So birth date differs: 1984-05-27 vs 1984-11-13. Also occupation and employer differ. So it's a different person. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name matches but other details differ. Rationale: mismatch in DOB, occupation, employer. So JSON."
+}

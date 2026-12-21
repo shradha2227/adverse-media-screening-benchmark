@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-022",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Prakash Shenoy as a 27‑year‑old civil works contractor and managing partner at Shenoy Earthmovers, whereas the customer profile lists a 1982‑born software solutions architect employed by Vantara Cloud Innovations in Bengaluru.\",\"rationale\":\"The name matches but age, occupation, employer, and location differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Prakash Shenoy as a 27‑year‑old civil works contractor and managing partner at Shenoy Earthmovers, whereas the customer profile lists a 1982‑born software solutions architect employed by Vantara Cloud Innovations in Bengaluru.",
+  "rationale": "The name matches but age, occupation, employer, and location differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 543,
+ "output_tokens": 293,
+ "reasoning_tokens": 195,
+ "total_tokens": 836,
+ "latency_s": 0.534,
+ "timestamp": "2026-12-21T01:29:52.249345+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Prakash Shenoy, born 1982-11-03, Indian, Bengaluru, Software Solutions Architect, employer Vantara Cloud Innovations.\n\nArticle: Contractor Prakash Shenoy arrested in urban development bribery sting. He is a 27-year-old civil works contractor and managing partner at Shenoy Earthmovers. He was arrested in Lucknow. The article says he is 27-year-old, but the profile says born 1982-11-03, which would make him 42 in 2025. So age mismatch. Also occupation and employer mismatch: contractor vs software solutions architect at Vantara Cloud Innovations. So it's a different person. So NO_MATCH.\n\nConfidence high, maybe 0.99. Evidence: age, occupation, employer mismatch. Rationale: The article refers to a different Prakash Shenoy. So decision NO_MATCH.\n\nReturn JSON."
+}

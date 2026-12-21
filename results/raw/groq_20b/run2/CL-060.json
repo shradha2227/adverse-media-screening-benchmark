@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-060",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Neil Parker, 54, born 4 February 1970, a financial adviser from Reading, whereas the customer profile is Neil Parker born 21 October 1970, a hospital porter in Newcastle employed by Tyneside General Hospital.\",\"rationale\":\"The name matches but the birth date, occupation, location, and employer differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Neil Parker, 54, born 4 February 1970, a financial adviser from Reading, whereas the customer profile is Neil Parker born 21 October 1970, a hospital porter in Newcastle employed by Tyneside General Hospital.",
+  "rationale": "The name matches but the birth date, occupation, location, and employer differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 315,
+ "reasoning_tokens": 209,
+ "total_tokens": 837,
+ "latency_s": 0.605,
+ "timestamp": "2026-12-21T01:26:07.239892+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Neil Parker, born 1970-10-21, British, Newcastle, hospital porter, employer Tyneside General Hospital. Article: Neil Parker, 54, born 4 February 1970, financial adviser from Reading, jailed for stealing client funds. So name matches but other details differ: age 54 vs 54? Actually born 1970-10-21 would be 54 in 2024-11-19? Let's calculate: 2024-11-19 minus 1970-10-21 = 54 years and 29 days. So age matches. But location: Reading vs Newcastle. Occupation: financial adviser vs hospital porter. Employer: Parker & Partners Wealth vs Tyneside General Hospital. So it's a different person. So NO_MATCH. Confidence high. Evidence: name same but other details differ. Rationale: mismatch in occupation, location, employer. So decision NO_MATCH. Provide JSON."
+}

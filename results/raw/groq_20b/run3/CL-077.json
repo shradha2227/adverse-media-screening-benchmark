@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-077",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article names Katarzyna Nowakowska but lists a birth date of 3 November 1985, occupation as accountant, and employer as a construction company, whereas the customer profile is a pharmacist born 1978-02-14 working for Apteka Mokotów Sp. z o.o. in Warsaw.\",\"rationale\":\"The key identifying details (date of birth, occupation, employer) do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article names Katarzyna Nowakowska but lists a birth date of 3 November 1985, occupation as accountant, and employer as a construction company, whereas the customer profile is a pharmacist born 1978-02-14 working for Apteka Mokotów Sp. z o.o. in Warsaw.",
+  "rationale": "The key identifying details (date of birth, occupation, employer) do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 284,
+ "reasoning_tokens": 161,
+ "total_tokens": 803,
+ "latency_s": 0.46,
+ "timestamp": "2026-12-21T01:34:59.768341+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Katarzyna Nowakowska, born 1978-02-14, Polish, Warsaw, pharmacist, employer Apteka Mokotów Sp. z o.o.\n\nArticle: says \"Katarzyna Nowakowska, born 3 November 1985, an accountant at a construction company in Wola district, charged with invoice fraud.\" So name matches but birth date differs (1985 vs 1978). Occupation differs (accountant vs pharmacist). Employer differs. So it's a different person. So NO_MATCH. Confidence high. Evidence: name matches but DOB, occupation, employer differ. Rationale: mismatch in key identifiers. So decision NO_MATCH. Provide JSON."
+}

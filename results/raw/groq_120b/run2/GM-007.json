@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-007",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Thiago Albuquerque Neves, a 53-year-old managing partner of Minas Mineral Ventures in Belo Horizonte, and accuses him of securities fraud and embezzlement related to a multimillion‑dollar investment scheme.\",\"rationale\":\"The identified details match the customer profile and the article alleges financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Thiago Albuquerque Neves, a 53-year-old managing partner of Minas Mineral Ventures in Belo Horizonte, and accuses him of securities fraud and embezzlement related to a multimillion‑dollar investment scheme.",
+  "rationale": "The identified details match the customer profile and the article alleges financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 179,
+ "reasoning_tokens": 84,
+ "total_tokens": 707,
+ "latency_s": 2.308,
+ "timestamp": "2026-12-21T01:23:41.189765+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Thiago Albuquerque Neves, matching name, age (53 in 2025 matches DOB 1972 => 53), city Belo Horizonte, occupation managing partner, employer Minas Mineral Ventures. It accuses him of securities fraud and embezzlement, which are financial crimes. So decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale."
+}

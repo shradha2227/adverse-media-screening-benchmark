@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-029",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Johannesburg businessman Thabo Mokoena, age 50, director of Highveld Civils, and alleges he paid bribes and engaged in money laundering related to road tenders.\",\"rationale\":\"The identified details match the customer profile and the article accuses him of financial crimes, making it adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Johannesburg businessman Thabo Mokoena, age 50, director of Highveld Civils, and alleges he paid bribes and engaged in money laundering related to road tenders.",
+  "rationale": "The identified details match the customer profile and the article accuses him of financial crimes, making it adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 191,
+ "reasoning_tokens": 99,
+ "total_tokens": 719,
+ "latency_s": 0.509,
+ "timestamp": "2026-12-21T01:27:56.197375+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Thabo Mokoena, matches name, age 50 (born 1975 => in 2026 age 51? Actually 2026-1975=51, but article says 50, close enough). City Johannesburg, director of Highvolt Civils. Accused of bribery, money laundering. So it's adverse media about the customer. Decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale."
+}

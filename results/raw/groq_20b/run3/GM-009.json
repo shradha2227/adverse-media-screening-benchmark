@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-009",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 43‑year‑old senior procurement director at Aallokko Logistics Oy in Helsinki, named \\\"Jarkki P.\\\", who is alleged to have accepted bribes. This matches the customer’s name, age (born 1981), occupation, employer, and city.\",\"rationale\":\"All identifying details align with the customer profile and the article accuses him of bribery, making it adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 43‑year‑old senior procurement director at Aallokko Logistics Oy in Helsinki, named \"Jarkki P.\", who is alleged to have accepted bribes. This matches the customer’s name, age (born 1981), occupation, employer, and city.",
+  "rationale": "All identifying details align with the customer profile and the article accuses him of bribery, making it adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 342,
+ "reasoning_tokens": 230,
+ "total_tokens": 885,
+ "latency_s": 0.657,
+ "timestamp": "2026-12-21T01:31:14.754209+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article: \"Helsinki Logistics Executive Indicted Over Port Kickback Scheme\". The article mentions a senior manager known as \"Jarkki P.\" The suspect served as senior procurement director for Helsinki-based freight operator Aallokko Logistics Oy. The suspect is 43-year-old. The customer profile: Jarkko Tapani Peltola, born 1981-04-12, so age in 2024-10-15: 43 years old (since born 1981, 2024-10-15 is 43). City: Helsinki. Occupation: Senior Procurement Director. Employer: Aallokko Logistics Oy. So the article matches the profile. The article accuses him of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name \"Jarkki P.\" (likely Jarkko Peltola), age 43, senior procurement director at Aallokko Logistics Oy. Rationale: article matches all identifying details and accuses him of bribery. So produce JSON."
+}

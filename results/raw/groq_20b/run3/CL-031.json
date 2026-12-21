@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-031",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Aisha Rahman Chowdhury, 44, managing director of Meghna Thread Works, and accuses her of money laundering through over-invoicing exports.\",\"rationale\":\"The name, age, occupation, and employer match the customer profile, and the article alleges financial crime, qualifying as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Aisha Rahman Chowdhury, 44, managing director of Meghna Thread Works, and accuses her of money laundering through over-invoicing exports.",
+  "rationale": "The name, age, occupation, and employer match the customer profile, and the article alleges financial crime, qualifying as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 536,
+ "output_tokens": 260,
+ "reasoning_tokens": 171,
+ "total_tokens": 796,
+ "latency_s": 0.474,
+ "timestamp": "2026-12-21T01:30:37.251869+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Aisha Rahman Chowdhury, 44, managing director of Meghna Thread Works. The customer profile: Aisha Rahman Chowdhury, born 1981-08-06 (so age 44 in 2025). Occupation: Garment factory owner. Employer: Meghna Thread Works Ltd. So matches. The article accuses her of money laundering. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: article states anti-corruption commission filed money laundering case against Aisha Rahman Chowdhury, 44, managing director of Dhaka-based Meghna Thread Works. Rationale: matches name, age, occupation, employer, and accuses of financial crime. So produce JSON."
+}

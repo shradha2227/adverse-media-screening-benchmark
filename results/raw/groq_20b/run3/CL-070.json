@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-070",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Priya Venkataraman, 42, chartered accountant, partner at Venkat & Rao Associates, arrested in Chennai for a fake input tax credit racket\",\"rationale\":\"The article directly identifies the customer by name, age, occupation, and employer, and accuses her of financial wrongdoing.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Priya Venkataraman, 42, chartered accountant, partner at Venkat & Rao Associates, arrested in Chennai for a fake input tax credit racket",
+  "rationale": "The article directly identifies the customer by name, age, occupation, and employer, and accuses her of financial wrongdoing."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 261,
+ "reasoning_tokens": 177,
+ "total_tokens": 788,
+ "latency_s": 0.995,
+ "timestamp": "2026-12-21T01:35:52.268416+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Priya Venkataraman, born 1983-02-19, age 42 in 2025? 2025-09-15, age would be 42. Yes. Occupation: Chartered accountant. Employer: Venkat & Rao Associates. Article: \"Chennai accountant held for fake tax credit racket\" says \"chartered accountant Priya Venkataraman, 42, a partner at Venkat & Rao Associates\". So matches. The article accuses her of financial crime: fake input tax credit racket, creating paper companies, etc. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses of financial crime. Provide JSON."
+}

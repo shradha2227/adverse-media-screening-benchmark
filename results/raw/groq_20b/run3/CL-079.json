@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-079",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Jens Hartmann born 2 September 1980, a used car dealer in Dresden, whereas the customer profile lists Jens Hartmann born 19 July 1980, a logistics coordinator in Cologne working for Rheinfracht Spedition GmbH.\",\"rationale\":\"The name matches but birth date, location, occupation, and employer differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Jens Hartmann born 2 September 1980, a used car dealer in Dresden, whereas the customer profile lists Jens Hartmann born 19 July 1980, a logistics coordinator in Cologne working for Rheinfracht Spedition GmbH.",
+  "rationale": "The name matches but birth date, location, occupation, and employer differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 527,
+ "output_tokens": 275,
+ "reasoning_tokens": 174,
+ "total_tokens": 802,
+ "latency_s": 0.907,
+ "timestamp": "2026-12-21T01:37:22.272750+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Jens Hartmann, born 1980-07-19, German, Cologne, logistics coordinator, employer Rheinfracht Spedition GmbH.\n\nArticle: Jens Hartmann, 44, born 2 September 1980, owns a used car dealership in Dresden. So birth date differs: 2 September 1980 vs 19 July 1980. Age: 44 in 2025 matches 1980 birth. But location: Dresden vs Cologne. Occupation: used car dealer vs logistics coordinator. Employer: none. So it's a different person. So NO_MATCH. Confidence high, maybe 0.95. Evidence: name same but other details differ. Rationale: mismatch in birth date, location, occupation, employer. So output JSON."
+}

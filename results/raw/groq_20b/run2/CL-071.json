@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-071",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"Claire Dubois, 48, finance director of Loire Vignobles in Tours, matches the customer’s name (partial), age (born 1977), occupation, and employer; the article accuses her of subsidy fraud.\",\"rationale\":\"The article directly refers to the customer’s identifying details and charges her with financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "Claire Dubois, 48, finance director of Loire Vignobles in Tours, matches the customer’s name (partial), age (born 1977), occupation, and employer; the article accuses her of subsidy fraud.",
+  "rationale": "The article directly refers to the customer’s identifying details and charges her with financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 526,
+ "output_tokens": 309,
+ "reasoning_tokens": 211,
+ "total_tokens": 835,
+ "latency_s": 0.459,
+ "timestamp": "2026-12-21T01:27:44.742680+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer: Claire Martel-Dubois, born 1977-01-14, French, Tours, finance director, employer Loire Vignobles S.A. Article: \"Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles, has been charged with defrauding agricultural support schemes.\" The article refers to Claire Dubois, 48. The birth year 1977 would make her 48 in 2025? 2025-1977=48. Yes. The article uses \"Claire Dubois\" not \"Claire Martel-Dubois\". But likely same person. The article matches name partially. The article is about her, and accuses her of financial crime (subsidy fraud). So decision: MATCH. Confidence high, maybe 0.95. Evidence: name, age, occupation, employer. Rationale: article matches all identifying details and accuses her of fraud. Provide JSON."
+}

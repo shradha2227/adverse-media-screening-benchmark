@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-063",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined and disqualified after admitting he arranged the sale of ships to a buyer acting for a sanctioned company; matches name, age, city, occupation and employer of the customer\",\"rationale\":\"The article refers to the same individual and accuses him of sanctions evasion, which is a financial crime, thus it is a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined and disqualified after admitting he arranged the sale of ships to a buyer acting for a sanctioned company; matches name, age, city, occupation and employer of the customer",
+  "rationale": "The article refers to the same individual and accuses him of sanctions evasion, which is a financial crime, thus it is a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 322,
+ "reasoning_tokens": 214,
+ "total_tokens": 843,
+ "latency_s": 0.706,
+ "timestamp": "2026-12-21T01:27:26.197941+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Jonathan Peter Ashworth, DOB 1963-10-12, British, Southampton, Chairman, employer Ashworth Marine Brokers Ltd.\n\nArticle: J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined and disqualified after admitting he arranged sale of two cargo ships to buyer acting for a sanctioned company. That is sanctions breach, which is a financial crime (sanctions evasion). Age 60 matches birth year 1963 (2024-02-26, age 60). Name matches (J.P. Ashworth likely Jonathan Peter). City matches Southampton, occupation matches chairman, employer matches. So it's a MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for arranging sale to sanctioned company.\n\nRationale: The article identifies the same person and accuses of sanctions breach, a financial crime.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-009",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.97,\"evidence\":\"The article describes a 43-year-old senior procurement director at Aallokko Logistics Oy in Helsinki, matching the customer's age, occupation, employer, and city, and accuses him of bribery.\",\"rationale\":\"Despite a slight name variation ('Jarkki P.'), the identifying details align with Jarkko Tapani Peltola, and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.97,
+  "evidence": "The article describes a 43-year-old senior procurement director at Aallokko Logistics Oy in Helsinki, matching the customer's age, occupation, employer, and city, and accuses him of bribery.",
+  "rationale": "Despite a slight name variation ('Jarkki P.'), the identifying details align with Jarkko Tapani Peltola, and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 310,
+ "reasoning_tokens": 203,
+ "total_tokens": 853,
+ "latency_s": 0.605,
+ "timestamp": "2026-12-21T01:31:08.120474+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Jarkko Tapani Peltola, DOB 1981-04-12, age 43 in 2024 (since 2024-10-15, age 43). City Helsinki, occupation Senior Procurement Director, employer Aallokko Logistics Oy.\n\nArticle: mentions \"senior manager known in court documents as 'Jarkki P.'\" 43-year-old executive, senior procurement director for Helsinki-based freight operator Aallokko Logistics Oy. That matches. Name is slightly different: Jarkki vs Jarkko, but similar. Could be same person. The article accuses bribery (financial crime). So MATCH.\n\nConfidence high, maybe 0.97.\n\nEvidence: mention of 43-year-old senior procurement director at Aallokko Logistics Oy, matches profile.\n\nRationale: name variation but other identifiers match, and article accuses bribery.\n\nReturn JSON."
+}

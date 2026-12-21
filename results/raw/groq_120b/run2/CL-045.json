@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-045",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article mentions Tomás Ó Dálaigh, 60, a retired Garda detective from Limerick, publishing a memoir about his fraud investigations; it does not accuse him of any wrongdoing.\",\"rationale\":\"The piece profiles the customer’s career and book launch, portraying him positively and not alleging any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article mentions Tomás Ó Dálaigh, 60, a retired Garda detective from Limerick, publishing a memoir about his fraud investigations; it does not accuse him of any wrongdoing.",
+  "rationale": "The piece profiles the customer’s career and book launch, portraying him positively and not alleging any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 523,
+ "output_tokens": 270,
+ "reasoning_tokens": 177,
+ "total_tokens": 793,
+ "latency_s": 1.082,
+ "timestamp": "2026-12-21T01:22:41.186022+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. Customer: Tomás Ó Dálaigh, born 1964-02-07, age 60 in 2024, retired police detective, Limerick.\n\nArticle: about Tomás Ó Dálaigh, 60, retired Garda detective from Limerick, published memoir about fraud investigations. It does not accuse him of financial crime; rather he investigated fraud, money laundering, bribery. He is not being accused; it's a positive story about his memoir. So it's about the customer, but not adverse. So decision: NOT_ADVERSE.\n\nConfidence high, maybe 0.98.\n\nEvidence: article mentions his name, age, retired detective, Limerick, memoir about investigations, not accusing him.\n\nRationale: The article is about his memoir, not accusing him.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-055",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Bernhard Kogler, age 48, a site manager at Murtal Bau in Graz, matching the profile, and accuses him of bribing municipal building inspectors, which is a financial crime (bribery).\",\"rationale\":\"The identifying details align with the customer profile and the article alleges bribery, so it is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Bernhard Kogler, age 48, a site manager at Murtal Bau in Graz, matching the profile, and accuses him of bribing municipal building inspectors, which is a financial crime (bribery).",
+  "rationale": "The identifying details align with the customer profile and the article alleges bribery, so it is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 534,
+ "output_tokens": 206,
+ "reasoning_tokens": 105,
+ "total_tokens": 740,
+ "latency_s": 3.036,
+ "timestamp": "2026-12-21T01:24:18.692078+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Bernhard Kogler, matches name, age 48 (born 1977 => in 2025 age 48). City Graz, occupation site manager, employer Murtal Bau. Accused of bribing building inspectors, which is a financial crime (bribery). So MATCH. Provide confidence high, maybe 0.99. Evidence: name, age, occupation, employer, location, accusations. Rationale: matches profile and accusations. Provide JSON."
+}

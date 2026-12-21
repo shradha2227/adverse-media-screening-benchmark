@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-020",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Nomvula Dlamini, a 47-year-old municipal finance official, not Sipho Ndlovu, the 38-year-old electrician from Durban; names, ages, occupations and employer differ.\",\"rationale\":\"No identifying details match the customer profile, so the article does not concern Sipho Ndlovu.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Nomvula Dlamini, a 47-year-old municipal finance official, not Sipho Ndlovu, the 38-year-old electrician from Durban; names, ages, occupations and employer differ.",
+  "rationale": "No identifying details match the customer profile, so the article does not concern Sipho Ndlovu."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 195,
+ "reasoning_tokens": 104,
+ "total_tokens": 713,
+ "latency_s": 0.636,
+ "timestamp": "2026-12-21T01:23:56.190982+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Sipho Ndlovu. Article is about Nomvula Dlamini, a senior finance official, age 47, arrested for fraud. Customer is Sipho Ndlovu, male electrician, born 1986 (age 38 in 2024), lives Durban, works for Umgeni Electrical Services. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, occupation mismatch, etc. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-012",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 32-year-old quantitative developer named \\\"Dima Boyko\\\" employed at Veles Algorithmics in Prague, matching the customer's name, age, occupation, employer, and city, and accuses him of securities fraud and market manipulation.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 32-year-old quantitative developer named \"Dima Boyko\" employed at Veles Algorithmics in Prague, matching the customer's name, age, occupation, employer, and city, and accuses him of securities fraud and market manipulation.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 241,
+ "reasoning_tokens": 141,
+ "total_tokens": 779,
+ "latency_s": 0.522,
+ "timestamp": "2026-12-21T01:30:08.029182+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Dmytro Oleksiyovych Boyko, DOB 1993-02-14, age would be 32 in 2025 (2025-1993=32). City Prague, occupation quantitative developer, employer Veles Algorithmics. Article: mentions \"Dima Boyko\", 32-year-old quantitative developer employed at algorithmic proprietary trading firm Veles Algorithmics, in Prague. That matches. Accuses of securities fraud, market manipulation. So MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-022",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.98,\"evidence\":\"The article describes Prakash Shenoy as a 27-year-old civil works contractor in Lucknow, managing partner at Shenoy Earthmovers, whereas the customer is a 42-year-old software solutions architect in Bengaluru employed by Vantara Cloud Innovations.\",\"rationale\":\"Despite the identical name, the differing age, occupation, employer, and location indicate the article refers to a different individual, so it is not adverse media about the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.98,
+  "evidence": "The article describes Prakash Shenoy as a 27-year-old civil works contractor in Lucknow, managing partner at Shenoy Earthmovers, whereas the customer is a 42-year-old software solutions architect in Bengaluru employed by Vantara Cloud Innovations.",
+  "rationale": "Despite the identical name, the differing age, occupation, employer, and location indicate the article refers to a different individual, so it is not adverse media about the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 543,
+ "output_tokens": 287,
+ "reasoning_tokens": 174,
+ "total_tokens": 830,
+ "latency_s": 0.461,
+ "timestamp": "2026-12-21T01:29:45.528117+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Prakash Shenoy, DOB 1982-11-03, age 2025-02-18 => 42 years old. City Bengaluru, occupation Software Solutions Architect, employer Vantara Cloud Innovations.\n\nArticle: Prakash Sheney (same name) described as 27-year-old civil works contractor, managing partner at Shenoy Earthmovers, location Lucknow/Hazratganj. Different occupation, age, employer, city. So not same person. Therefore NO_MATCH. It's about financial crime (bribery). So decision NO_MATCH.\n\nConfidence high, maybe 0.98.\n\nEvidence: name matches but other details differ (age 27 vs 42, occupation contractor vs software architect, location Lucknow vs Bengaluru, employer different). So not same.\n\nReturn JSON."
+}

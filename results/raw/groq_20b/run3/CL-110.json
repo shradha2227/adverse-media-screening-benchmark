@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-110",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Markus Engels, a 50‑year‑old used car export company owner, with no reference to Nadia Rahimi or any of her identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Markus Engels, a 50‑year‑old used car export company owner, with no reference to Nadia Rahimi or any of her identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 181,
+ "reasoning_tokens": 101,
+ "total_tokens": 695,
+ "latency_s": 0.511,
+ "timestamp": "2026-12-21T01:28:22.245437+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Nadia Rahimi, interpreter, born 1983, German, Cologne, employer Rhein Sprachdienste GmbH. Article: about Markus Engels, owner of used car export company, 50, charged with sanctions evasion. No mention of Nadia. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Markus Engels, not Nadia. Rationale: no matching details. Provide JSON."
+}

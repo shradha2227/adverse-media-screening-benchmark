@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-119",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga, charged with laundering more than 200 million euros\",\"rationale\":\"The article matches the customer’s name, age, occupation, and employer, and accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga, charged with laundering more than 200 million euros",
+  "rationale": "The article matches the customer’s name, age, occupation, and employer, and accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 487,
+ "reasoning_tokens": 407,
+ "total_tokens": 1016,
+ "latency_s": 0.7,
+ "timestamp": "2026-12-21T01:32:52.259670+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Natalia Sorokina, DOB 1982-04-27, Latvian, Riga, Relationship manager, Daugava Private Bank AS.\n\nArticle: \"Riga private banker charged for helping launder offshore funds\". Body: \"Latvian prosecutors have charged Natalia Sorokina, 42, a relationship manager at Daugava Private Bank in Riga, with helping launder more than 200 million euros for non-resident clients. The charges say Sorokina opened accounts for shell companies registered in offshore jurisdictions while knowingly accepting false information about their owners. She is also accused of advising clients on how to split payments to avoid bank alerts. Daugava Private Bank, which was fined by the regulator last year, said it had fired Sorokina in 2023. Sorokina's lawyer said she only followed instructions from her superiors.\"\n\nWe compare: name matches, age 42 matches DOB 1982-04-27 (2025-02-11 age 42). Occupation matches. Employer matches. So article is about this customer and accuses them of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article: name, age, occupation, employer, charges. Rationale: article matches profile and accuses of laundering.\n\nReturn JSON. Ensure no extra whitespace? \"compact JSON formatting\" means no line breaks? But we can produce minimal. Provide as single line. Let's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga, charged with laundering more than 200 million euros\",\"rationale\":\"The article matches the customer’s name, age, occupation, and employer, and accuses her of financial crime.\"}\n\nCheck JSON: keys are strings. All good."
+}

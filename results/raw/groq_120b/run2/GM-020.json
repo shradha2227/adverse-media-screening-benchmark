@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-020",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes a 32-year-old nightlife entrepreneur in Cali named Marisol Gómez Cárdenas, while the customer is a 49-year-old network architect living in Bogotá employed by Andina Telecomunicaciones.\",\"rationale\":\"Key identifiers (age, occupation, city, employer) do not match the customer profile, indicating a different individual with the same name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes a 32-year-old nightlife entrepreneur in Cali named Marisol Gómez Cárdenas, while the customer is a 49-year-old network architect living in Bogotá employed by Andina Telecomunicaciones.",
+  "rationale": "Key identifiers (age, occupation, city, employer) do not match the customer profile, indicating a different individual with the same name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 547,
+ "output_tokens": 252,
+ "reasoning_tokens": 150,
+ "total_tokens": 799,
+ "latency_s": 0.732,
+ "timestamp": "2026-12-21T01:26:56.196728+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Marisol Gómez Cárdenas, DOB 1975-09-22, age would be 49 in 2024. City Bogotá, occupation Network Architect, employer Andina Telecomunicaciones.\n\nArticle: mentions Marisol Gómez Cárdenas, 32-year-old nightlife entrepreneur, based in Cali, runs nightclubs, indicted for money laundering. Different occupation, city, age mismatch. So not same person. It's a different individual with same name. Therefore decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: age 32 vs 49, occupation nightlife entrepreneur vs network architect, location Cali vs Bogotá, employer different. Provide JSON."
+}

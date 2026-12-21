@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-024",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Mohamed Ali Hassan as a 44‑year‑old money‑transfer agent based in Mogadishu with a DOB of 1 Mar 1981, whereas the customer is a 43‑year‑old hotel receptionist living in Nairobi, born 9 Sep 1981.\",\"rationale\":\"Key identifiers (city, occupation, exact date of birth) do not match, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Mohamed Ali Hassan as a 44‑year‑old money‑transfer agent based in Mogadishu with a DOB of 1 Mar 1981, whereas the customer is a 43‑year‑old hotel receptionist living in Nairobi, born 9 Sep 1981.",
+  "rationale": "Key identifiers (city, occupation, exact date of birth) do not match, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 264,
+ "reasoning_tokens": 150,
+ "total_tokens": 799,
+ "latency_s": 0.52,
+ "timestamp": "2026-12-21T01:26:18.695243+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer. Customer: Mohamed Ali Hassan, DOB 1981-09-09, nationality Somali, city Nairobi, occupation hotel receptionist, employer Eastleigh Grand Hotel.\n\nArticle: Mohamed Ali Hassan, 44, money transfer agent based in Mogadishu, sanctions for financing armed group. DOB given as 1 March 1981, lived and worked in Mogadishu since 1990s. Occupation different, location different (Mogadishu vs Nairobi), employer different. Name same but other details mismatch. So likely not same person. Therefore NO_MATCH. Confidence high, maybe 0.95. Evidence: differences in city, occupation, DOB mismatch (different month/day). Provide JSON."
+}

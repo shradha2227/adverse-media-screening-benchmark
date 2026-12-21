@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-007",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.97,\"evidence\":\"The article describes Juan Carlos Pérez García as a 33-year-old municipal councillor, whereas the customer is a 59-year-old hardware store owner; the ages and occupations do not match despite sharing a name and city.\",\"rationale\":\"The mismatched age and occupation indicate the article refers to a different individual, so it is not about the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.97,
+  "evidence": "The article describes Juan Carlos Pérez García as a 33-year-old municipal councillor, whereas the customer is a 59-year-old hardware store owner; the ages and occupations do not match despite sharing a name and city.",
+  "rationale": "The mismatched age and occupation indicate the article refers to a different individual, so it is not about the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 515,
+ "output_tokens": 263,
+ "reasoning_tokens": 167,
+ "total_tokens": 778,
+ "latency_s": 0.679,
+ "timestamp": "2026-12-21T01:27:48.696828+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Juan Carlos Pérez García, born 1966-09-17, age would be 59 in 2025. Occupation: hardware store owner, employer Ferretería La Minerva, city Guadalajara.\n\nArticle: Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara, charged with embezzlement and money laundering. Age 33 in 2025 => born ~1992. Different occupation (councillor vs hardware store owner). Same name and city, but age and occupation differ. Likely a different person with same name. So NO_MATCH.\n\nWe need confidence. High confidence because age mismatch is clear. Provide evidence: age 33 vs 59, occupation mismatch. Decision: NO_MATCH.\n\nReturn JSON."
+}

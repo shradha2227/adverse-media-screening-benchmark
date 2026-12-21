@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-049",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article mentions Kwabena Owusu, age 69, a retired schoolteacher and council adviser near Kumasi, whereas the customer is a 38‑year‑old mobile phone retailer in Kumasi; occupations, age, and employer differ despite the same name.\",\"rationale\":\"Because the identified individual in the article does not match the customer's age, occupation, or employer, the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article mentions Kwabena Owusu, age 69, a retired schoolteacher and council adviser near Kumasi, whereas the customer is a 38‑year‑old mobile phone retailer in Kumasi; occupations, age, and employer differ despite the same name.",
+  "rationale": "Because the identified individual in the article does not match the customer's age, occupation, or employer, the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 279,
+ "reasoning_tokens": 168,
+ "total_tokens": 801,
+ "latency_s": 2.257,
+ "timestamp": "2026-12-21T01:23:11.187792+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to compare article details with customer profile.\n\nCustomer: Kwabena Owusu, DOB 1988-11-11 (age 38 in 2026). City Kumasi. Occupation mobile phone retailer, employer Owusu Mobile World.\n\nArticle: Kwabena Owusu, 69, adviser to traditional council, retired schoolteacher, near Kumasi. Different age (69 vs 38), different occupation, different employer. Same name but likely different person. So NO_MATCH because article accuses someone of financial crime but not this customer.\n\nThus decision NO_MATCH. Confidence high maybe 0.95.\n\nProvide evidence: name matches but age, occupation, employer differ.\n\nRationale: The article describes a 69-year-old retired schoolteacher adviser, not the 38-year-old mobile phone retailer.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-016",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Emilio Garza Delgado, a 53‑year‑old exchange house proprietor in Monterrey, with no reference to Valeria Obregon or any of her identifying details.\",\"rationale\":\"Valeria Obregon is not mentioned in the article and none of her personal or professional details match those of the subject of the news.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Emilio Garza Delgado, a 53‑year‑old exchange house proprietor in Monterrey, with no reference to Valeria Obregon or any of her identifying details.",
+  "rationale": "Valeria Obregon is not mentioned in the article and none of her personal or professional details match those of the subject of the news."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 192,
+ "reasoning_tokens": 100,
+ "total_tokens": 730,
+ "latency_s": 0.799,
+ "timestamp": "2026-12-21T01:37:14.772037+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Valeria Obregon, pediatrician, born 1988, Guadalajara, employer Hospital Infantil del Valle. Article: about Emilio Garza Delgado, 53, exchange operator, indicted for money laundering. No mention of Valeria. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Emilio Garza Delgado, not Valeria. Rationale: no matching details. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-019",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Mei-Hua Chen, 45, factory manager at Dadu Precision Bicycle in Taichung, being promoted to general manager of a new plant, highlighting her achievements and the plant's features, with no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive profile about her promotion and performance, not an adverse media report alleging financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Mei-Hua Chen, 45, factory manager at Dadu Precision Bicycle in Taichung, being promoted to general manager of a new plant, highlighting her achievements and the plant's features, with no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive profile about her promotion and performance, not an adverse media report alleging financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 519,
+ "output_tokens": 199,
+ "reasoning_tokens": 90,
+ "total_tokens": 718,
+ "latency_s": 0.358,
+ "timestamp": "2026-12-21T01:30:15.529659+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is a positive story about promotion, no accusations of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions name, age 45, factory manager at Dadu Precision Bicycle in Taichung, promotion, etc. Rationale: no mention of fraud etc."
+}

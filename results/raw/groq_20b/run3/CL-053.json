@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-053",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Gareth Pryce-Evans, 69, retired Cardiff teacher, former history teacher at Cathays High School, lost £85,000 to a fake cryptocurrency scheme\",\"rationale\":\"The article describes him as a victim of a fraud, not accusing him of any wrongdoing\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Gareth Pryce-Evans, 69, retired Cardiff teacher, former history teacher at Cathays High School, lost £85,000 to a fake cryptocurrency scheme",
+  "rationale": "The article describes him as a victim of a fraud, not accusing him of any wrongdoing"
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 531,
+ "output_tokens": 301,
+ "reasoning_tokens": 220,
+ "total_tokens": 832,
+ "latency_s": 0.58,
+ "timestamp": "2026-12-21T01:36:14.771033+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about a retired teacher who lost savings to investment scam. The customer profile: Gareth Pryce-Evans, born 1955-01-19, British, Cardiff, retired teacher, retired from Cathays High School. The article: \"Gareth Pryce-Evans, 69, a retired Cardiff teacher, has spoken publicly about losing 85,000 pounds to a fake cryptocurrency investment scheme.\" He taught history at Cathays High School for thirty years. So matches name, age (69 in 2024 matches birth 1955). City Cardiff. Occupation retired teacher. Employer Cathays High School. So article is about this customer. Does it accuse them of financial crime? No, it says he lost money to a scam. He is victim, not accused. So decision: NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: facts in article that match profile. Rationale: article is about him, but he is victim, not accused. So produce JSON."
+}

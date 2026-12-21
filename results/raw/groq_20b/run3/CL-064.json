@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-064",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Article mentions Dr Kwame Asante-Darko, 54, director of Ashanti Regional Teaching Hospital in Kumasi, matching the customer’s name, age, occupation, employer and city.\",\"rationale\":\"The article is a positive story about the customer’s work and does not accuse them of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Article mentions Dr Kwame Asante-Darko, 54, director of Ashanti Regional Teaching Hospital in Kumasi, matching the customer’s name, age, occupation, employer and city.",
+  "rationale": "The article is a positive story about the customer’s work and does not accuse them of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 519,
+ "output_tokens": 243,
+ "reasoning_tokens": 155,
+ "total_tokens": 762,
+ "latency_s": 0.355,
+ "timestamp": "2026-12-21T01:28:07.244076+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Dr Kwame Asante-Darko, 54, director of Ashanti Regional Teaching Hospital in Kumasi. The customer profile: Kwame Asante-Darko, born 1970-08-19 (so age 54 in 2024). Occupation: Hospital director. Employer: Ashanti Regional Teaching Hospital. So article matches. But does it accuse them of financial crime? No, it's a positive story about opening a new ward. So decision: NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article is about the customer but not accusing them of financial crime. So JSON."
+}

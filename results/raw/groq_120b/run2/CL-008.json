@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-008",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Declan Furlong, a 54‑year‑old Dublin property investor charged with mortgage fraud, which does not match the customer Liam Ó Ceallaigh, a 28‑year‑old barista at Liffey Bean Coffee House.\",\"rationale\":\"The identifying details (name, age, occupation) differ, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Declan Furlong, a 54‑year‑old Dublin property investor charged with mortgage fraud, which does not match the customer Liam Ó Ceallaigh, a 28‑year‑old barista at Liffey Bean Coffee House.",
+  "rationale": "The identifying details (name, age, occupation) differ, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 511,
+ "output_tokens": 198,
+ "reasoning_tokens": 96,
+ "total_tokens": 709,
+ "latency_s": 1.025,
+ "timestamp": "2026-12-21T01:26:26.195508+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Liam Ó Ceallaigh, born 1998-03-27, Irish, Dublin, Barista at Liffey Bean Coffee House. Article: about Declan Furlong, 54, Dublin property investor, mortgage fraud. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation differ. Rationale: article concerns different person."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-021",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to a 58-year-old aviation consultant and founder of Sterling Flight Dynamics, whereas the customer is a 32-year-old research biochemist employed by Apex Biomaterials; the ages, occupations, and employer details do not match.\",\"rationale\":\"The mismatched age, occupation, and employer indicate the article is about a different Zachary Sterling, not the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to a 58-year-old aviation consultant and founder of Sterling Flight Dynamics, whereas the customer is a 32-year-old research biochemist employed by Apex Biomaterials; the ages, occupations, and employer details do not match.",
+  "rationale": "The mismatched age, occupation, and employer indicate the article is about a different Zachary Sterling, not the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 533,
+ "output_tokens": 269,
+ "reasoning_tokens": 167,
+ "total_tokens": 802,
+ "latency_s": 1.833,
+ "timestamp": "2026-12-21T01:22:48.686780+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to compare article details with customer profile.\n\nCustomer: Zachary Vance Sterling, DOB 1993-01-18, British, city Bristol, occupation Research Biochemist, employer Apex Biomaterials.\n\nArticle: Zachary Sterling, 58-year-old aviation consultant, founder of Sterling Flight Dynamics, detained at Newcastle Airport, sanctions evasion, etc. Age 58 implies born ~1967, not 1993. Occupation different, employer different, city not mentioned but location Newcastle. Name matches first and last but middle name missing. Could be different person. Likely NO_MATCH.\n\nThus decision NO_MATCH. Confidence maybe 0.95.\n\nEvidence: age, occupation, employer, location mismatch.\n\nRationale: The article describes a different individual with different age, occupation, employer, etc.\n\nReturn JSON."
+}

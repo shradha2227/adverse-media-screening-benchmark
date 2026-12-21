@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-013",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Masaru Ogawa, a 62‑year‑old seafood company president in Sapporo, accused of subsidy fraud; the customer is Yuki Takahashi, a 45‑year‑old dairy farmer in Sapporo.\",\"rationale\":\"Names, ages, occupations and employer differ, so the article does not concern the listed customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Masaru Ogawa, a 62‑year‑old seafood company president in Sapporo, accused of subsidy fraud; the customer is Yuki Takahashi, a 45‑year‑old dairy farmer in Sapporo.",
+  "rationale": "Names, ages, occupations and employer differ, so the article does not concern the listed customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 242,
+ "reasoning_tokens": 144,
+ "total_tokens": 758,
+ "latency_s": 2.053,
+ "timestamp": "2026-12-21T01:23:03.687597+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Yuki Takahashi. Article is about Masaru Ogawa, president of seafood processing company, 62, in Sapporo. Customer is Yuki Takahashi, 1979-10-02 (age 45 in 2024), dairy farmer in Sapporo. Names differ, occupation differs. So not match. Article accuses someone of financial crime (subsidy fraud). That person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name Masaru Ogawa, age 62, president of seafood company, etc.\n\nRationale: No matching identifiers.\n\nReturn JSON."
+}

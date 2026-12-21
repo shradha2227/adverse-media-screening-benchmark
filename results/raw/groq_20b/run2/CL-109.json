@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-109",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name spelled Rezaie vs Rezaei, age 39 vs born 1969, occupation import firm owner vs taxi driver, employer Northline Aero Supply vs Lakeshore Cab Co.\",\"rationale\":\"The identifying details in the article do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name spelled Rezaie vs Rezaei, age 39 vs born 1969, occupation import firm owner vs taxi driver, employer Northline Aero Supply vs Lakeshore Cab Co.",
+  "rationale": "The identifying details in the article do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 501,
+ "output_tokens": 242,
+ "reasoning_tokens": 154,
+ "total_tokens": 743,
+ "latency_s": 0.613,
+ "timestamp": "2026-12-21T01:26:44.742389+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Mohammad Rezaei, born 1969-07-01, Canadian, Toronto, taxi driver, employer Lakeshore Cab Co.\n\nArticle: \"Toronto import firm owner charged with sanctions violations\" - owner Mohammed Rezaie, 39, charged. He is 39 in 2024, so born ~1985. Not matching DOB. Also occupation: import firm owner, not taxi driver. Employer: Northline Aero Supply, not Lakeshore Cab Co. Also name spelled Rezaie vs Rezaei. So not same person. So NO_MATCH. Confidence high. Evidence: name difference, age difference, occupation difference. Rationale: details don't match. Provide JSON."
+}

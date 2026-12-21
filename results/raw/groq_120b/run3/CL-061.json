@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-061",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Herbert Pfeifer-Gstrein, a 67‑year‑old hotel group founder indicted for subsidy fraud, with no mention of Lukas Brunner or any matching personal details.\",\"rationale\":\"The names, ages, occupations, and employer differ; therefore the article does not pertain to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Herbert Pfeifer-Gstrein, a 67‑year‑old hotel group founder indicted for subsidy fraud, with no mention of Lukas Brunner or any matching personal details.",
+  "rationale": "The names, ages, occupations, and employer differ; therefore the article does not pertain to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 517,
+ "output_tokens": 179,
+ "reasoning_tokens": 91,
+ "total_tokens": 696,
+ "latency_s": 0.339,
+ "timestamp": "2026-12-21T01:32:00.406307+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Lukas Brunner. Article is about Herbert Pfeifer-Gstrein, hotel group founder, 67, indicted for subsidy fraud. Customer is Lukas Brunner, 1995-born ski instructor. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Herbert Pfeifer-Gstrein, not Lukas Brunner. Rationale: no identifying details match."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-027",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article only mentions Petteri Salonen and Riikka Aaltonen, with no reference to Mikael Virtanen or any of his identifying details.\",\"rationale\":\"No identifying details of the customer appear in the article, so it does not pertain to him.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article only mentions Petteri Salonen and Riikka Aaltonen, with no reference to Mikael Virtanen or any of his identifying details.",
+  "rationale": "No identifying details of the customer appear in the article, so it does not pertain to him."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 186,
+ "reasoning_tokens": 108,
+ "total_tokens": 707,
+ "latency_s": 0.298,
+ "timestamp": "2026-12-21T01:27:07.243710+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer is Mikael Virtanen, born 1980-03-13, Finnish, Tampere, paper mill technician, employer Pirkanmaa Paperboard Oy.\n\nArticle: about Petteri Salonen and Riikka Aaltonen, convicted of fraud. No mention of Mikael Virtanen. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions only Salonen and Aaltonen. Rationale: no matching details."
+}

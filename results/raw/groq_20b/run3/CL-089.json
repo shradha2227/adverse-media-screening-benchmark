@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-089",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Nikolaos Georgiou, 63, a shipowner, whereas the customer profile is a 1990-born hotel chef in Athens.\",\"rationale\":\"The name matches but the age, occupation, and business context differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Nikolaos Georgiou, 63, a shipowner, whereas the customer profile is a 1990-born hotel chef in Athens.",
+  "rationale": "The name matches but the age, occupation, and business context differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 265,
+ "reasoning_tokens": 187,
+ "total_tokens": 781,
+ "latency_s": 0.429,
+ "timestamp": "2026-12-21T01:34:07.262601+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Nikolaos Georgiou, born 1990-03-03, Greek, Athens, hotel chef, employer Acropolis View Hotel.\n\nArticle: \"Athens shipowner charged in sanctions oil transfers\" - Greek authorities charged Athens shipowner Nikolaos Georgiou, 63, with helping a sanctioned country export oil. So the article is about a Nikolaos Georgiou, but age 63, shipowner, not a hotel chef. So it's a different person. So NO_MATCH. The article accuses him of financial crime. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: name matches but age and occupation differ. Rationale: The article refers to a different Nikolaos Georgiou, a shipowner aged 63, not the hotel chef born 1990. So it's not the customer."
+}

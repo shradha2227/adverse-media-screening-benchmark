@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-113",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, added to sanctions list for arranging port services and false paperwork for tankers carrying sanctioned crude oil.\",\"rationale\":\"The article matches the customer’s name, age, occupation, employer, and city, and accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, added to sanctions list for arranging port services and false paperwork for tankers carrying sanctioned crude oil.",
+  "rationale": "The article matches the customer’s name, age, occupation, employer, and city, and accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 509,
+ "reasoning_tokens": 418,
+ "total_tokens": 1030,
+ "latency_s": 0.705,
+ "timestamp": "2026-12-21T01:39:14.779270+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON with decision, confidence, evidence, rationale. Must be compact JSON. Let's analyze.\n\nCustomer profile: Ahmed Farouk El-Sayed, born 1969-07-21, age 55 in 2024-09-24? Let's check: 2024-09-24 minus 1969-07-21 = 55 years old. Yes. Occupation: Shipping agent. Employer: Pharos Maritime Agencies. City: Alexandria.\n\nArticle: \"Alexandria shipping agent linked to sanctioned oil cargoes\". Body: Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, has been added to a sanctions list for arranging port services and false paperwork for tankers carrying sanctioned crude oil. Authorities allege his agency provided forged bills of lading that disguised the cargo's origin and helped vessels switch off tracking transponders near the coast. At least eleven voyages are named in the designation notice. Banks have frozen accounts linked to the agency. El-Sayed told a local newspaper that his firm only handled routine port calls and that he never knowingly assisted any sanctioned party.\n\nThus article is about the customer, accuses him of financial crime (sanctions evasion, false paperwork). So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches all identifying details and accuses him of wrongdoing.\n\nReturn JSON. Ensure compact: no line breaks? The instruction says \"compact JSON formatting\". So we can put it in one line. Provide fields: decision, confidence, evidence, rationale. Provide numeric confidence. Provide evidence string: \"Ahmed Farouk El-Sayed, 55, managing director of Alexandria-based Pharos Maritime Agencies, added to sanctions list for arranging port services and false paperwork for tankers carrying sanctioned crude oil.\" Rationale: \"The article matches the customer's name, age, occupation, employer, and city, and accuses him of financial crime.\" Provide confidence 0.99.\n\nLet's produce."
+}

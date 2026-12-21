@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-068",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Joseph Mensah-Bonsu, 54, chief executive of Ashanti Lumen Gold, charged with laundering proceeds of illegal mining\",\"rationale\":\"The article directly accuses the customer of financial crime (money laundering) and matches all identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Joseph Mensah-Bonsu, 54, chief executive of Ashanti Lumen Gold, charged with laundering proceeds of illegal mining",
+  "rationale": "The article directly accuses the customer of financial crime (money laundering) and matches all identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 535,
+ "output_tokens": 161,
+ "reasoning_tokens": 87,
+ "total_tokens": 696,
+ "latency_s": 0.409,
+ "timestamp": "2026-12-21T01:32:14.755879+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Joseph Mensah-Bonsu, 54, chief executive of Ashanti Lumen Gold, charged with laundering proceeds of illegal mining. That is a financial crime. So it's MATCH. Confidence high. Provide evidence: name, age, occupation, employer. Rationale: article accuses him of financial crime. Provide JSON. Ensure compact JSON."
+}

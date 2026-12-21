@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-107",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Stefan Lindqvist, 56, Malmö, owner of Öresund Bilhandel, charged with money laundering\",\"rationale\":\"The article directly accuses the customer of financial crime and matches all identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Stefan Lindqvist, 56, Malmö, owner of Öresund Bilhandel, charged with money laundering",
+  "rationale": "The article directly accuses the customer of financial crime and matches all identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 441,
+ "reasoning_tokens": 374,
+ "total_tokens": 964,
+ "latency_s": 0.633,
+ "timestamp": "2026-12-21T01:38:52.277476+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Stefan Lindqvist, born 1968-08-29, Swedish, Malmö, Car dealer, employer Öresund Bilhandel AB.\n\nArticle: \"Malmö car dealer charged with laundering for criminal network\". Body: \"Prosecutors in Malmö have charged Stefan Lindqvist, 56, owner of the car dealership Öresund Bilhandel, with aggravated money laundering. According to the charge sheet, Lindqvist accepted around 14 million kronor in cash from members of a criminal network and recorded the payments as ordinary vehicle sales. Several luxury cars were then exported to buyers who did not exist. Police first became suspicious when a bank flagged repeated cash deposits just below the reporting threshold. Lindqvist denies the charges, saying he followed the industry's normal practices. The trial is expected to last three weeks.\"\n\nWe need to decide if article is adverse media about the customer. The article accuses him of money laundering. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, employer. Rationale: article matches profile and accuses him of financial crime.\n\nReturn JSON. Ensure no extra whitespace? \"compact JSON formatting\" means no unnecessary spaces. But we can include minimal spaces. Provide exactly the JSON object. Let's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Stefan Lindqvist, 56, Malmö, owner of Öresund Bilhandel, charged with money laundering\",\"rationale\":\"The article directly accuses the customer of financial crime and matches all identifying details.\"}\n\nCheck JSON: keys are strings, values: decision string, confidence number, evidence string, rationale string. All good."
+}

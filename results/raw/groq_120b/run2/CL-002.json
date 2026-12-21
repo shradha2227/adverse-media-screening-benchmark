@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-002",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Rebecca Thorne, a 41-year-old accountant from Bristol, jailed for laundering fraud proceeds. No mention of Owen Llewellyn, his age, occupation, city, or employer.\",\"rationale\":\"The subject of the article does not match any identifying details of the customer profile, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Rebecca Thorne, a 41-year-old accountant from Bristol, jailed for laundering fraud proceeds. No mention of Owen Llewellyn, his age, occupation, city, or employer.",
+  "rationale": "The subject of the article does not match any identifying details of the customer profile, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 510,
+ "output_tokens": 228,
+ "reasoning_tokens": 135,
+ "total_tokens": 738,
+ "latency_s": 2.118,
+ "timestamp": "2026-12-21T01:24:56.194270+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Owen Llewellyn, born 1985-07-29, British, Swansea, Paramedic, employer Welsh Coastal Ambulance Trust.\n\nArticle: about a Bristol accountant, Rebecca Thorne, 41, jailed for laundering fraud proceeds. No mention of Owen. So not about this customer. It's about someone else, accusing them of financial crime. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Rebecca Thorne, accountant, Bristol, age 41, etc. No match to Owen.\n\nRationale: No identifying details match.\n\nReturn JSON."
+}

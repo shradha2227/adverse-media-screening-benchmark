@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-018",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Raymond Cheng, a Singaporean commodities trader, with no reference to Haruto Nishimura or any matching personal details.\",\"rationale\":\"Haruto Nishimura is not mentioned in the article, and none of his identifying details match the subject of the news.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Raymond Cheng, a Singaporean commodities trader, with no reference to Haruto Nishimura or any matching personal details.",
+  "rationale": "Haruto Nishimura is not mentioned in the article, and none of his identifying details match the subject of the news."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 190,
+ "reasoning_tokens": 110,
+ "total_tokens": 712,
+ "latency_s": 0.437,
+ "timestamp": "2026-12-21T01:32:37.258198+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Haruto Nishimura, born 1992-11-03, Japanese, Tokyo, software developer, employer NextGen Cloud Solutions.\n\nArticle: about Singaporean financier Raymond Cheng, 48-year-old broker, indicted for sanctions evasion. No mention of Haruto Nishimura. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Raymond Cheng, not Haruto. Rationale: no matching details. Provide JSON."
+}

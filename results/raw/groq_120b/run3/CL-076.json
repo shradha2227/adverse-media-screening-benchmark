@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-076",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Carlos Pinheiro as a 45‑year‑old restaurateur born 30 January 1979 in Faro, whereas the customer is a bank teller born 12 April 1979 in Porto; occupations, birth dates and cities differ despite the same name.\",\"rationale\":\"Key identifiers (date of birth, city, occupation) do not match the profile, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Carlos Pinheiro as a 45‑year‑old restaurateur born 30 January 1979 in Faro, whereas the customer is a bank teller born 12 April 1979 in Porto; occupations, birth dates and cities differ despite the same name.",
+  "rationale": "Key identifiers (date of birth, city, occupation) do not match the profile, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 257,
+ "reasoning_tokens": 147,
+ "total_tokens": 777,
+ "latency_s": 0.692,
+ "timestamp": "2026-12-21T01:28:37.687316+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer profile: Carlos Pinheiro, DOB 1979-04-12, city Porto, occupation bank teller, employer Banco Douro Atlântico. Article: Carlos Pinheiro, 45, owner of three seafood restaurants in Faro, born in Faro on 30 Jan 1979. Different city (Faro vs Porto), different occupation (restaurateur vs bank teller), different employer. Same name and same birth year but different DOB (April vs Jan) and location. Likely not same person. So NO_MATCH. Confidence maybe 0.95. Evidence: name matches but DOB and city differ, occupation differs. Rationale: mismatched identifying details."
+}

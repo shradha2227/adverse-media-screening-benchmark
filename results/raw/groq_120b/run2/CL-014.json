@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-014",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to 'Mo Rashidi', a 40‑year‑old director of Irwell Motors in Manchester, matching the customer's name (Mohammed Tariq Al‑Rashidi), age (born 1983), city (Manchester) and occupation (car dealership director). It accuses him of money laundering, a financial crime.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to 'Mo Rashidi', a 40‑year‑old director of Irwell Motors in Manchester, matching the customer's name (Mohammed Tariq Al‑Rashidi), age (born 1983), city (Manchester) and occupation (car dealership director). It accuses him of money laundering, a financial crime.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 305,
+ "reasoning_tokens": 188,
+ "total_tokens": 832,
+ "latency_s": 2.358,
+ "timestamp": "2026-12-21T01:23:26.188917+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Mohammed Tariq Al-Rashidi, DOB 1983-11-04, British, Manchester, Car dealership director, employer Irwell Motors Ltd.\n\nArticle: Car dealer 'Mo' Rashidi, 40, director of a Salford Road car dealership, Irwell Motors, Manchester dealership he runs, Didsbury. Charged with money laundering. Age 40 matches birth year 1983 (2024-09-05 => age 40). Name Mo Rashidi similar to Mohammed Tariq Al-Rashidi. Occupation matches. Employer matches Irwell Motors. So it's same person. Accused of money laundering => financial crime. So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, location, employer, charges.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-020",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Marisol Gómez Cárdenas as a 32‑year‑old nightlife entrepreneur operating in Cali with Grupo Sonero Cali, whereas the customer profile lists a 48‑year‑old Colombian network architect based in Bogotá working for Andina Telecomunicaciones.\",\"rationale\":\"The name matches but age, occupation, location, and employer differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Marisol Gómez Cárdenas as a 32‑year‑old nightlife entrepreneur operating in Cali with Grupo Sonero Cali, whereas the customer profile lists a 48‑year‑old Colombian network architect based in Bogotá working for Andina Telecomunicaciones.",
+  "rationale": "The name matches but age, occupation, location, and employer differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 547,
+ "output_tokens": 333,
+ "reasoning_tokens": 231,
+ "total_tokens": 880,
+ "latency_s": 0.505,
+ "timestamp": "2026-12-21T01:26:59.743322+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. The customer profile: Marisol Gómez Cárdenas, born 1975-09-22, Colombian, Bogotá, Network Architect, employer Andina Telecomunicaciones.\n\nArticle: \"Cali Nightlife Operator Marisol Gómez Cárdenas Indicted for Money Laundering\". It says 32-year-old nightlife entrepreneur, indicted for money laundering. The article says she is a nightlife operator, not a network architect. Also mentions she is 32-year-old, but the profile says born 1975-09-22, which would be 48 or 49 in 2024. So age mismatch. Also location: Cali, not Bogotá. Employer: Grupo Sonero Cali, not Andina Telecomunicaciones. So it's a different person with same name. So NO_MATCH. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: name same but other details differ. Rationale: mismatch in age, occupation, location, employer. Provide JSON."
+}

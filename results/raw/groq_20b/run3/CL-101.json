@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-101",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Hannah Feldmann, 35, founder and managing director of Mainbit Exchange, charged with fraud and money laundering\",\"rationale\":\"The article directly references the customer’s name, age, occupation, and employer, and accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Hannah Feldmann, 35, founder and managing director of Mainbit Exchange, charged with fraud and money laundering",
+  "rationale": "The article directly references the customer’s name, age, occupation, and employer, and accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 521,
+ "reasoning_tokens": 446,
+ "total_tokens": 1041,
+ "latency_s": 0.895,
+ "timestamp": "2026-12-21T01:39:07.278822+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Hannah Feldmann, born 1990-09-14, German, Frankfurt, occupation crypto exchange founder, employer Mainbit Exchange GmbH.\n\nArticle: \"Mainbit founder charged with fraud and money laundering\". Body: Frankfurt prosecutors have charged Hannah Feldmann, 35, founder and managing director of crypto exchange Mainbit Exchange, with commercial fraud and money laundering. The indictment alleges that Mainbit used customer deposits to cover trading losses while publishing false reserve reports, and that the exchange knowingly processed payments for online investment scams. About 18,000 customers lost access to their funds when the platform froze withdrawals last spring. The financial regulator had earlier ordered Mainbit to strengthen its customer checks. Feldmann has said through her lawyer that the losses were the result of a market crash, not deliberate deception.\n\nWe need to decide if article is adverse media about the bank customer described. The article is about Hannah Feldmann, matches name, age 35 (born 1990-09-14 would be 35 in 2025-10-09). Occupation: founder and managing director of crypto exchange Mainbit Exchange. Employer: Mainbit Exchange GmbH. So matches. The article accuses her of fraud and money laundering. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article that decide answer: name, age, occupation, employer, charges. Rationale: article matches profile and accuses her of financial crime.\n\nReturn JSON. Ensure compact: no line breaks? But JSON can have line breaks but it's okay. But \"compact JSON formatting\" means no unnecessary whitespace. We'll produce single line JSON.\n\nLet's produce:\n\n{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Hannah Feldmann, 35, founder and managing director of Mainbit Exchange, charged with fraud and money laundering\",\"rationale\":\"The article directly references the customer’s name, age, occupation, and employer, and accuses her of financial crime.\"}\n\nCheck JSON: keys are strings, values correct. Good."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-030",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"The article identifies Rodrigo Valenzuela Berríos, 49, senior municipal procurement auditor at the Santiago Metropolitan Audit Directorate, and describes him as a witness who uncovered bribery schemes, not as a defendant.\",\"rationale\":\"The piece reports on his testimony and integrity, not an accusation of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "The article identifies Rodrigo Valenzuela Berríos, 49, senior municipal procurement auditor at the Santiago Metropolitan Audit Directorate, and describes him as a witness who uncovered bribery schemes, not as a defendant.",
+  "rationale": "The piece reports on his testimony and integrity, not an accusation of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 563,
+ "output_tokens": 216,
+ "reasoning_tokens": 129,
+ "total_tokens": 779,
+ "latency_s": 0.544,
+ "timestamp": "2026-12-21T01:36:52.269217+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Rodrigo Valenzuela Berríos, a senior municipal procurement auditor. The article says he testified on bribery schemes, but he is a witness, not accused. The article says he is an untainted state witness, integrity. So it's NOT_ADVERSE. The article is about him but does not accuse him of financial crime. So decision: NOT_ADVERSE. Confidence high, maybe 0.95. Evidence: mention of his name, age, occupation, employer. Rationale: article describes him as witness, not accused. Provide JSON."
+}

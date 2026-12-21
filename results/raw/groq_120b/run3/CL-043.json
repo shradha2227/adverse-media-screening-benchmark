@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-043",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes a 57-year-old Karachi currency dealer named Naveed Siddiqui, involved in illegal money transfers, whereas the customer is Tariq Hussain, a 37-year-old textile engineer from Lahore.\",\"rationale\":\"The names, ages, occupations, and locations do not match the customer profile, so the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes a 57-year-old Karachi currency dealer named Naveed Siddiqui, involved in illegal money transfers, whereas the customer is Tariq Hussain, a 37-year-old textile engineer from Lahore.",
+  "rationale": "The names, ages, occupations, and locations do not match the customer profile, so the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 513,
+ "output_tokens": 196,
+ "reasoning_tokens": 96,
+ "total_tokens": 709,
+ "latency_s": 0.333,
+ "timestamp": "2026-12-21T01:32:15.408070+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Tariq Hussain. Article is about Naveed Siddiqui, 57, Karachi currency dealer. Customer is Tariq Hussain, 1988-06-02 (age 37 in 2025), Lahore, textile engineer. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation differ. Rationale: article mentions different person."
+}

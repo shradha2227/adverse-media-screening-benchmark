@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-024",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"Name matches but age (29 vs 50), occupation (foreign exchange broker vs pharmacist), employer (Sul Forex Consultoria vs Farmácias Paulistas Ltda), and city (Curitiba vs São Paulo) all differ.\",\"rationale\":\"The article describes a different individual with the same name, not the customer in the profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "Name matches but age (29 vs 50), occupation (foreign exchange broker vs pharmacist), employer (Sul Forex Consultoria vs Farmácias Paulistas Ltda), and city (Curitiba vs São Paulo) all differ.",
+  "rationale": "The article describes a different individual with the same name, not the customer in the profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 544,
+ "output_tokens": 475,
+ "reasoning_tokens": 384,
+ "total_tokens": 1019,
+ "latency_s": 0.651,
+ "timestamp": "2026-12-21T01:38:07.277772+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Beatriz Nogueira Ramos, born 1974-11-03, Brazilian, São Paulo, pharmacist, employer Farmácias Paulistas Ltda.\n\nArticle: \"Currency Trader Beatriz Nogueira Ramos Arrested in Anti-Laundering Sweep\". Body: Federal police apprehended foreign exchange broker Beatriz Nogueira Ramos at her Curitiba residence early Thursday as part of Operation Silver Screen. Investigators allege the 29-year-old financial analyst coordinated a complex trade-based money laundering network that funneled over 45 million Brazilian reais in illicit narcotics proceeds through shell import entities. According to court filings, Ramos utilized falsified commercial invoices for agricultural machinery to justify cross-border capital transfers toward accounts in Panama and Uruguay. Her employer, Sul Forex Consultoria, had its operating license suspended indefinitely by financial regulators. Ramos was remanded in custody pending formal charges of racketeering and financial fraud.\n\nWe compare identifying details: name matches: Beatriz Nogueira Ramos. Age: article says 29-year-old. But customer born 1974-11-03. Publication date 2025-03-20. Age would be 50 years old (turning 51 in November 2025). So age mismatch. City: article says Curitiba residence. Customer city: São Paulo. Occupation: article says foreign exchange broker, financial analyst. Customer occupation: pharmacist. Employer: article says Sul Forex Consultoria. Customer employer: Farmácias Paulistas Ltda. So many mismatches. So it's not the same person. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: mismatched age, occupation, employer, city. Rationale: The article refers to a different Beatriz Nogueira Ramos, not the pharmacist from São Paulo. So NO_MATCH.\n\nReturn JSON."
+}

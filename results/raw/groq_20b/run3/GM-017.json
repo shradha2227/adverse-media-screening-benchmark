@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-017",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Walter Van Eyck, a former maritime logistics director, not Simon Pierre Ndayizeye.\",\"rationale\":\"No identifying details of the customer appear in the article, so it does not match.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Walter Van Eyck, a former maritime logistics director, not Simon Pierre Ndayizeye.",
+  "rationale": "No identifying details of the customer appear in the article, so it does not match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 526,
+ "output_tokens": 148,
+ "reasoning_tokens": 81,
+ "total_tokens": 674,
+ "latency_s": 0.306,
+ "timestamp": "2026-12-21T01:31:29.752363+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Simon Pierre Ndayizeye, born 1985-04-12, Belgian, Brussels, Civil Engineer, employer EuroRail Infrastructure. Article: about Walter Van Eyck, former maritime logistics director, 62-year-old, convicted of bribery. No mention of Simon. So NO_MATCH. Confidence high. Provide JSON."
+}

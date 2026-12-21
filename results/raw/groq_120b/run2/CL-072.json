@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-072",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"The article names Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork, matching the customer's age, city, occupation and employer; Siobhán Ní Bhriain is the Irish form of Siobhan O'Brien.\",\"rationale\":\"The identifying details align, and the article accuses her of defrauding the health service, which is a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "The article names Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork, matching the customer's age, city, occupation and employer; Siobhán Ní Bhriain is the Irish form of Siobhan O'Brien.",
+  "rationale": "The identifying details align, and the article accuses her of defrauding the health service, which is a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 368,
+ "reasoning_tokens": 266,
+ "total_tokens": 891,
+ "latency_s": 0.955,
+ "timestamp": "2026-12-21T01:25:03.694602+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Siobhán Ní Bhriain, DOB 1984-03-09, Irish, city Cork, occupation pharmacist and pharmacy owner, employer Lee Quay Pharmacy.\n\nArticle: mentions \"Siobhan O'Brien, 42, the owner of Lee Quay Pharmacy in Cork city\". Name differs: Siobhan O'Brien vs Siobhán Ní Bhriain. Age 42 matches birth year approx 2026-42 = 1984, same as DOB. City Cork, same. Occupation same, employer same. Name variation could be translation or anglicized version? Siobhán O'Brien could be an anglicized version of Siobhán Ní Bhriain? In Irish, Ní Bhriain is O'Brien. So likely same person. So article accuses of defrauding health service, which is financial crime. So MATCH.\n\nConfidence: high, maybe 0.95.\n\nEvidence: name, age, pharmacy, city, employer.\n\nRationale: The article describes a Cork pharmacist, owner of Lee Quay Pharmacy, named Siobhan O'Brien, age 42, matching DOB, which is the same person as Siobhán Ní Bhriain, and accuses her of fraud.\n\nReturn JSON."
+}

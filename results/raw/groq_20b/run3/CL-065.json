@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-065",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Evgeny Kuznetsov, born 19 May 1981, manager of a Steppe Commercial Bank branch in Almaty, is charged with loan fraud.\",\"rationale\":\"All identifying details (name, DOB, city, occupation, employer) match the customer profile and the article accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Evgeny Kuznetsov, born 19 May 1981, manager of a Steppe Commercial Bank branch in Almaty, is charged with loan fraud.",
+  "rationale": "All identifying details (name, DOB, city, occupation, employer) match the customer profile and the article accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 534,
+ "output_tokens": 265,
+ "reasoning_tokens": 176,
+ "total_tokens": 799,
+ "latency_s": 1.355,
+ "timestamp": "2026-12-21T01:34:37.266026+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON with decision, confidence, evidence, rationale. The article is about Evgeny Kuznetsov, born 19 May 1981, manager of Steppe Commercial Bank branch in Almaty. The customer profile: Yevgeniy Kuznetsov, born 1981-05-19, Kazakh, Almaty, bank branch manager, employer Steppe Commercial Bank JSC. The article matches name (Evgeny vs Yevgeniy, same person likely), date of birth matches, city matches, occupation matches, employer matches. The article accuses him of financial crime (fraud). So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, DOB, occupation, employer. Rationale: article matches all identifying details and accuses him of fraud. Provide JSON. Ensure compact formatting."
+}

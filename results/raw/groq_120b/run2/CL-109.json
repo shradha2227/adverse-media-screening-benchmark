@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-109",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Mohammed Rezaie, a 39‑year‑old import company owner, whereas the customer is Mohammad Rezaei, a 55‑year‑old taxi driver in Toronto; the names, ages, occupations and employers differ.\",\"rationale\":\"Key identifying details (name spelling, age, occupation, employer) do not match the customer profile, so the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Mohammed Rezaie, a 39‑year‑old import company owner, whereas the customer is Mohammad Rezaei, a 55‑year‑old taxi driver in Toronto; the names, ages, occupations and employers differ.",
+  "rationale": "Key identifying details (name spelling, age, occupation, employer) do not match the customer profile, so the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 501,
+ "output_tokens": 250,
+ "reasoning_tokens": 138,
+ "total_tokens": 751,
+ "latency_s": 0.418,
+ "timestamp": "2026-12-21T01:26:41.196171+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to compare profile: Mohammad Rezaei, DOB 1969-07-01, age would be 55 in 2024, Canadian, Toronto, taxi driver, employer Lakeshore Cab Co.\n\nArticle: Mohammed Rezaie, 39, owner of import company, sanctions violations. Name similar but spelling different: Mohammed Rezaie vs Mohammad Rezaei. Age 39 vs 55. Occupation: owner of import firm, not taxi driver. Employer different. So not same person. Therefore NO_MATCH. Confidence high, maybe 0.95. Evidence: name spelling, age, occupation, employer mismatch. Rationale: details do not align."
+}

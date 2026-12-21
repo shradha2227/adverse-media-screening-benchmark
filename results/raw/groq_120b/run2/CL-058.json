@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-058",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Annika Lund, 43, is identified as having worked under her maiden name Bergström until her marriage last year; she is a portfolio manager at Norrsken Asset Management in Stockholm, matching the customer's name, age, occupation, employer and city, and she is charged with fraud and market abuse.\",\"rationale\":\"The article refers to the same individual as the customer and accuses her of financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Annika Lund, 43, is identified as having worked under her maiden name Bergström until her marriage last year; she is a portfolio manager at Norrsken Asset Management in Stockholm, matching the customer's name, age, occupation, employer and city, and she is charged with fraud and market abuse.",
+  "rationale": "The article refers to the same individual as the customer and accuses her of financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 325,
+ "reasoning_tokens": 213,
+ "total_tokens": 845,
+ "latency_s": 0.499,
+ "timestamp": "2026-12-21T01:27:18.697635+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Annika Bergström, DOB 1981-10-30, Swedish, Stockholm, portfolio manager, employer Norrsken Asset Management AB.\n\nArticle: Annika Lund, 43, portfolio manager at Stockholm fund house Norrsken Asset Management, charged with fraud. It says she worked under her maiden name Bergström until marriage last year. So Annika Lund is same person as Annika Bergström (maiden name). Age 43 matches birth year 1981 (2025-09-23, age would be 43 turning 44 in Oct 2025). City Stockholm matches. Employer matches. So article is about this customer and accuses of financial crime (fraud, market abuse). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name match (maiden name), age, employer, location, accusation.\n\nRationale: The article describes Annika Lund, formerly Bergström, same person, accused of fraud.\n\nReturn JSON."
+}

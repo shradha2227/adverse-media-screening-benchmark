@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-059",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Kenji Morisaki, age 58, director of Kansai Ostrel Trading in Osaka, and accuses him of violating sanctions by exporting precision machine parts to a restricted end user, which is a financial crime allegation.\",\"rationale\":\"The identifying details match the customer profile and the article alleges illegal export/sanctions breach, qualifying as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Kenji Morisaki, age 58, director of Kansai Ostrel Trading in Osaka, and accuses him of violating sanctions by exporting precision machine parts to a restricted end user, which is a financial crime allegation.",
+  "rationale": "The identifying details match the customer profile and the article alleges illegal export/sanctions breach, qualifying as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 536,
+ "output_tokens": 177,
+ "reasoning_tokens": 79,
+ "total_tokens": 713,
+ "latency_s": 0.463,
+ "timestamp": "2026-12-21T01:21:56.184110+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Kenji Morisaki, matches name, age 58 (born 1966 => in 2024 age 58). City Osaka, occupation director, employer Kansai Ostrel Trading Co., Ltd. Accused of violating sanctions (financial crime). So decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale."
+}

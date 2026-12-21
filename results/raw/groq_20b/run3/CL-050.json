@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-050",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Seán O'Connor, a 58‑year‑old solicitor in Limerick, whereas the customer profile is for Sean O'Connor, a 42‑year‑old plumber employed by O'Connor Plumbing & Heating.\",\"rationale\":\"The name matches but the age, occupation, and employer differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Seán O'Connor, a 58‑year‑old solicitor in Limerick, whereas the customer profile is for Sean O'Connor, a 42‑year‑old plumber employed by O'Connor Plumbing & Heating.",
+  "rationale": "The name matches but the age, occupation, and employer differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 228,
+ "reasoning_tokens": 127,
+ "total_tokens": 749,
+ "latency_s": 0.729,
+ "timestamp": "2026-12-21T01:34:14.763530+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Sean O'Connor, born 1983-08-20, Irish, Limerick, plumber, employer O'Connor Plumbing & Heating. Article: Limerick solicitor, Seán O'Connor, 58, struck off for fraud. The article mentions Seán O'Connor, 58, solicitor. The name matches but the occupation is solicitor, not plumber. Also age: 58 vs born 1983 would be 42 in 2025. So not same person. So NO_MATCH. Confidence high. Provide JSON."
+}

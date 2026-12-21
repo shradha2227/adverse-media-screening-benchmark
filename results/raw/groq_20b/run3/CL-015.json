@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-015",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Sophie Delacroix‑Martin, 50, chief financial officer of Lyon‑based Rhodanis Pharma, charged with accounting fraud\",\"rationale\":\"The article directly accuses the customer, matching name, age, occupation, city and employer, of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Sophie Delacroix‑Martin, 50, chief financial officer of Lyon‑based Rhodanis Pharma, charged with accounting fraud",
+  "rationale": "The article directly accuses the customer, matching name, age, occupation, city and employer, of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 540,
+ "output_tokens": 218,
+ "reasoning_tokens": 140,
+ "total_tokens": 758,
+ "latency_s": 0.487,
+ "timestamp": "2026-12-21T01:36:22.271224+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Sophie Delacroix-Martin, CFO of Rhodanis Pharma, charged with accounting fraud. That matches the customer profile: name, DOB 1974-11-01 (age 50 in 2025-06-30 matches), city Lyon, occupation CFO, employer Rhodanis Pharma S.A. So it's a match. It's adverse because it accuses her of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, CFO, Rhodanis Pharma. Rationale: article directly accuses the customer of accounting fraud. Provide JSON."
+}

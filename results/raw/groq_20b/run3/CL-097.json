@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-097",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article mentions Priya Sharma, 38, a travel agent in Delhi with DOB 21 November 1986, whereas the customer profile is Priya Sharma born 9 March 1987, a software tester in Bengaluru employed by Nandi Hills Technologies Pvt Ltd.\",\"rationale\":\"The identifying details (DOB, occupation, city, employer) do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article mentions Priya Sharma, 38, a travel agent in Delhi with DOB 21 November 1986, whereas the customer profile is Priya Sharma born 9 March 1987, a software tester in Bengaluru employed by Nandi Hills Technologies Pvt Ltd.",
+  "rationale": "The identifying details (DOB, occupation, city, employer) do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 397,
+ "reasoning_tokens": 287,
+ "total_tokens": 926,
+ "latency_s": 0.554,
+ "timestamp": "2026-12-21T01:34:52.267613+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Priya Sharma, born 1987-03-09, Indian, Bengaluru, software tester, employer Nandi Hills Technologies Pvt Ltd.\n\nArticle: Delhi travel agent arrested, name Priya Sharma, 38, runs travel agency in Karol Bagh, Delhi. Date of birth listed as 21 November 1986. So age 38 in 2025 would be born 1986-? Actually 2025-07-08, age 38 means born 1986-? 2025-38 = 1987? Wait 2025-38 = 1987. But article says DOB 21 Nov 1986. That would make age 38 in July 2025? If born 1986-11-21, then in July 2025 she would be 38 (turn 39 in Nov). So age matches. But profile says DOB 1987-03-09. So DOB mismatch. Also occupation and employer differ: travel agency vs software tester at Nandi Hills. City: Delhi vs Bengaluru. So it's a different person. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: name same but DOB, occupation, city, employer differ. Rationale: The article refers to a different Priya Sharma. So output JSON."
+}

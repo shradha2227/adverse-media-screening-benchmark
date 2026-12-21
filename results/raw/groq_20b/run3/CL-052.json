@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-052",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Daniel Achterberg, 48, former operations supervisor at Maasvliet Terminals, convicted of bribery and money laundering\",\"rationale\":\"The article directly references the customer’s name, age, occupation, and employer, and accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Daniel Achterberg, 48, former operations supervisor at Maasvliet Terminals, convicted of bribery and money laundering",
+  "rationale": "The article directly references the customer’s name, age, occupation, and employer, and accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 227,
+ "reasoning_tokens": 151,
+ "total_tokens": 754,
+ "latency_s": 0.475,
+ "timestamp": "2026-12-21T01:35:59.769311+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON with decision, confidence, evidence, rationale. The article is about Daniel Achterberg, 48, former operations supervisor at Maasvliet Terminals, convicted of bribery and money laundering. The customer profile: Daniel Achterberg, born 1975-10-08 (so age 48 in 2024). Occupation: Port operations supervisor. Employer: Maasvliet Terminals B.V. City: Rotterdam. So matches. The article accuses him of financial crime. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses him of bribery and money laundering. Provide JSON. Ensure compact JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-011",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Ilse van den Broek, a 33‑year‑old pastry chef in Ghent who runs the kitchen at Patisserie Leiezoet and won a gold medal at the European pastry championship; it contains no allegations of fraud, money laundering, sanctions evasion or bribery.\",\"rationale\":\"The piece is a positive news story about the customer’s professional achievement and does not accuse her of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Ilse van den Broek, a 33‑year‑old pastry chef in Ghent who runs the kitchen at Patisserie Leiezoet and won a gold medal at the European pastry championship; it contains no allegations of fraud, money laundering, sanctions evasion or bribery.",
+  "rationale": "The piece is a positive news story about the customer’s professional achievement and does not accuse her of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 533,
+ "output_tokens": 234,
+ "reasoning_tokens": 120,
+ "total_tokens": 767,
+ "latency_s": 1.582,
+ "timestamp": "2026-12-21T01:18:00.880631+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about a pastry chef winning a gold medal, no accusation of financial crime. So it's about the customer, but not adverse. So decision NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions name, age 33 matches DOB (2025-08-27, born 1992 => age 33). Occupation pastry chef, employer Patisserie Leiezoet, city Ghent. No accusations. Rationale: positive story, no financial crime. Provide JSON."
+}

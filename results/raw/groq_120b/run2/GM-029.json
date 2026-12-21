@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-029",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article identifies Aurelia Vanecková, a 42-year-old anti-financial crime lead at Vltava Merchant Partners, as the whistleblower who exposed a sanctions‑evasion ring and was praised by prosecutors for her cooperation.\",\"rationale\":\"She is described as a whistleblower and praised for uncovering wrongdoing, not accused of any financial crime herself.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article identifies Aurelia Vanecková, a 42-year-old anti-financial crime lead at Vltava Merchant Partners, as the whistleblower who exposed a sanctions‑evasion ring and was praised by prosecutors for her cooperation.",
+  "rationale": "She is described as a whistleblower and praised for uncovering wrongdoing, not accused of any financial crime herself."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 555,
+ "output_tokens": 220,
+ "reasoning_tokens": 121,
+ "total_tokens": 775,
+ "latency_s": 2.26,
+ "timestamp": "2026-12-21T01:25:41.196864+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article describes Aurelia Vanecková as whistleblower who reported sanctions evasion, and prosecutors commend her. She is not accused of wrongdoing; she is a positive figure. So it's about the customer, but not accusing them of financial crime. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.98.\n\nEvidence: article mentions her as whistleblower, age 42, anti-financial crime lead at Vltava Merchant Partners, etc.\n\nRationale: She is portrayed positively, not accused.\n\nReturn JSON."
+}

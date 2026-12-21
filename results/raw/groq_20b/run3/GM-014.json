@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-014",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Silvio Moretti, a logistics broker, and contains no reference to Dario Bellini or any of his identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Silvio Moretti, a logistics broker, and contains no reference to Dario Bellini or any of his identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 538,
+ "output_tokens": 187,
+ "reasoning_tokens": 112,
+ "total_tokens": 725,
+ "latency_s": 0.718,
+ "timestamp": "2026-12-21T01:28:14.744885+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Dario Bellini, born 1975-11-03, Italian, Milan, Architecture Professor, employer Politecnico di Milano.\n\nArticle: about Silvio Moretti, 51, logistics broker, sentenced for sanctions evasion. No mention of Dario Bellini. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Silvio Moretti, not Dario Bellini. Rationale: no matching details. Provide JSON."
+}

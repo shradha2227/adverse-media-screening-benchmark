@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-004",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Juliana Mendez da Rocha, 29, an investment promoter, whereas the customer profile is Juliana Mendes, born 1986, a physiotherapist working at Clínica Movimento Botafogo.\",\"rationale\":\"The name, age, occupation, and employer do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Juliana Mendez da Rocha, 29, an investment promoter, whereas the customer profile is Juliana Mendes, born 1986, a physiotherapist working at Clínica Movimento Botafogo.",
+  "rationale": "The name, age, occupation, and employer do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 247,
+ "reasoning_tokens": 151,
+ "total_tokens": 756,
+ "latency_s": 0.471,
+ "timestamp": "2026-12-21T01:31:37.252889+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Juliana Mendes, born 1986-11-12, Brazilian, Rio de Janeiro, physiotherapist, employer: Clínica Movimento Botafogo.\n\nArticle: \"Juliana Mendez da Rocha, 29, investment promoter, charged with fraud.\" Name: Juliana Mendez da Rocha. Age 29. Born 1986? 1986-11-12 would be 38 in 2025. So age mismatch. Also occupation: investment promoter, not physiotherapist. Employer: none. So not same person. So NO_MATCH. Confidence high. Evidence: name difference, age difference, occupation difference. Rationale: not same person. Provide JSON."
+}

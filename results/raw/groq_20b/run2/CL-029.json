@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-029",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering\",\"rationale\":\"The article directly accuses the customer of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering",
+  "rationale": "The article directly accuses the customer of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 416,
+ "reasoning_tokens": 350,
+ "total_tokens": 944,
+ "latency_s": 0.533,
+ "timestamp": "2026-12-21T01:27:59.743679+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe need to decide if article is adverse media about the customer described. The article: \"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, appeared in the specialised commercial crimes court on charges of corruption and money laundering.\" The customer profile: Thabo Mokoena, born 1975-04-02, age 50 in 2026? Let's check: 2026-03-12, his birthday 1975-04-02, so he is 50 (turns 51 in April). So matches age. City: Johannesburg. Occupation: Company director. Employer: Highveld Civils (Pty) Ltd. The article says director of Highveld Civils. So matches. The article accuses him of bribery, corruption, money laundering. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article that match: name, age, city, occupation, employer, charges. Rationale: The article directly accuses the customer of financial crime. So produce JSON.\n\nWe must ensure JSON is compact: no line breaks? The instruction says \"compact JSON formatting\". So we can produce a single line JSON. Provide fields: decision, confidence, evidence, rationale. Provide numeric confidence. Provide evidence string: \"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering.\" Rationale: \"The article directly accuses the customer of financial crime.\" Provide confidence 0.99.\n\nLet's produce."
+}

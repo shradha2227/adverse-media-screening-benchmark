@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-002",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names 39-year-old treasury director Niamh Connolly, matches the age (born 1985), city (Cork), occupation (Treasury Director) and employer (Dunmore Marine Logistics) from the profile, and accuses her of laundering €12 million.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges money‑laundering, a financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names 39-year-old treasury director Niamh Connolly, matches the age (born 1985), city (Cork), occupation (Treasury Director) and employer (Dunmore Marine Logistics) from the profile, and accuses her of laundering €12 million.",
+  "rationale": "All identifying details align with the customer profile and the article alleges money‑laundering, a financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 539,
+ "output_tokens": 253,
+ "reasoning_tokens": 135,
+ "total_tokens": 792,
+ "latency_s": 1.406,
+ "timestamp": "2026-12-21T01:23:33.689130+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Niamh Connolly, DOB 1985-11-20, age 39 at publication date 2025-03-10 (born 1985 => 39). City Cork, occupation Treasury Director, employer Dunmore Marine Logistics. Article says \"39-year-old treasury director Niamh Connolly ... executive at Dunmore Marine Logistics\". Accused of money laundering. So it's MATCH. Provide confidence high, maybe 0.99. Evidence: name, age, occupation, employer, location, accusation. Rationale: matches all identifiers and accuses of financial crime. Return JSON."
+}

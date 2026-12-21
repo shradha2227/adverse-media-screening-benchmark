@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-013",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"Name: Gregory Thornton; Age: 58; Occupation: Managing Director; Employer: Vanguard Maritime Solutions; No mention of Beatrix Vance or related details.\",\"rationale\":\"The article references a different individual with no matching personal or professional details to the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "Name: Gregory Thornton; Age: 58; Occupation: Managing Director; Employer: Vanguard Maritime Solutions; No mention of Beatrix Vance or related details.",
+  "rationale": "The article references a different individual with no matching personal or professional details to the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 188,
+ "reasoning_tokens": 109,
+ "total_tokens": 717,
+ "latency_s": 0.389,
+ "timestamp": "2026-12-21T01:30:52.252438+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer. Customer: Beatrix Vance, born 1982-04-14, British, Manchester, Civil Engineer, employer Apex Structural Design. Article: about Gregory Thornton, 58, managing director at Vanguard Maritime Solutions, convicted of bribery. No mention of Beatrix Vance. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name Gregory Thornton, age 58, occupation managing director, employer Vanguard Maritime Solutions. Rationale: no matching details."
+}

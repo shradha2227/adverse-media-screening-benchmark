@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-003",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 23‑year‑old university student named Asif Chaudhry, whereas the customer profile lists Asif Chaudhry born in 1960, a textile importer working for Chaudhry Fabrics Trading Co. in Karachi.\",\"rationale\":\"The name matches but age, occupation, and employer do not, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 23‑year‑old university student named Asif Chaudhry, whereas the customer profile lists Asif Chaudhry born in 1960, a textile importer working for Chaudhry Fabrics Trading Co. in Karachi.",
+  "rationale": "The name matches but age, occupation, and employer do not, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 415,
+ "reasoning_tokens": 313,
+ "total_tokens": 938,
+ "latency_s": 1.105,
+ "timestamp": "2026-12-21T01:36:07.270206+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer: Asif Chaudhry, born 1960-12-25, Pakistani, Karachi, textile importer, employer Chaudhry Fabrics Trading Co.\n\nArticle: \"Karachi student arrested for running money mule network\". Body: Investigators in Karachi have arrested 23-year-old university student Asif Chaudhry for allegedly recruiting fellow students to open bank accounts used to launder money from online fraud. According to the cyber crime unit, Chaudhry paid each recruit a small fee and then controlled the accounts using their mobile phones and passwords. More than 300 million rupees moved through the accounts in six months. Chaudhry, a computer science student, was produced before a magistrate and remanded in custody. Police said they were searching for the organisers of the network, believed to be based abroad.\n\nWe compare identifying details: name matches: Asif Chaudhry. But age: article says 23-year-old, while profile says born 1960-12-25, so age would be 65 in 2026. So mismatch. Also occupation: student vs textile importer. Employer: none vs Chaudhry Fabrics Trading Co. So it's a different person. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: name matches but age, occupation, employer mismatch. Rationale: The article refers to a 23-year-old student, not the 1960-born textile importer. So NO_MATCH.\n\nReturn JSON."
+}

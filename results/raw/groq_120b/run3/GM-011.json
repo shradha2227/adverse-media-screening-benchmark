@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-011",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article identifies a 35-year-old engineer \\\"T.C. Mutambara\\\" as chief mining engineer for Zimbazi Mineral Resources in Harare, matching the customer's name, age, occupation, employer and city, and accuses him of sanctions evasion and illegal mineral export schemes.\",\"rationale\":\"All key identifiers align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article identifies a 35-year-old engineer \"T.C. Mutambara\" as chief mining engineer for Zimbazi Mineral Resources in Harare, matching the customer's name, age, occupation, employer and city, and accuses him of sanctions evasion and illegal mineral export schemes.",
+  "rationale": "All key identifiers align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 549,
+ "output_tokens": 310,
+ "reasoning_tokens": 205,
+ "total_tokens": 859,
+ "latency_s": 0.721,
+ "timestamp": "2026-12-21T01:28:52.885601+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Tariro Chiedza Mutambara, DOB 1989-08-05, age would be 35 in 2024 (2024-08-05 would be 35). Article says 35-year-old engineer identified as \"T.C. Mutambara\", chief mining engineer for Zimbazi Mineral Resources, in Harare. That matches name (initials T.C. Mutambara matches Tariro Chiedza Mutambara), age matches, city matches, occupation matches, employer matches. Article accuses of sanctions evasion, illegal mineral export, financial crime. So decision: MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: mention of \"engineer identified as 'T.C. Mutambara' ... 35-year-old ... chief mining engineer for Zimbazi Mineral Resources ... suspected of diverting ... sanctions evasion ...\".\n\nRationale: matches all identifiers and accusations.\n\nReturn JSON."
+}

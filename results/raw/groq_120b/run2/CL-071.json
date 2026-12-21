@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-071",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles, matches the customer's age, role, employer and city; the article accuses her of defrauding agricultural subsidies, a financial crime.\",\"rationale\":\"The article refers to the same individual based on matching personal and professional details and alleges financial crime, thus it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles, matches the customer's age, role, employer and city; the article accuses her of defrauding agricultural subsidies, a financial crime.",
+  "rationale": "The article refers to the same individual based on matching personal and professional details and alleges financial crime, thus it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 526,
+ "output_tokens": 321,
+ "reasoning_tokens": 219,
+ "total_tokens": 847,
+ "latency_s": 0.524,
+ "timestamp": "2026-12-21T01:27:37.688700+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Claire Martel-Dubois, DOB 1977-01-14, age would be 48 in 2025 (2025-1977=48). City Tours. Occupation finance director. Employer Loire Vignobles S.A.\n\nArticle: mentions \"Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles\". The name is Claire Dubois, not Claire Martel-Dubois. Could be same person? The profile includes hyphenated surname Martel-Dubois. The article uses Dubois only. Could be same person with shortened name. The other details match: age 48, finance director, same employer, same city. Likely same person. The article accuses of subsidy fraud, which is financial crime. So decision MATCH.\n\nConfidence: high, maybe 0.95.\n\nEvidence: name, age, position, employer, location.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

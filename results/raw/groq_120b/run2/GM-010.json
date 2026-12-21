@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-010",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to a 48-year-old treasury manager named \\\"Mari Quintero\\\" at Cafeteros del Valle Andino in Medellín, matching the customer's age, occupation, employer, and city, and accuses her of money laundering.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to a 48-year-old treasury manager named \"Mari Quintero\" at Cafeteros del Valle Andino in Medellín, matching the customer's age, occupation, employer, and city, and accuses her of money laundering.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 240,
+ "reasoning_tokens": 142,
+ "total_tokens": 778,
+ "latency_s": 0.831,
+ "timestamp": "2026-12-21T01:25:48.697076+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Maritza Estefanía Quintero Soler, DOB 1976-11-20, age would be 48 in 2025 (2025-06-18, birthday Nov 20, so age 48). City Medellín, occupation Treasury Manager, employer Cafeteros del Valle Andino. Article mentions \"Mari Quintero\", 48-year-old treasury manager at agricultural exporter Cafeteros del Valle Andino, detained for money laundering. This matches. So it's MATCH. Confidence high, maybe 0.99. Evidence: name similarity, age, city, occupation, employer, accusations. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-007",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes a 33‑year‑old municipal councillor named Juan Carlos Pérez García, whereas the customer profile lists a 1966‑born hardware store owner in Guadalajara employed by Ferretería La Minerva.\",\"rationale\":\"The name matches but age, occupation, and employer do not, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes a 33‑year‑old municipal councillor named Juan Carlos Pérez García, whereas the customer profile lists a 1966‑born hardware store owner in Guadalajara employed by Ferretería La Minerva.",
+  "rationale": "The name matches but age, occupation, and employer do not, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 515,
+ "output_tokens": 294,
+ "reasoning_tokens": 204,
+ "total_tokens": 809,
+ "latency_s": 0.435,
+ "timestamp": "2026-12-21T01:27:52.243241+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer profile: Juan Carlos Pérez García, born 1966-09-17, Mexican, Guadalajara, hardware store owner, employer Ferretería La Minerva.\n\nArticle: \"Young councillor charged with diverting public funds\". Body: \"Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara, has been charged with embezzlement and money laundering.\" So article refers to a Juan Carlos Pérez García, 33-year-old municipal councillor. The profile says born 1966-09-17, so age in 2025 would be 58 or 59. So age mismatch. Also occupation mismatch: hardware store owner vs municipal councillor. Employer mismatch. So it's a different person. So NO_MATCH. Confidence high, maybe 0.99. Evidence: age, occupation, employer mismatch. Rationale: The article refers to a different Juan Carlos Pérez García. So decision NO_MATCH.\n\nReturn JSON."
+}

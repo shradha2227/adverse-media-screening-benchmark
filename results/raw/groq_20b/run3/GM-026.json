@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-026",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Ananya Deshmukh, 42, Chief Technology Officer at Veloce Logic Dynamics, praised for green computing initiative\",\"rationale\":\"The article highlights her achievements and awards, with no mention of financial crime or wrongdoing.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Ananya Deshmukh, 42, Chief Technology Officer at Veloce Logic Dynamics, praised for green computing initiative",
+  "rationale": "The article highlights her achievements and awards, with no mention of financial crime or wrongdoing."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 538,
+ "output_tokens": 154,
+ "reasoning_tokens": 83,
+ "total_tokens": 692,
+ "latency_s": 0.281,
+ "timestamp": "2026-12-21T01:34:22.264285+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is positive, praising her. So it's NOT_ADVERSE. Provide JSON with decision: \"NOT_ADVERSE\". Confidence maybe high, like 0.95. Evidence: facts in article that decide answer: name, age, occupation, employer match. Rationale: article is positive, no accusations. Provide JSON. Ensure compact JSON."
+}

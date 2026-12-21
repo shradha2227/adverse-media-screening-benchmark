@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-021",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Fiona Grealish, a 54‑year‑old solicitor from Galway who works at Grealish Tierney Solicitors, and states she pleaded guilty to fraud for taking €1.6 million from client accounts.\",\"rationale\":\"The identified person matches the customer profile and is accused of financial crime (fraud), so the article is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Fiona Grealish, a 54‑year‑old solicitor from Galway who works at Grealish Tierney Solicitors, and states she pleaded guilty to fraud for taking €1.6 million from client accounts.",
+  "rationale": "The identified person matches the customer profile and is accused of financial crime (fraud), so the article is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 216,
+ "reasoning_tokens": 111,
+ "total_tokens": 743,
+ "latency_s": 1.412,
+ "timestamp": "2026-12-21T01:24:33.692816+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Fiona Grealish, a solicitor in Galway, matches the profile exactly: name, age 54 (DOB 1970 => in 2024 age 54), city Galway, occupation solicitor, employer Grealish Tierney Solicitors. The article accuses her of fraud (financial crime). So decision MATCH. Confidence high, maybe 0.99. Evidence: article states she pleaded guilty to fraud, took €1.6m from client accounts. Rationale: matches identity and accusations."
+}

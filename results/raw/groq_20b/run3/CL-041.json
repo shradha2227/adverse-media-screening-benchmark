@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-041",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"Chiara Benedetti, 40, founder and CEO of Vigila Fintech S.r.l., Milan start-up, raised €12 million; article describes her role and company activities, no allegations of wrongdoing.\",\"rationale\":\"The article is a positive business news piece about the founder’s fundraising success, with no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "Chiara Benedetti, 40, founder and CEO of Vigila Fintech S.r.l., Milan start-up, raised €12 million; article describes her role and company activities, no allegations of wrongdoing.",
+  "rationale": "The article is a positive business news piece about the founder’s fundraising success, with no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 516,
+ "output_tokens": 185,
+ "reasoning_tokens": 92,
+ "total_tokens": 701,
+ "latency_s": 0.544,
+ "timestamp": "2026-12-21T01:29:14.747078+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer. The article is about Chiara Benedetti, founder and CEO of Vigila Fintech, raising €12 million. The article is positive, not accusing her of financial crime. So it's NOT_ADVERSE. The confidence high, maybe 0.95. Evidence: name, age, city, occupation, employer match. Rationale: article is positive, no accusations. Provide JSON."
+}

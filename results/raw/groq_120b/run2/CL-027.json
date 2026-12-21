@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-027",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions only Petteri Salonen and Riikka Aaltonen as the convicted fraudsters; there is no reference to Mikael Virtanen, his age, city, occupation, or employer.\",\"rationale\":\"Since the customer is not identified in the article, it does not match the profile despite the article describing financial crime.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions only Petteri Salonen and Riikka Aaltonen as the convicted fraudsters; there is no reference to Mikael Virtanen, his age, city, occupation, or employer.",
+  "rationale": "Since the customer is not identified in the article, it does not match the profile despite the article describing financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 205,
+ "reasoning_tokens": 114,
+ "total_tokens": 726,
+ "latency_s": 0.371,
+ "timestamp": "2026-12-21T01:27:03.696965+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Mikael Virtanen. Article mentions two partners: Petteri Salonen and Riikka Aaltonen. No mention of Mikael. So not about the customer. The article accuses someone of financial crime, but not this customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Salonen and Aaltonen, no mention of Mikael Virtanen, etc.\n\nRationale: The article does not reference the customer, so it's not a match.\n\nReturn JSON."
+}

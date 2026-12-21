@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-120",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Gérard Lapeyre-Duval, a 70‑year‑old château owner, as the convicted individual, whereas the customer is Isabelle Fontaine, a freelance wine journalist born in 1971.\",\"rationale\":\"The identified person in the article does not match the customer's name, age, or occupation, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Gérard Lapeyre-Duval, a 70‑year‑old château owner, as the convicted individual, whereas the customer is Isabelle Fontaine, a freelance wine journalist born in 1971.",
+  "rationale": "The identified person in the article does not match the customer's name, age, or occupation, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 188,
+ "reasoning_tokens": 90,
+ "total_tokens": 706,
+ "latency_s": 0.695,
+ "timestamp": "2026-12-21T01:30:38.031439+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Isabelle Fontaine. Article is about Gérard Lapeyre-Duval, owner of a Bordeaux château, convicted of wine label fraud. Customer is Isabelle Fontaine, wine journalist, freelance, born 1971, lives in Bordeaux. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, occupation mismatch. Rationale: article concerns different person."
+}

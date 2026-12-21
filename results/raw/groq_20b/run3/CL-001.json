@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-001",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name: Andrei Cătălin Mureșan; Age: 38 (born 1987-11-25); City: Cluj-Napoca; Employer: Clujsoft Systems; Article accuses him of EU grant fraud with forged documents.\",\"rationale\":\"All identifying details match the customer profile and the article accuses him of financial crime, so it is adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name: Andrei Cătălin Mureșan; Age: 38 (born 1987-11-25); City: Cluj-Napoca; Employer: Clujsoft Systems; Article accuses him of EU grant fraud with forged documents.",
+  "rationale": "All identifying details match the customer profile and the article accuses him of financial crime, so it is adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 548,
+ "output_tokens": 234,
+ "reasoning_tokens": 131,
+ "total_tokens": 782,
+ "latency_s": 0.401,
+ "timestamp": "2026-12-21T01:29:44.748942+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON with decision, confidence, evidence, rationale. The article is about Andrei Cătălin Mureșan, matches name, age 38 (born 1987-11-25 would be 38 in 2026-04-14). City Cluj-Napoca, occupation software entrepreneur, employer Clujsoft Systems S.R.L. The article accuses him of fraud. So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, employer, indictment. Rationale: matches all identifying details and accuses of financial crime. Provide JSON. Ensure compact formatting."
+}

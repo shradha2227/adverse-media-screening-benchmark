@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-033",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Bill Otieno, 51, managing director of Lakeside Nile Perch Exports in Kisumu, matches William Ochieng Otieno (born 1973, age 51 in 2025) and is accused of bribing fisheries officers\",\"rationale\":\"The article refers to the same individual by name, age, city, occupation and employer and accuses him of bribery, a financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Bill Otieno, 51, managing director of Lakeside Nile Perch Exports in Kisumu, matches William Ochieng Otieno (born 1973, age 51 in 2025) and is accused of bribing fisheries officers",
+  "rationale": "The article refers to the same individual by name, age, city, occupation and employer and accuses him of bribery, a financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 297,
+ "reasoning_tokens": 190,
+ "total_tokens": 826,
+ "latency_s": 0.459,
+ "timestamp": "2026-12-21T01:30:00.528821+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. Customer profile: William Ochieng Otieno, DOB 1973-06-15, Kenyan, city Kisumu, occupation fish exporter, employer Lakeside Nile Perch Exports Ltd.\n\nArticle: Bill Otieno, 51, managing director of Lakeside Nile Perch Exports, Kisumu businessman, charged with bribing fisheries officers. Age 51 in 2025 => birth year approx 1973-1974, matches DOB 1973-06-15 (makes him 51 in Jan 2025). Name Bill Otieno vs William Ochieng Otieno; Bill could be nickname for William. Same employer, same city, same occupation. Accused of bribery (financial crime). So MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, city, employer, occupation, bribery charges.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}

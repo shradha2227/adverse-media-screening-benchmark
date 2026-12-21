@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-064",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Dr Kwame Asante-Darko, 54, director of Ashanti Regional Teaching Hospital in Kumasi, opening a new paediatric cancer ward and thanking donors; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece is a positive story about a hospital initiative and does not allege any financial crime, so it is not adverse media concerning the customer.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Dr Kwame Asante-Darko, 54, director of Ashanti Regional Teaching Hospital in Kumasi, opening a new paediatric cancer ward and thanking donors; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece is a positive story about a hospital initiative and does not allege any financial crime, so it is not adverse media concerning the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 519,
+ "output_tokens": 212,
+ "reasoning_tokens": 96,
+ "total_tokens": 731,
+ "latency_s": 0.821,
+ "timestamp": "2026-12-21T01:28:03.697585+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Dr Kwame Asante-Darko, 54, director of Ashanti Regional Teaching Hospital, opening a new children's cancer ward. No accusations of financial crime. It's positive. So decision NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions name, age, position, opening ward, no allegations. Rationale: article is positive, no financial crime."
+}

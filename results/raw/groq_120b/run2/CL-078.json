@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-078",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.92,\"evidence\":\"The article describes Hans Peter Keller as a 49‑year‑old commodity trader, implying a birth year around 1976, whereas the customer was born in 1957 and is a retired chemist; the occupations and ages do not align.\",\"rationale\":\"Despite the similar name, the differing age and occupation indicate the article refers to a different individual, so it is not adverse media about the listed customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.92,
+  "evidence": "The article describes Hans Peter Keller as a 49‑year‑old commodity trader, implying a birth year around 1976, whereas the customer was born in 1957 and is a retired chemist; the occupations and ages do not align.",
+  "rationale": "Despite the similar name, the differing age and occupation indicate the article refers to a different individual, so it is not adverse media about the listed customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 514,
+ "output_tokens": 236,
+ "reasoning_tokens": 124,
+ "total_tokens": 750,
+ "latency_s": 1.033,
+ "timestamp": "2026-12-21T01:22:33.685692+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer. Customer: Hans-Peter Keller, born 1957-10-03, retired chemist, Swiss, Basel. Article: Hans Peter Keller, 49, commodity trader at Basel trading house, charged with bribery. Age 49 in 2025 => birth year ~1976, not 1957. Also occupation different (commodity trader vs retired chemist). Name similar but missing hyphen, age mismatch, occupation mismatch. So likely not same person. Therefore NO_MATCH. Provide confidence maybe 0.9. Evidence: age and occupation differences."
+}

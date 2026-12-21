@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-040",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with fraud for embezzling $640,000\",\"rationale\":\"The article describes a bookkeeper named Peggy Holloway, matching the customer's age, occupation, employer, and location, and accuses her of financial crime, indicating a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with fraud for embezzling $640,000",
+  "rationale": "The article describes a bookkeeper named Peggy Holloway, matching the customer's age, occupation, employer, and location, and accuses her of financial crime, indicating a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 272,
+ "reasoning_tokens": 176,
+ "total_tokens": 795,
+ "latency_s": 0.453,
+ "timestamp": "2026-12-21T01:29:00.385772+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Margaret Anne Holloway, DOB 1958-12-03, age would be 65 in 2024 (2024-1958=66, but birthday Dec 3, article June 12, so she is 65). Name: Margaret Anne Holloway. Article mentions Peggy Holloway, 65, bookkeeper at Harbourview Dental Clinic in Halifax. Peggy is a common nickname for Margaret. Same age, same occupation, same employer, same city. So it's same person. Accused of fraud (embezzlement). So MATCH. Confidence high, maybe 0.99. Evidence: name Peggy Holloway, age 65, bookkeeper at Harbourview Dental Clinic in Halifax, charged with fraud. Rationale: matches identity and financial crime."
+}

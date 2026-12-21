@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-033",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Bill Otieno, 51, managing director of Lakeside Nile Perch Exports, is the same person as William Ochieng Otieno (born 1973, age 51 in 2025) from Kisumu, and the article accuses him of bribing fisheries officers.\",\"rationale\":\"The article directly refers to the customer’s name, age, occupation, and employer, and charges him with bribery, making it adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Bill Otieno, 51, managing director of Lakeside Nile Perch Exports, is the same person as William Ochieng Otieno (born 1973, age 51 in 2025) from Kisumu, and the article accuses him of bribing fisheries officers.",
+  "rationale": "The article directly refers to the customer’s name, age, occupation, and employer, and charges him with bribery, making it adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 325,
+ "reasoning_tokens": 210,
+ "total_tokens": 854,
+ "latency_s": 0.529,
+ "timestamp": "2026-12-21T01:30:07.250075+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: William Ochieng Otieno, born 1973-06-15, Kenyan, city Kisumu, occupation fish exporter, employer Lakeside Nile Perch Exports Ltd.\n\nArticle: \"Kisumu fish exporter charged with bribing fisheries officers\". Body: \"Kisumu businessman Bill Otieno, 51, managing director of Lakeside Nile Perch Exports, has been charged with bribing fisheries officers to approve export certificates for undersized fish.\" Bill Otieno, 51. Born 1973? 2025-01-14, age 51. That matches. Name: Bill Otieno vs William Ochieng Otieno. Bill is nickname. Employer matches. So article is about this customer and accuses them of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer. Rationale: article matches profile and accuses of bribery. Provide JSON."
+}

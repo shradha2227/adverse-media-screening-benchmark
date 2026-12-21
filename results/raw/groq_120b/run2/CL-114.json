@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-114",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ramón Esquivel Trejo, age 52, owner of Norte Combustibles Regios in Monterrey, and accuses him of laundering money for a criminal organisation, matching the profile details.\",\"rationale\":\"The identified individual and employer exactly match the customer profile, and the article alleges financial crime (money laundering), thus it is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ramón Esquivel Trejo, age 52, owner of Norte Combustibles Regios in Monterrey, and accuses him of laundering money for a criminal organisation, matching the profile details.",
+  "rationale": "The identified individual and employer exactly match the customer profile, and the article alleges financial crime (money laundering), thus it is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 195,
+ "reasoning_tokens": 92,
+ "total_tokens": 728,
+ "latency_s": 1.184,
+ "timestamp": "2026-12-21T01:21:33.683295+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article mentions Ramón Esquivel Trejo, age 52, owner of Norte Combustibles Regios, matches profile: name, age (born 1972, in 2024 age 52), city Monterrey, occupation fuel distributor, employer matches. Accuses him of money laundering. So it's adverse media about the customer. Decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale."
+}

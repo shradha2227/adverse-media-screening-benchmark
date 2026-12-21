@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-036",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Paco Ruiz (48) is identified as business development director of Bética Solar in Seville, matching Francisco Javier Ruiz Ortega’s age, occupation, employer and city; the article accuses him of bribery.\",\"rationale\":\"All key identifiers align with the customer profile and the article alleges financial wrongdoing, qualifying as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Paco Ruiz (48) is identified as business development director of Bética Solar in Seville, matching Francisco Javier Ruiz Ortega’s age, occupation, employer and city; the article accuses him of bribery.",
+  "rationale": "All key identifiers align with the customer profile and the article alleges financial wrongdoing, qualifying as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 531,
+ "output_tokens": 431,
+ "reasoning_tokens": 341,
+ "total_tokens": 962,
+ "latency_s": 0.557,
+ "timestamp": "2026-12-21T01:27:14.744409+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Francisco Javier Ruiz Ortega, born 1976-09-28, Spanish, Seville, Business development director, employer Bética Solar S.L.\n\nArticle: \"Solar executive 'Paco' Ruiz investigated for bribing council officials\". Body: \"An Andalusian court is investigating Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, for allegedly bribing local officials to speed up planning permits. Investigators say Ruiz arranged payments of up to 50,000 euros per project through a consulting company owned by a councillor's partner. At least seven solar farms in the province are said to have benefited. Bética Solar said Ruiz had been suspended and that the company had hired an external law firm to review its permitting history. Ruiz's lawyer said the consulting work was real and properly invoiced.\"\n\nWe need to match identifying details: name: Francisco Javier Ruiz Ortega vs article says Paco Ruiz. Paco is nickname for Francisco. Age: article says 48. Born 1976-09-28. In 2025, age would be 48 (2025-09-28 would be 48). So matches. City: Seville. Occupation: business development director. Employer: Bética Solar S.L. So matches. So article is about this customer. It accuses him of bribery. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches all identifying details and accuses him of bribery. So produce JSON."
+}

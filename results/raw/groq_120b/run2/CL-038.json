@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-038",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article identifies a 58‑year‑old builder named Pino Lo Bianco, owner of Edil Conca d'Oro in Palermo, which matches the customer Giuseppe Lo Bianco (born 1965, age 58, construction company owner, employer Edil Conca d'Oro). It accuses him of paying bribes for public‑works contracts, a financial crime.\",\"rationale\":\"The name, age, city, occupation and employer align with the customer profile, and the article alleges bribery, so it is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article identifies a 58‑year‑old builder named Pino Lo Bianco, owner of Edil Conca d'Oro in Palermo, which matches the customer Giuseppe Lo Bianco (born 1965, age 58, construction company owner, employer Edil Conca d'Oro). It accuses him of paying bribes for public‑works contracts, a financial crime.",
+  "rationale": "The name, age, city, occupation and employer align with the customer profile, and the article alleges bribery, so it is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 532,
+ "output_tokens": 331,
+ "reasoning_tokens": 191,
+ "total_tokens": 863,
+ "latency_s": 1.83,
+ "timestamp": "2026-12-21T01:16:37.087064+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Giuseppe Lo Bianco, DOB 1965-04-30, age 58 in 2024 (2024-04-16). City Palermo, occupation construction company owner, employer Edil Conca d'Oro S.r.l.\n\nArticle: builder known as Pino Lo Bianco, 58, owner of Edil Conca d'Oro, arrested in bribery probe. That matches name Lo Bianco, age 58, same employer, same city. First name \"Pino\" could be nickname for Giuseppe. So matches. Accused of bribery (financial crime). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: mention of \"Pino Lo Bianco, 58, owner of Edil Conca d'Oro\" etc.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

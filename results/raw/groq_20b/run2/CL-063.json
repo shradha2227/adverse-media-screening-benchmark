@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-063",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for arranging sale of ships to a sanctioned company; matches name, age, city, occupation, employer\",\"rationale\":\"All identifying details align with the customer profile and the article accuses him of sanctions‑related financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for arranging sale of ships to a sanctioned company; matches name, age, city, occupation, employer",
+  "rationale": "All identifying details align with the customer profile and the article accuses him of sanctions‑related financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 283,
+ "reasoning_tokens": 195,
+ "total_tokens": 804,
+ "latency_s": 0.434,
+ "timestamp": "2026-12-21T01:27:37.242179+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Jonathan Peter Ashworth, born 1963-10-12, British, city Southampton, occupation Chairman, employer Ashworth Marine Brokers Ltd.\n\nArticle: J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for sanctions breach. That matches name, age 60 (born 1963 would be 60 in 2023? Actually 2024-02-26, age 60 if born 1963-10-12, yes 60). City Southampton. Occupation Chairman. Employer Ashworth Marine Brokers. So it's about him. The article accuses him of financial crime: sanctions breach. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article: name, age, position, company, sanctions breach. Rationale: matches all identifying details and accuses him. Provide JSON."
+}

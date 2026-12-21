@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-031",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Aisha Rahman Chowdhury, age 44, managing director of Meghna Thread Works in Dhaka, and states the anti‑corruption commission filed a money‑laundering case alleging over‑invoicing and moving $45 million abroad.\",\"rationale\":\"The identified person matches the customer profile and is accused of financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Aisha Rahman Chowdhury, age 44, managing director of Meghna Thread Works in Dhaka, and states the anti‑corruption commission filed a money‑laundering case alleging over‑invoicing and moving $45 million abroad.",
+  "rationale": "The identified person matches the customer profile and is accused of financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 536,
+ "output_tokens": 219,
+ "reasoning_tokens": 115,
+ "total_tokens": 755,
+ "latency_s": 0.401,
+ "timestamp": "2026-12-21T01:30:30.530866+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Aisha Rahman Chowdhury, matches name, age 44 (DOB 1981 => in 2025 age 44). Occupation matches garment factory owner, employer matches Meghna Thread Works. Accuses of money laundering (financial crime). So decision MATCH. Confidence high, maybe 0.99. Provide evidence: article mentions anti-corruption commission filed money laundering case, over-invoicing, moving $45M out, court barred travel. Rationale: matches identity and accusations. Provide JSON compact."
+}

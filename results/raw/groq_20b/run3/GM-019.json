@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-019",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Martin Holst as a 61‑year‑old former shipping executive who directed Holst Freightways, whereas the customer profile lists a 1988‑born Danish environmental engineer employed by Nordic Wind Systems in Copenhagen.\",\"rationale\":\"The name matches but the age, occupation, employer, and industry are inconsistent with the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Martin Holst as a 61‑year‑old former shipping executive who directed Holst Freightways, whereas the customer profile lists a 1988‑born Danish environmental engineer employed by Nordic Wind Systems in Copenhagen.",
+  "rationale": "The name matches but the age, occupation, employer, and industry are inconsistent with the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 528,
+ "output_tokens": 200,
+ "reasoning_tokens": 96,
+ "total_tokens": 728,
+ "latency_s": 0.79,
+ "timestamp": "2026-12-21T01:36:37.267631+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. Customer: Martin Holst, born 1988-04-12, Danish, Copenhagen, environmental engineer, employer Nordic Wind Systems. Article: Martin Holst, former shipping executive, sentenced for VAT fraud. Age 61? Wait article says 61-year-old. That would be born around 1964. So mismatch. Also occupation and employer differ. So NO_MATCH. Confidence high. Provide JSON."
+}

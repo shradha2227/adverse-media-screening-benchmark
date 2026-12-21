@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-081",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Domingos Kalunga, a former state oil manager, as the person charged with embezzlement and money laundering; it does not mention Paulo Henrique Batista, his birth date, occupation, or employer.\",\"rationale\":\"Since the subject of the article is a different individual with no matching identifying details, it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Domingos Kalunga, a former state oil manager, as the person charged with embezzlement and money laundering; it does not mention Paulo Henrique Batista, his birth date, occupation, or employer.",
+  "rationale": "Since the subject of the article is a different individual with no matching identifying details, it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 524,
+ "output_tokens": 247,
+ "reasoning_tokens": 152,
+ "total_tokens": 771,
+ "latency_s": 0.808,
+ "timestamp": "2026-12-21T01:15:52.517210+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Paulo Henrique Batista, born 1973-09-12, Angolan, city Luanda, occupation hospital administrator, employer Clínica Sagrada Esperança Sul.\n\nArticle: about Domingos Kalunga, former state oil manager, age 58, charged with embezzlement and money laundering. No mention of Paulo. So not about the customer. It's about someone else, accusing them of financial crime. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Domingos Kalunga, not Paulo Henrique Batista, different name, occupation, employer.\n\nRationale: The article does not refer to the customer; it's about a different individual.\n\nReturn JSON."
+}

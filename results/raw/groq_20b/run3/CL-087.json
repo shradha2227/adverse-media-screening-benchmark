@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-087",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Wei Zhang, 40, owner of a Guangzhou electronics export company, born 8 May 1985, whereas the customer profile is Wei Zhang born 30 Jan 1985, a mechanical engineer at Jinjiang Turbine Manufacturing in Chengdu.\",\"rationale\":\"The name matches but the birth date, city, occupation, and employer differ, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Wei Zhang, 40, owner of a Guangzhou electronics export company, born 8 May 1985, whereas the customer profile is Wei Zhang born 30 Jan 1985, a mechanical engineer at Jinjiang Turbine Manufacturing in Chengdu.",
+  "rationale": "The name matches but the birth date, city, occupation, and employer differ, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 319,
+ "reasoning_tokens": 212,
+ "total_tokens": 842,
+ "latency_s": 0.681,
+ "timestamp": "2026-12-21T01:32:59.760023+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the bank customer described in the profile. The customer profile: Wei Zhang, born 1985-01-30, Chinese, Chengdu, mechanical engineer, employer Jinjiang Turbine Manufacturing Co.\n\nArticle: Wei Zhang, 40, owner of a Guangzhou electronics export company, charged with sanctions evasion. Date of birth: passport says 8 May 1985. So birth date is 8 May 1985, not 30 Jan 1985. Age 40 in 2025 matches 1985 birth. But location: Guangzhou vs Chengdu. Occupation: owner of electronics export company vs mechanical engineer at Jinjiang Turbine Manufacturing. Employer: Guangzhou electronics export company vs Jinjiang Turbine Manufacturing. So not matching. The article is about a different Wei Zhang. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: name matches but other details differ. Rationale: mismatch in location, occupation, employer, DOB. So produce JSON."
+}

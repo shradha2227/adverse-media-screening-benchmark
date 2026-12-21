@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-010",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 2,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name \\\"Mari Quintero\\\" matches Maritza Estefanía Quintero Soler (nickname), age 48 matches 1976 birth year, Medellín location, Treasury Manager at Cafeteros del Valle Andino, article accuses her of money laundering\",\"rationale\":\"All identifying details align and the article accuses her of financial crime, so it is adverse media matching the customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name \"Mari Quintero\" matches Maritza Estefanía Quintero Soler (nickname), age 48 matches 1976 birth year, Medellín location, Treasury Manager at Cafeteros del Valle Andino, article accuses her of money laundering",
+  "rationale": "All identifying details align and the article accuses her of financial crime, so it is adverse media matching the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 539,
+ "reasoning_tokens": 435,
+ "total_tokens": 1077,
+ "latency_s": 1.018,
+ "timestamp": "2026-12-21T01:25:49.529945+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Maritza Estefanía Quintero Soler, born 1976-11-20, Colombian, Medellín, Treasury Manager, employer Cafeteros del Valle Andino.\n\nArticle: \"Treasury Official Implicated in Trade-Based Laundering Ring\". Body: Colombian judicial authorities in Medellín have detained a corporate finance specialist identified in filings as \"Mari Quintero\" following a two-year money laundering investigation. The 48-year-old treasury manager at agricultural exporter Cafeteros del Valle Andino allegedly facilitated the movement of black-market narcotics proceeds disguised as commercial coffee shipments. Federal prosecutors assert that falsified export invoices and inflated shipping statements allowed the syndicate to clean roughly $14 million through regional commercial bank accounts. Quintero was arrested at her Medellín residence alongside two customs brokers. Company representatives confirmed the treasury division has been placed under administrative oversight while internal audits proceed.\n\nWe need to compare identifying details: name: \"Mari Quintero\" vs \"Maritza Estefanía Quintero Soler\". The article uses \"Mari Quintero\" which could be a nickname or shortened. The age: 48-year-old. The birth date: 1976-11-20. In 2025, age would be 48 (2025-1976=49, but before November 20, 2025, she would be 48). So age matches. City: Medellín matches. Occupation: Treasury Manager matches. Employer: Cafeteros del Valle Andino matches. So the article is about the same person. The article accuses them of financial crime: money laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer. Rationale: The article matches all identifying details and accuses them of money laundering. So produce JSON.\n\nCheck JSON formatting: compact, no extra spaces. Provide fields: decision, confidence, evidence, rationale. Ensure numeric confidence. Provide evidence string summarizing facts. Provide rationale string. Ensure no other text."
+}
