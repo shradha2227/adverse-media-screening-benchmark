@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-009",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article identifies Sarah Whitfield as a 34‑year‑old former sales representative, whereas the customer profile lists a Sarah Whitfield born in 1972 (age 51 in 2024) who is a high school principal at Swan Valley Secondary College.\",\"rationale\":\"The age and occupation details do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article identifies Sarah Whitfield as a 34‑year‑old former sales representative, whereas the customer profile lists a Sarah Whitfield born in 1972 (age 51 in 2024) who is a high school principal at Swan Valley Secondary College.",
+  "rationale": "The age and occupation details do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 244,
+ "reasoning_tokens": 142,
+ "total_tokens": 760,
+ "latency_s": 0.989,
+ "timestamp": "2026-12-22T02:03:24.305612+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer profile: Sarah Whitfield, born 1972-08-30, age 51 in 2024. Occupation: high school principal at Swan Valley Secondary College. Article: \"Perth woman, 34, charged over fake charity collections\" - says Sarah Whitfield, 34, charged with fraud. Age mismatch: article says 34, but profile says born 1972, so 51. Also occupation mismatch: article says former sales representative, not principal. So it's not the same person. So NO_MATCH. Confidence high. Evidence: age and occupation mismatch. Rationale: mismatch. Provide JSON."
+}

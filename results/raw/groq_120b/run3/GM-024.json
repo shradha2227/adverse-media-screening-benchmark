@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-024",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article names Beatriz Nogueira Ramos but describes a 29‑year‑old foreign‑exchange broker living in Curitiba, employed by Sul Forex Consultoria, whereas the customer is a 49‑year‑old pharmacist from São Paulo employed by Farmácias Paulistas Ltda.\",\"rationale\":\"The mismatched age, occupation, city of residence, and employer indicate the article refers to a different individual despite the identical name.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article names Beatriz Nogueira Ramos but describes a 29‑year‑old foreign‑exchange broker living in Curitiba, employed by Sul Forex Consultoria, whereas the customer is a 49‑year‑old pharmacist from São Paulo employed by Farmácias Paulistas Ltda.",
+  "rationale": "The mismatched age, occupation, city of residence, and employer indicate the article refers to a different individual despite the identical name."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 544,
+ "output_tokens": 302,
+ "reasoning_tokens": 188,
+ "total_tokens": 846,
+ "latency_s": 1.01,
+ "timestamp": "2026-12-22T01:53:40.171895+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Beatriz Nogueira Ramos, DOB 1974-11-03, Brazilian, city São Paulo, occupation Pharmacist, employer Farmácias Paulistas Ltda.\n\nArticle: mentions Beatriz Nogueira Ramos, age 29, foreign exchange broker, financial analyst, employer Sul Forex Consultoria, residence in Curitiba, etc. The name matches exactly, but other details differ: age 29 in 2025 would imply birth year ~1995-1996, not 1974. Occupation is different (pharmacist vs financial analyst). City is different (São Paulo vs Curitiba). Employer different. So likely not the same person. Therefore decision NO_MATCH. Confidence high, maybe 0.95. Evidence: name matches but other identifiers mismatch. Rationale: despite same name, other details differ, indicating different individual.\n\nReturn JSON."
+}

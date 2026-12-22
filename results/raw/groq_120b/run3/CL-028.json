@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-028",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article concerns Bradley Osterman, a 44‑year‑old cryptocurrency hedge‑fund manager arrested in Seattle/Bellevue, whereas the customer is Kaito Morimoto‑Lee, a 37‑year‑old video‑game designer in Seattle working for Cascadia Pixel Works.\",\"rationale\":\"Names, ages, occupations and employer differ, so the article does not pertain to the listed customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article concerns Bradley Osterman, a 44‑year‑old cryptocurrency hedge‑fund manager arrested in Seattle/Bellevue, whereas the customer is Kaito Morimoto‑Lee, a 37‑year‑old video‑game designer in Seattle working for Cascadia Pixel Works.",
+  "rationale": "Names, ages, occupations and employer differ, so the article does not pertain to the listed customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 517,
+ "output_tokens": 206,
+ "reasoning_tokens": 100,
+ "total_tokens": 723,
+ "latency_s": 0.391,
+ "timestamp": "2026-12-22T02:00:30.750446+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Kaito Morimoto-Lee, born 1989-03-24, American, Seattle, video game designer, employer Cascadia Pixel Works.\n\nArticle: about Bradley Osterman, 44, crypto fund manager, Seattle, arrested in Bellevue. No match to name, occupation, employer. So it's NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, occupation mismatch, etc.\n\nReturn JSON."
+}

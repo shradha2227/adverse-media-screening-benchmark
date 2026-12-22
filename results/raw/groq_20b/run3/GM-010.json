@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-010",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Name 'Mari Quintero', age 48, Medellín, Treasury Manager at Cafeteros del Valle Andino\",\"rationale\":\"The article refers to the same person and accuses them of money laundering.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Name 'Mari Quintero', age 48, Medellín, Treasury Manager at Cafeteros del Valle Andino",
+  "rationale": "The article refers to the same person and accuses them of money laundering."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 538,
+ "output_tokens": 536,
+ "reasoning_tokens": 469,
+ "total_tokens": 1074,
+ "latency_s": 1.338,
+ "timestamp": "2026-12-22T02:02:39.306669+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer. The customer profile: Maritza Estefanía Quintero Soler, born 1976-11-20, Colombian, Medellín, Treasury Manager, employer Cafeteros del Valle Andino.\n\nArticle: \"Treasury Official Implicated in Trade-Based Laundering Ring\". Body: \"Colombian judicial authorities in Medellín have detained a corporate finance specialist identified in filings as 'Mari Quintero' following a two-year money laundering investigation. The 48-year-old treasury manager at agricultural exporter Cafeteros del Valle Andino allegedly facilitated the movement of black-market narcotics proceeds disguised as commercial coffee shipments. Federal prosecutors assert that falsified export invoices and inflated shipping statements allowed the syndicate to clean roughly $14 million through regional commercial bank accounts. Quintero was arrested at her Medellín residence alongside two customs brokers. Company representatives confirmed the treasury division has been placed under administrative oversight while internal audits proceed.\"\n\nWe need to match identifying details: name: \"Mari Quintero\" vs \"Maritza Estefanía Quintero Soler\". The article uses \"Mari Quintero\" which could be a nickname or shortened. Age: 48-year-old. The birth date: 1976-11-20. In 2025, age would be 48 (2025-1976=49, but before November 20, 2025, she would be 48). So age matches. City: Medellín matches. Occupation: Treasury Manager matches. Employer: Cafeteros del Valle Andino matches. So it's the same person. The article accuses them of financial crime: money laundering. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer. Rationale: The article refers to the same person and accuses them of money laundering. So output JSON.\n\nCheck JSON formatting: compact, no extra spaces. Provide fields: decision, confidence, evidence, rationale. Ensure numeric confidence. Provide evidence string: \"Name 'Mari Quintero', age 48, Medellín, Treasury Manager at Cafeteros del Valle Andino.\" Rationale: \"The article describes the same individual and accuses them of money laundering.\" Let's produce."
+}

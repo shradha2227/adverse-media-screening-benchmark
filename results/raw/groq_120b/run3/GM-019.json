@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-019",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes a 61-year-old former shipping executive named Martin Holst involved in VAT fraud, whereas the customer is a 37-year-old environmental engineer employed by Nordic Wind Systems in Copenhagen.\",\"rationale\":\"The significant differences in age, occupation, and employer indicate the article refers to a different individual despite the name match.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes a 61-year-old former shipping executive named Martin Holst involved in VAT fraud, whereas the customer is a 37-year-old environmental engineer employed by Nordic Wind Systems in Copenhagen.",
+  "rationale": "The significant differences in age, occupation, and employer indicate the article refers to a different individual despite the name match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 528,
+ "output_tokens": 245,
+ "reasoning_tokens": 155,
+ "total_tokens": 773,
+ "latency_s": 0.69,
+ "timestamp": "2026-12-22T01:52:10.163595+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Martin Holst, DOB 1988-04-12, age would be 37 in 2025. City Copenhagen, occupation Environmental Engineer, employer Nordic Wind Systems.\n\nArticle: Former Shipping Executive Martin Holst Sentenced Over Carousel VAT Fraud. It says 61-year-old defendant, formerly directed maritime logistics outfit Holst Freightways, located in southern Denmark. Different occupation, age mismatch (61 vs 37). Name matches but other details differ. Likely not same person. So NO_MATCH. Confidence high maybe 0.95. Evidence: age 61, former shipping executive, not environmental engineer, different employer. Rationale: mismatched age and occupation indicate different individual.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-092",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes Stuart Pemberton, a 48‑year‑old payday‑lending director in Birmingham, as the person accused of fraud; none of the identifying details (name, age, occupation, employer) match Amara Okeke‑Jones.\",\"rationale\":\"The subject of the article is a different individual, so it does not pertain to the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes Stuart Pemberton, a 48‑year‑old payday‑lending director in Birmingham, as the person accused of fraud; none of the identifying details (name, age, occupation, employer) match Amara Okeke‑Jones.",
+  "rationale": "The subject of the article is a different individual, so it does not pertain to the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 518,
+ "output_tokens": 244,
+ "reasoning_tokens": 143,
+ "total_tokens": 762,
+ "latency_s": 9.852,
+ "timestamp": "2026-12-22T01:49:21.837323+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Amara Okeke-Jones, DOB 1990-05-19, British, Birmingham, primary school teacher, employer Edgbaston Park Primary.\n\nArticle: about Stuart Pemberton, 48, director of Birmingham payday lending company, fraud. No mention of Amara. So not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Stuart Pemberton, director, age 48, not matching name, occupation, etc.\n\nRationale: No identifying details match.\n\nReturn JSON."
+}

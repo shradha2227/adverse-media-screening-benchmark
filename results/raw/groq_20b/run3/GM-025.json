@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-025",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Farid Mansoor as a 38‑year‑old operations manager for Aerotech Matrix FZE, whereas the customer profile lists a 1965‑born Canadian petroleum geologist employed by Athabasca Energy Exploration in Calgary.\",\"rationale\":\"The name matches but age, occupation, employer, and location differ, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Farid Mansoor as a 38‑year‑old operations manager for Aerotech Matrix FZE, whereas the customer profile lists a 1965‑born Canadian petroleum geologist employed by Athabasca Energy Exploration in Calgary.",
+  "rationale": "The name matches but age, occupation, employer, and location differ, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 546,
+ "output_tokens": 232,
+ "reasoning_tokens": 132,
+ "total_tokens": 778,
+ "latency_s": 0.606,
+ "timestamp": "2026-12-22T02:00:46.799474+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described in the profile. The profile: Farid Mansoor, born 1965-09-18, Canadian, Calgary, Petroleum Geologist, employer Athabasca Energy Exploration.\n\nArticle: Farid Mansoor, 38-year-old operations manager for Aerotech Matrix FZE, procurement specialist. Born 1965? 38-year-old in 2025 would be born 1987. So age mismatch. Also occupation and employer mismatch. So it's not the same person. So NO_MATCH. Confidence high. Evidence: age, occupation, employer mismatch. Rationale: details don't match."
+}

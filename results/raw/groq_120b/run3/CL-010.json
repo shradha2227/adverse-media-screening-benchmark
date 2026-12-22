@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-010",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes Kim Do-hyeon as a 40-year-old fund manager born on 13 November 1984 working in Seoul's finance sector, whereas the customer is a ferry engineer born on 27 May 1984 living in Busan and employed by Haeundae Coastal Ferries.\",\"rationale\":\"Key identifiers (date of birth, occupation, city, employer) do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes Kim Do-hyeon as a 40-year-old fund manager born on 13 November 1984 working in Seoul's finance sector, whereas the customer is a ferry engineer born on 27 May 1984 living in Busan and employed by Haeundae Coastal Ferries.",
+  "rationale": "Key identifiers (date of birth, occupation, city, employer) do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 535,
+ "output_tokens": 283,
+ "reasoning_tokens": 162,
+ "total_tokens": 818,
+ "latency_s": 1.062,
+ "timestamp": "2026-12-22T01:53:25.170750+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Kim Do-hyeon, DOB 1984-05-27, nationality South Korean, city Busan, occupation ferry engineer, employer Haeundae Coastal Ferries Co.\n\nArticle: Kim Do-hyeon, 40, fund manager at private equity firm in Seoul, born 13 November 1984. Different occupation, employer, city, DOB mismatch (month/day). Same name and year of birth but different DOB and occupation. The profile says ferry engineer in Busan, not fund manager in Seoul. So not same person. Therefore NO_MATCH. Confidence high, maybe 0.95. Evidence: name same but DOB different, occupation different, location different. Rationale: mismatched details.\n\nReturn JSON."
+}

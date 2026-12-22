@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-030",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions Ebenezer Quaye, a timber exporter, not Kofi Boateng.\",\"rationale\":\"The subject of the article is Ebenezer Quaye, not the customer Kofi Boateng, so it does not match the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions Ebenezer Quaye, a timber exporter, not Kofi Boateng.",
+  "rationale": "The subject of the article is Ebenezer Quaye, not the customer Kofi Boateng, so it does not match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 520,
+ "output_tokens": 151,
+ "reasoning_tokens": 77,
+ "total_tokens": 671,
+ "latency_s": 0.382,
+ "timestamp": "2026-12-22T01:55:56.901821+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer Kofi Boateng. The article is about Ebenezer Quaye, a timber exporter, not Kofi Boateng. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name Ebenezer Quaye, not Kofi Boateng. Rationale: article does not mention Kofi Boateng."
+}

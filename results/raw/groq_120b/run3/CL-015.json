@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-015",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Sophie Delacroix-Martin, 50, CFO of Lyon-based Rhodanis Pharma, and states she has been charged with accounting fraud and misleading investors.\",\"rationale\":\"The article directly accuses the customer of a financial crime, matching her identifying details, so it is adverse media about her.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Sophie Delacroix-Martin, 50, CFO of Lyon-based Rhodanis Pharma, and states she has been charged with accounting fraud and misleading investors.",
+  "rationale": "The article directly accuses the customer of a financial crime, matching her identifying details, so it is adverse media about her."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 540,
+ "output_tokens": 253,
+ "reasoning_tokens": 166,
+ "total_tokens": 793,
+ "latency_s": 3.631,
+ "timestamp": "2026-12-22T01:52:02.663240+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile matches: name Sophie Delacroix-Martin, DOB 1974-11-01, age 50 at 2025-06-30 (born 1974 => 50 turning 51 in Nov 2025, so 50 fits). City Lyon, occupation CFO, employer Rhodanis Pharma S.A. Article: mentions Sophie Delacroix-Martin, 50, CFO of Lyon-based Rhodanis Pharma, charged with accounting fraud. That's financial crime. So MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, position, employer, location, charges.\n\nRationale: article directly accuses the customer of accounting fraud, which is a financial crime.\n\nReturn JSON."
+}

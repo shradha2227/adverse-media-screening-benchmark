@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-025",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Mariana Costa Leal, age 37, a São Paulo investment adviser who worked at Paulista Horizonte Investimentos, and accuses her of running a pyramid scheme, a form of fraud.\",\"rationale\":\"All identifying details match the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Mariana Costa Leal, age 37, a São Paulo investment adviser who worked at Paulista Horizonte Investimentos, and accuses her of running a pyramid scheme, a form of fraud.",
+  "rationale": "All identifying details match the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 235,
+ "reasoning_tokens": 146,
+ "total_tokens": 756,
+ "latency_s": 0.87,
+ "timestamp": "2026-12-22T01:56:30.372020+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Mariana Costa Leal, DOB 1988-03-03, age 37 in 2025 (2025-05-06, age 37 matches birth 1988 => 2025-03-03 would be 37, so yes). City São Paulo matches. Occupation investment adviser matches. Employer Paulista Horizonte Investimentos matches. Article accuses her of running pyramid scheme, which is financial crime (fraud). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, location, accusation. Rationale: matches all identifiers and article accuses of financial crime. Provide JSON."
+}

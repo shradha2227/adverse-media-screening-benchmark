@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-080",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Wenjun Li, a 40‑year‑old Vancouver real estate agent at Fraser Crest Realty, and accuses her of mortgage fraud and laundering the proceeds of crime.\",\"rationale\":\"The identifying details match the customer profile and the article alleges financial crimes, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Wenjun Li, a 40‑year‑old Vancouver real estate agent at Fraser Crest Realty, and accuses her of mortgage fraud and laundering the proceeds of crime.",
+  "rationale": "The identifying details match the customer profile and the article alleges financial crimes, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 514,
+ "output_tokens": 166,
+ "reasoning_tokens": 81,
+ "total_tokens": 680,
+ "latency_s": 4.312,
+ "timestamp": "2026-12-22T01:57:18.399612+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Wenjun Li, matches name, age 40 (born 1984 => in 2025 age 40-41, matches), city Vancouver, occupation real estate agent, employer Fraser Crest Realty. Accuses of mortgage fraud and laundering. That's financial crime. So decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale."
+}

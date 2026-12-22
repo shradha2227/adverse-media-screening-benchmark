@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-038",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article identifies a 58‑year‑old 'Pino Lo Bianco' in Palermo, owner of Edil Conca d'Oro, matching the customer's name, age, city and employer, and accuses him of paying bribes for public‑works contracts.\",\"rationale\":\"All key identifiers align with the customer profile and the article alleges financial crime (bribery), so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article identifies a 58‑year‑old 'Pino Lo Bianco' in Palermo, owner of Edil Conca d'Oro, matching the customer's name, age, city and employer, and accuses him of paying bribes for public‑works contracts.",
+  "rationale": "All key identifiers align with the customer profile and the article alleges financial crime (bribery), so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 532,
+ "output_tokens": 308,
+ "reasoning_tokens": 199,
+ "total_tokens": 840,
+ "latency_s": 0.714,
+ "timestamp": "2026-12-22T01:57:33.400770+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Giuseppe Lo Bianco, DOB 1965-04-30, age 58 in 2024 (2024-04-16). City Palermo, occupation construction company owner, employer Edil Conca d'Oro S.r.l.\n\nArticle: Builder 'Pino' arrested in public works bribery probe. Carabinieri in Palermo arrested a builder known as Pino Lo Bianco, 58, owner of Edil Conca d'Oro, in investigation into bribes paid for public works contracts. That matches name Lo Bianco, age 58, city Palermo, employer Edil Conca d'Oro. The article accuses him of bribery (financial crime). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: mention of name, age, employer, city, bribery.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

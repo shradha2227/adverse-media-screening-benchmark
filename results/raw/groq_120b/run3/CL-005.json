@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-005",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Yoav Mizrahi as a 31-year-old cryptocurrency trader living in Florentin, whereas the customer is a 49-year-old cardiologist employed by Yarkon Heart Institute.\",\"rationale\":\"Age and occupation details do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Yoav Mizrahi as a 31-year-old cryptocurrency trader living in Florentin, whereas the customer is a 49-year-old cardiologist employed by Yarkon Heart Institute.",
+  "rationale": "Age and occupation details do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 529,
+ "output_tokens": 252,
+ "reasoning_tokens": 164,
+ "total_tokens": 781,
+ "latency_s": 0.694,
+ "timestamp": "2026-12-22T01:51:08.492054+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Yoav Mizrahi, DOB 1975-02-01, age would be 49 in 2024. Occupation: Cardiologist, employer Yarkon Heart Institute, city Tel Aviv.\n\nArticle: Yoav Mizrahi, 31, cryptocurrency trader, lives in Florentin, Tel Aviv. Different age (31 vs 49), different occupation (cryptocurrency trader vs cardiologist), employer not matching. Same name and city, but other details mismatch. Likely not the same person. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: age mismatch, occupation mismatch. Rationale: The article describes a 31-year-old crypto trader, not the 49-year-old cardiologist."
+}

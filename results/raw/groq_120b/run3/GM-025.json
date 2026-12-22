@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-025",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes a 38-year-old operations manager for Aerotech Matrix FZE in Singapore, whereas the customer is a 60-year-old petroleum geologist living in Calgary and employed by Athabasca Energy Exploration.\",\"rationale\":\"The mismatched age, occupation, employer, and location indicate the subject in the article is not the same individual as the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes a 38-year-old operations manager for Aerotech Matrix FZE in Singapore, whereas the customer is a 60-year-old petroleum geologist living in Calgary and employed by Athabasca Energy Exploration.",
+  "rationale": "The mismatched age, occupation, employer, and location indicate the subject in the article is not the same individual as the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 546,
+ "output_tokens": 279,
+ "reasoning_tokens": 181,
+ "total_tokens": 825,
+ "latency_s": 0.582,
+ "timestamp": "2026-12-22T02:00:45.751323+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Farid Mansoor, DOB 1965-09-18, age would be 60 in 2025. Occupation petroleum geologist, employer Athabasca Energy Exploration, city Calgary, nationality Canadian.\n\nArticle: Farid Mansoor, 38-year-old, operations manager for Aerotech Matrix FZE, procurement specialist, charges in Singapore. Different age (38 vs 60), different occupation (operations manager procurement vs petroleum geologist), different employer (Aerotech Matrix FZE vs Athabasca Energy Exploration), location (Singapore). Name matches but other details differ significantly. Likely not same person. So decision NO_MATCH. Confidence high, maybe 0.95. Evidence: age, occupation, employer mismatch. Rationale: despite same name, other identifying details don't align, indicating different individual.\n\nReturn JSON."
+}

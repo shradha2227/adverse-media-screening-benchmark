@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-048",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.97,\"evidence\":\"The article names the sole director of Kelana Bullion Trading as M. L. Tan, aged 40, arrested in Kuala Lumpur for an alleged gold investment scam. The customer profile is Tan Mei Ling, born 1986 (age 40 in 2026), a company director of Kelana Bullion Trading in Kuala Lumpur.\",\"rationale\":\"The name, age, occupation, employer, and city all align with the customer, and the article accuses her of a financial crime (fraud).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.97,
+  "evidence": "The article names the sole director of Kelana Bullion Trading as M. L. Tan, aged 40, arrested in Kuala Lumpur for an alleged gold investment scam. The customer profile is Tan Mei Ling, born 1986 (age 40 in 2026), a company director of Kelana Bullion Trading in Kuala Lumpur.",
+  "rationale": "The name, age, occupation, employer, and city all align with the customer, and the article accuses her of a financial crime (fraud)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 320,
+ "reasoning_tokens": 194,
+ "total_tokens": 847,
+ "latency_s": 4.534,
+ "timestamp": "2026-12-22T01:54:20.148229+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Tan Mei Ling, DOB 1986-02-11, age 40 in 2026 (2026-02-11 would be 40). Article: director of Kelana Bullion Trading, identified as M. L. Tan, aged 40, arrested over gold investment scam. Customer is Tan Mei Ling, same surname Tan, same age 40, same company Kelana Bullion Trading, same city Kuala Lumpur. The article uses initials M. L. Tan, could be Mei Ling Tan. So matches. Accusation: gold investment scam, likely fraud. So decision MATCH. Confidence high, maybe 0.97. Evidence: name M. L. Tan, age 40, director of Kelana Bullion Trading, location Kuala Lumpur, matches profile. Rationale: matches identifying details and accusations of fraud. Provide JSON."
+}

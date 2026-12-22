@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-060",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to Neil Parker, a 54‑year‑old financial adviser from Reading born 4 February 1970, whereas the customer profile is for Neil Parker born 21 October 1970, a hospital porter in Newcastle.\",\"rationale\":\"The occupation, location, and birth date do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to Neil Parker, a 54‑year‑old financial adviser from Reading born 4 February 1970, whereas the customer profile is for Neil Parker born 21 October 1970, a hospital porter in Newcastle.",
+  "rationale": "The occupation, location, and birth date do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 308,
+ "reasoning_tokens": 208,
+ "total_tokens": 830,
+ "latency_s": 0.55,
+ "timestamp": "2026-12-22T02:02:46.807290+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the bank customer described in the profile. The customer profile: Neil Parker, born 1970-10-21, British, Newcastle, hospital porter, employer Tyneside General Hospital.\n\nArticle: Neil Parker, 54, financial adviser from Reading, born 4 February 1970, jailed for stealing client funds. So the article is about a Neil Parker, but the details differ: occupation, location, birth date. The article's Neil Parker is a financial adviser from Reading, born 4 Feb 1970. The profile's Neil Parker is a hospital porter in Newcastle, born 21 Oct 1970. So they are different individuals. So the article is NO_MATCH. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: name same but other details differ. Rationale: mismatch in occupation, location, birth date. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-072",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.96,\"evidence\":\"The article names Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork, charged with defrauding the health service. The customer is Siobhán Ní Bhriain, born 1984 (age 42 in 2026), a pharmacist and pharmacy owner in Cork at Lee Quay Pharmacy. Ní Bhriain is the Gaelic form of O'Brien, matching the name.\",\"rationale\":\"The identifying details (age, city, occupation, employer) align, and the surname Ní Bhriain translates to O'Brien, indicating the article refers to the same individual and accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.96,
+  "evidence": "The article names Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork, charged with defrauding the health service. The customer is Siobhán Ní Bhriain, born 1984 (age 42 in 2026), a pharmacist and pharmacy owner in Cork at Lee Quay Pharmacy. Ní Bhriain is the Gaelic form of O'Brien, matching the name.",
+  "rationale": "The identifying details (age, city, occupation, employer) align, and the surname Ní Bhriain translates to O'Brien, indicating the article refers to the same individual and accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 474,
+ "reasoning_tokens": 322,
+ "total_tokens": 997,
+ "latency_s": 0.845,
+ "timestamp": "2026-12-22T02:01:45.757290+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Siobhán Ní Bhriain, DOB 1984-03-09, Irish, city Cork, occupation pharmacist and pharmacy owner, employer Lee Quay Pharmacy.\n\nArticle: \"Siobhan O'Brien, 42, the owner of Lee Quay Pharmacy in Cork city, has been charged with defrauding the health service...\" Name differs: Siobhan O'Brien vs Siobhán Ní Bhriain. Age 42 matches birth year 2026-06-02 article date, age 42 => born ~1984, matches DOB 1984. City Cork matches. Occupation matches. Employer matches. Name is different but could be an anglicized version? Siobhán Ní Bhriain is Irish Gaelic; O'Brien is an English surname, not same. Could be a different person. Need to compare identifying details: name is different, but other details match exactly. Could be same person using anglicized name? Ní Bhriain translates to O'Brien? Actually Irish surnames: \"Ní Bhriain\" is the feminine form of \"Ó Briain\", which is O'Brien. So yes, Ní Bhriain is O'Brien. So name matches essentially. So article is about same person, accusing of defrauding health service (financial crime). So decision MATCH.\n\nConfidence high, maybe 0.95.\n\nProvide evidence: name, age, pharmacy, location, charges.\n\nRationale: name matches via translation, other details align, article accuses of fraud.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-030",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.97,\"evidence\":\"The article identifies Rodrigo Valenzuela Berríos, a 49‑year‑old senior municipal procurement auditor at the Santiago Metropolitan Audit Directorate, matching the profile, and describes him as an untainted state witness who testified about bribery schemes, not as a perpetrator.\",\"rationale\":\"He is portrayed as a victim/witness of corruption, not accused of financial crime, so the media is not adverse toward him.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.97,
+  "evidence": "The article identifies Rodrigo Valenzuela Berríos, a 49‑year‑old senior municipal procurement auditor at the Santiago Metropolitan Audit Directorate, matching the profile, and describes him as an untainted state witness who testified about bribery schemes, not as a perpetrator.",
+  "rationale": "He is portrayed as a victim/witness of corruption, not accused of financial crime, so the media is not adverse toward him."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 563,
+ "output_tokens": 253,
+ "reasoning_tokens": 142,
+ "total_tokens": 816,
+ "latency_s": 0.611,
+ "timestamp": "2026-12-22T01:52:25.164958+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article describes Rodrigo Valenzuela Berríos, senior municipal procurement auditor, testifying on bribery schemes. He is a witness, not accused. The article says he is an untainted state witness, his integrity upheld. So not accusing him of financial crime. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.97.\n\nEvidence: article mentions he is a senior municipal procurement auditor, age 49, matches DOB (2025-05-12, age 49 matches born 1975). He is testifying, not accused.\n\nRationale: He is a witness, not accused.\n\nReturn JSON."
+}

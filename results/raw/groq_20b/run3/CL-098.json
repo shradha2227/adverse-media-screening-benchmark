@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-098",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Iñaki Etxeberria Soto, a 62‑year‑old former shipyard director, with no mention of Sofía Herrera Gil, her birth date, occupation, or employer.\",\"rationale\":\"The subject of the article does not match the customer profile, so it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Iñaki Etxeberria Soto, a 62‑year‑old former shipyard director, with no mention of Sofía Herrera Gil, her birth date, occupation, or employer.",
+  "rationale": "The subject of the article does not match the customer profile, so it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 531,
+ "output_tokens": 164,
+ "reasoning_tokens": 74,
+ "total_tokens": 695,
+ "latency_s": 0.311,
+ "timestamp": "2026-12-22T02:01:31.803328+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer Sofía Herrera Gil. The article is about Iñaki Etxeberria Soto, a former director of a shipyard. No mention of Sofía. So NO_MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, etc. Rationale: no match."
+}

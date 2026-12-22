@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-029",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article identifies Aurelia Vanecková, 42, anti-financial crime lead at Vltava Merchant Partners, and describes her positive role in exposing a sanctions evasion ring.\",\"rationale\":\"The piece praises her actions and does not accuse her of wrongdoing, so it is not adverse media.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article identifies Aurelia Vanecková, 42, anti-financial crime lead at Vltava Merchant Partners, and describes her positive role in exposing a sanctions evasion ring.",
+  "rationale": "The piece praises her actions and does not accuse her of wrongdoing, so it is not adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 555,
+ "output_tokens": 204,
+ "reasoning_tokens": 117,
+ "total_tokens": 759,
+ "latency_s": 0.587,
+ "timestamp": "2026-12-22T02:02:31.805863+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer. The article is about Aurelia Vanecková, a 42-year-old anti-financial crime lead at Vltava Merchant Partners. The article says she discovered a sanctions evasion ring, presented a dossier, prosecutors commended her. This is a positive story, not accusing her of financial crime. So it's NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: mention of her name, age, occupation, employer. Rationale: article praises her, no accusations. So JSON."
+}

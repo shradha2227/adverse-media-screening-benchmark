@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-104",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Mehmet Yalçınkaya, 45, customs broker, Egeport Customs Services, Izmir\",\"rationale\":\"The article matches the customer's name, age, occupation, employer, and location, and accuses him of bribery.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Mehmet Yalçınkaya, 45, customs broker, Egeport Customs Services, Izmir",
+  "rationale": "The article matches the customer's name, age, occupation, employer, and location, and accuses him of bribery."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 543,
+ "output_tokens": 359,
+ "reasoning_tokens": 283,
+ "total_tokens": 902,
+ "latency_s": 0.698,
+ "timestamp": "2026-12-22T02:01:24.302742+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe have customer profile: Mehmet Yalçınkaya, DOB 1980-12-14, Turkish, Izmir, customs broker, employer Egeport Customs Services Ltd.\n\nArticle: Mehmet Yalçınkaya, 45, licensed customs broker working for Egeport Customs Services in Izmir, detained in bribery probe. So matches name, age 45 (DOB 1980-12-14 would be 45 in Feb 2026). City Izmir. Occupation customs broker. Employer Egeport Customs Services. So article is about this customer. It accuses him of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches all identifying details and accuses him of bribery.\n\nReturn JSON: {\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Mehmet Yalçınkaya, 45, customs broker, Egeport Customs Services, Izmir\",\"rationale\":\"The article matches the customer's name, age, occupation, employer, and location, and accuses him of bribery.\"}\n\nMake sure JSON is compact: no spaces after commas? It's okay. Provide exactly that."
+}

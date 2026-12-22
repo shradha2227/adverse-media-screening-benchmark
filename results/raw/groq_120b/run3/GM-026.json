@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-026",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article reports that Ananya Deshmukh, the CTO of Veloce Logic Dynamics, was honored for a green computing initiative and includes no allegations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The content is a positive profile highlighting her professional achievements, with no accusations of financial crime, thus it is not adverse media.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article reports that Ananya Deshmukh, the CTO of Veloce Logic Dynamics, was honored for a green computing initiative and includes no allegations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The content is a positive profile highlighting her professional achievements, with no accusations of financial crime, thus it is not adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 538,
+ "output_tokens": 165,
+ "reasoning_tokens": 67,
+ "total_tokens": 703,
+ "latency_s": 0.584,
+ "timestamp": "2026-12-22T01:50:06.837190+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is a positive story, no accusations of financial crime. So decision NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions her being honored, no accusations. Rationale: article is about her achievements, no financial crime."
+}

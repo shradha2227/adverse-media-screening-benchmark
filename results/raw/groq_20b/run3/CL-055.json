@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-055",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Bernhard Kogler, 48, site manager at Murtal Bau in Graz, accused of bribing building inspectors\",\"rationale\":\"The article directly accuses the customer of bribery, matching all identifying details.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Bernhard Kogler, 48, site manager at Murtal Bau in Graz, accused of bribing building inspectors",
+  "rationale": "The article directly accuses the customer of bribery, matching all identifying details."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 534,
+ "output_tokens": 181,
+ "reasoning_tokens": 112,
+ "total_tokens": 715,
+ "latency_s": 0.375,
+ "timestamp": "2026-12-22T02:01:01.800560+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. The article is about Bernhard Kogler, matches name, age 48 (born 1977, article 2025, age 48). City Graz, occupation construction site manager, employer Murtal Bau GmbH. The article accuses him of bribery. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article accuses him of bribery. Provide JSON. Ensure compact JSON."
+}

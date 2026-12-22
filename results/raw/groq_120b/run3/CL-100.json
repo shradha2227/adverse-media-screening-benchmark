@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-100",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Ingrid Solheim, age 46, CFO of Bergen-based Fjordlaks Holding, matching the profile's name, birth year, city, occupation, and employer, and accuses her of gross fraud against lenders.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Ingrid Solheim, age 46, CFO of Bergen-based Fjordlaks Holding, matching the profile's name, birth year, city, occupation, and employer, and accuses her of gross fraud against lenders.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 192,
+ "reasoning_tokens": 95,
+ "total_tokens": 715,
+ "latency_s": 4.03,
+ "timestamp": "2026-12-22T01:55:37.866563+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Ingrid Solheim, CFO of Fjordlaks Holding, matches profile: name, age 46 (born 1979 => in 2025 age 46), city Bergen, occupation CFO, employer Fjordlaks Holding. Accused of fraud. So it's MATCH. Provide confidence high, e.g., 0.99. Evidence: article details. Rationale: matches details and accusations. Provide JSON compact."
+}

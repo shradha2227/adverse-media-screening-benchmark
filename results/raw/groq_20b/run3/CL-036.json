@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-036",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, accused of bribing council officials; matches name, age, occupation, employer, and city of Francisco Javier Ruiz Ortega\",\"rationale\":\"The article refers to the same individual with matching personal and professional details and accuses him of bribery, qualifying as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, accused of bribing council officials; matches name, age, occupation, employer, and city of Francisco Javier Ruiz Ortega",
+  "rationale": "The article refers to the same individual with matching personal and professional details and accuses him of bribery, qualifying as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 531,
+ "output_tokens": 358,
+ "reasoning_tokens": 261,
+ "total_tokens": 889,
+ "latency_s": 1.48,
+ "timestamp": "2026-12-22T02:04:01.810284+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. Customer: Francisco Javier Ruiz Ortega, born 1976-09-28, Spanish, Seville, Business development director, employer Bética Solar S.L.\n\nArticle: \"Solar executive 'Paco' Ruiz investigated for bribing council officials\". Body: \"Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar, for allegedly bribing local officials to speed up planning permits.\" So Paco Ruiz is likely Francisco Javier Ruiz Ortega. Age: 48 in 2025 would be born 1977? Actually 2025-04-08, age 48 means born around 1976-1977. The profile says born 1976-09-28, age 48 in April 2025 would be 48 (since 2025-04-08 minus 1976-09-28 is 48 years 6 months). So matches. Occupation matches. Employer matches. So article is about this customer and accuses them of bribery. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer. Rationale: article matches all identifying details and accuses them of bribery. Provide JSON."
+}

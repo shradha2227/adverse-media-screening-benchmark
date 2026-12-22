@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-074",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Rania Haddad, age 49, owner of Haddad Exchange Bureau in Beirut, matching the profile, and accuses her of moving funds for a blacklisted armed group, a financial crime sanction violation.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Rania Haddad, age 49, owner of Haddad Exchange Bureau in Beirut, matching the profile, and accuses her of moving funds for a blacklisted armed group, a financial crime sanction violation.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 525,
+ "output_tokens": 271,
+ "reasoning_tokens": 178,
+ "total_tokens": 796,
+ "latency_s": 0.731,
+ "timestamp": "2026-12-22T01:56:37.872638+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile: Rania Haddad, DOB 1976-02-08, age 49 in 2025 (makes sense). City Beirut, occupation money exchange owner, employer Haddad Exchange Bureau S.A.L.\n\nArticle: \"Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, has been placed on a sanctions list for allegedly moving money on behalf of a designated armed group.\" This matches name, age, city, occupation, employer. Accuses of financial crime (sanctions evasion, moving money for designated group). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, owner of Haddad Exchange Bureau, location Beirut, sanctions for moving money.\n\nRationale: matches all identifiers and accusations.\n\nReturn JSON."
+}

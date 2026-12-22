@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-006",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article describes a 55-year-old agent named Bobby Callister at Moreton Bay Property Group in Brisbane, matching the customer's age, name (Robert James Callister, known as Bobby), occupation, and employer, and accuses him of fraud involving rental deposits.\",\"rationale\":\"The identifying details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article describes a 55-year-old agent named Bobby Callister at Moreton Bay Property Group in Brisbane, matching the customer's age, name (Robert James Callister, known as Bobby), occupation, and employer, and accuses him of fraud involving rental deposits.",
+  "rationale": "The identifying details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 533,
+ "output_tokens": 279,
+ "reasoning_tokens": 175,
+ "total_tokens": 812,
+ "latency_s": 0.51,
+ "timestamp": "2026-12-22T01:58:33.406189+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Robert James Callister, DOB 1969-08-02, age would be 55 in 2025 (2025-1969=56, but birthday Aug 2, article published Feb 17 2025, so he is still 55). City Brisbane, occupation real estate agent, employer Moreton Bay Property Group. Article: \"Agent known as 'Bobby' accused of skimming rental deposits\". 55-year-old agent at Moreton Bay Property Group, known as Bobby Callister, charged with fraud. That matches. So decision MATCH. Confidence high, maybe 0.99. Evidence: age 55, employer, name Bobby Callister, real estate agent, location Brisbane. Rationale: matches profile and accusations of fraud."
+}

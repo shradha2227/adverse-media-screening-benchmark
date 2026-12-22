@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-094",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Maria Rossi as a 78‑year‑old retired seamstress, whereas the customer is a 35‑year‑old accountant employed at Studio Contabile Po S.r.l.; the age and occupation do not match the profile despite sharing the same name and city.\",\"rationale\":\"Because the age and occupation differ, the article is about a different Maria Rossi, so it is not a match to the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Maria Rossi as a 78‑year‑old retired seamstress, whereas the customer is a 35‑year‑old accountant employed at Studio Contabile Po S.r.l.; the age and occupation do not match the profile despite sharing the same name and city.",
+  "rationale": "Because the age and occupation differ, the article is about a different Maria Rossi, so it is not a match to the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 278,
+ "reasoning_tokens": 168,
+ "total_tokens": 787,
+ "latency_s": 0.501,
+ "timestamp": "2026-12-22T01:58:25.905925+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Maria Rossi, DOB 1990-06-22, age 35 in 2025, lives in Turin, occupation accountant, employer Studio Contabile Po S.r.l.\n\nArticle: Maria Rossi, 78, retired seamstress, convicted of benefit fraud. Different age (78 vs 35), different occupation (seamstress vs accountant), also retired vs employed. Same name and city Turin, but age mismatch suggests different person. So NO_MATCH. Not about financial crime? It is about financial crime (fraud) but not the same person. So decision NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nProvide evidence: name matches but age, occupation, employer differ.\n\nRationale: Age and occupation mismatch indicate different individual.\n\nReturn JSON."
+}

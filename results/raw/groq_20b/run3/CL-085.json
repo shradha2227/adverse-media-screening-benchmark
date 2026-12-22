@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-085",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Tomasz Wielgosz, 46, a logistics manager at Baltora Freight in Gdańsk, and accuses him of fraud involving fictitious invoices.\",\"rationale\":\"The article directly refers to the customer by name, age, occupation, employer, and location, and charges him with financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Tomasz Wielgosz, 46, a logistics manager at Baltora Freight in Gdańsk, and accuses him of fraud involving fictitious invoices.",
+  "rationale": "The article directly refers to the customer by name, age, occupation, employer, and location, and charges him with financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 550,
+ "output_tokens": 253,
+ "reasoning_tokens": 159,
+ "total_tokens": 803,
+ "latency_s": 0.594,
+ "timestamp": "2026-12-22T01:56:04.402336+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Tomasz Wielgosz, 46, logistics manager at Baltora Freight, charged with fraud. The customer profile: Tomasz Wielgosz, born 1978-04-11 (so age 46 in 2025). City: Gdańsk. Occupation: Logistics manager. Employer: Baltora Freight Sp. z o.o. The article says \"Baltora Freight\" (likely same). So it's a match. It's adverse: it accuses him of fraud. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches profile and accuses him of fraud. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-055",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Bernhard Kogler, age 48, a site manager at Murtal Bau in Graz, and accuses him of bribing municipal inspectors; these details match the customer's name, age, occupation, employer, and city.\",\"rationale\":\"The identified individual is the same as the customer and is accused of bribery, which is a financial crime, so the article is adverse media about the customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Bernhard Kogler, age 48, a site manager at Murtal Bau in Graz, and accuses him of bribing municipal inspectors; these details match the customer's name, age, occupation, employer, and city.",
+  "rationale": "The identified individual is the same as the customer and is accused of bribery, which is a financial crime, so the article is adverse media about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 534,
+ "output_tokens": 293,
+ "reasoning_tokens": 184,
+ "total_tokens": 827,
+ "latency_s": 0.707,
+ "timestamp": "2026-12-22T02:01:00.752505+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer profile: Bernhard Kogler, DOB 1977-05-04, Austrian, city Graz, occupation construction site manager, employer Murtal Bau GmbH.\n\nArticle: \"Bernhard Kogler, 48, a site manager at construction company Murtal Bau in Graz, went on trial ... accused of bribing two municipal building inspectors.\" Age 48 matches birth year 1977 (2025-11-07, age 48). City Graz, employer Murtal Bau, occupation site manager. So matches. Accused of bribery, which is a financial crime (bribery). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, occupation, employer, city, accusations.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

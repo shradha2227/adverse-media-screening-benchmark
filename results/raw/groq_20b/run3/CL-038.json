@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-038",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"Pino Lo Bianco, 58, owner of Edil Conca d'Oro, arrested in Palermo for bribery; matches Giuseppe Lo Bianco (born 1965, Palermo, construction company owner, employer Edil Conca d'Oro).\",\"rationale\":\"The article refers to the same individual by nickname, location, age, and employer, and accuses him of financial crime (bribery).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "Pino Lo Bianco, 58, owner of Edil Conca d'Oro, arrested in Palermo for bribery; matches Giuseppe Lo Bianco (born 1965, Palermo, construction company owner, employer Edil Conca d'Oro).",
+  "rationale": "The article refers to the same individual by nickname, location, age, and employer, and accuses him of financial crime (bribery)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 532,
+ "output_tokens": 318,
+ "reasoning_tokens": 209,
+ "total_tokens": 850,
+ "latency_s": 0.688,
+ "timestamp": "2026-12-22T01:57:37.715864+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. Customer: Giuseppe Lo Bianco, born 1965-04-30, Italian, Palermo, construction company owner, employer Edil Conca d'Oro S.r.l.\n\nArticle: builder 'Pino' Lo Bianco, 58, owner of Edil Conca d'Oro, arrested in bribery probe. Age 58 in 2024 => born ~1966. That matches roughly. Name: Pino Lo Bianco vs Giuseppe Lo Bianco. Pino could be nickname for Giuseppe. The article says \"Pino Lo Bianco\" and \"owner of Edil Conca d'Oro\". That matches employer. City: Palermo. So it's the same person. The article accuses him of bribery. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.95. Evidence: name, age, employer, city. Rationale: article matches profile and accuses him of bribery. Provide JSON."
+}

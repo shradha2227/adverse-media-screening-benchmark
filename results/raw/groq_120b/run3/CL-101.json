@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-101",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Hannah Feldmann, age 35, founder and managing director of Mainbit Exchange in Frankfurt, and states she has been charged with commercial fraud and money laundering.\",\"rationale\":\"The identified individual matches the customer profile and is accused of financial crimes, making this adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Hannah Feldmann, age 35, founder and managing director of Mainbit Exchange in Frankfurt, and states she has been charged with commercial fraud and money laundering.",
+  "rationale": "The identified individual matches the customer profile and is accused of financial crimes, making this adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 173,
+ "reasoning_tokens": 92,
+ "total_tokens": 693,
+ "latency_s": 0.829,
+ "timestamp": "2026-12-22T01:55:15.364150+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article is about Hannah Feldmann, matches name, age 35 (born 1990 => in 2025 age 35). City Frankfurt, occupation founder of Mainbit Exchange. Accused of fraud and money laundering. So it's adverse media about the customer. Decision: MATCH. Confidence high, maybe 0.99. Evidence: article mentions charges, etc. Rationale: matches details and accusations. Provide JSON."
+}

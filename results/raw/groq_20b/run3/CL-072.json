@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-072",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork city, matches the profile’s age, occupation, employer and city; the article accuses her of defrauding the health service.\",\"rationale\":\"The article describes a Cork pharmacist who owns Lee Quay Pharmacy and is charged with financial crime, matching all key identifying details of the customer profile, indicating adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork city, matches the profile’s age, occupation, employer and city; the article accuses her of defrauding the health service.",
+  "rationale": "The article describes a Cork pharmacist who owns Lee Quay Pharmacy and is charged with financial crime, matching all key identifying details of the customer profile, indicating adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 523,
+ "output_tokens": 491,
+ "reasoning_tokens": 387,
+ "total_tokens": 1014,
+ "latency_s": 0.643,
+ "timestamp": "2026-12-22T02:01:46.805334+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Siobhán Ní Bhriain, born 1984-03-09, Irish, Cork, pharmacist and pharmacy owner, employer: Lee Quay Pharmacy.\n\nArticle: \"Siobhan O'Brien, 42, owner of Lee Quay Pharmacy in Cork city, charged with defrauding health service.\" The name is slightly different: Siobhan O'Brien vs Siobhán Ní Bhriain. The article says 42, but the profile says born 1984-03-09, so in 2026-06-02, age would be 42 (2026-1984=42). So age matches. The city matches: Cork. Occupation matches: pharmacist and pharmacy owner. Employer matches: Lee Quay Pharmacy. The name is different: O'Brien vs Ní Bhriain. But could be anglicized? The article uses \"Siobhan O'Brien\" which could be a different person. The profile name is \"Siobhán Ní Bhriain\". In Irish, \"Ní Bhriain\" could be anglicized as \"O'Brien\"? Actually \"Ní Bhriain\" means \"daughter of Brian\". \"O'Brien\" is \"Ó Briain\". They are similar but not identical. However, the article says \"Siobhan O'Brien\" which could be a different person. But the rest of details match exactly: age, occupation, employer, city. So likely it's the same person. The article is about a pharmacist charged with defrauding health service. That is financial crime. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.95. Evidence: name, age, city, occupation, employer. Rationale: The article matches the profile details except for name variation, but other details confirm identity. So MATCH."
+}

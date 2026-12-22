@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-074",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, sanctioned for moving funds to a designated armed group; matches name, age, occupation, employer in profile\",\"rationale\":\"The article directly refers to the customer by name, age, occupation, and employer, and accuses her of financial crime (sanctions violation).\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, sanctioned for moving funds to a designated armed group; matches name, age, occupation, employer in profile",
+  "rationale": "The article directly refers to the customer by name, age, occupation, and employer, and accuses her of financial crime (sanctions violation)."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 525,
+ "output_tokens": 271,
+ "reasoning_tokens": 177,
+ "total_tokens": 796,
+ "latency_s": 6.207,
+ "timestamp": "2026-12-22T01:57:04.687546+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Rania Haddad, born 1976-02-08, Lebanese, Beirut, money exchange owner, employer Haddad Exchange Bureau S.A.L.\n\nArticle: Rania Haddad, 49, owner of Haddad Exchange Bureau in Beirut, sanctioned for moving funds to blacklisted group. That matches name, age 49 (born 1976 would be 49 in 2025). Occupation matches. Employer matches. So article is about this customer. It accuses her of financial crime: moving money on behalf of designated armed group, sanctions. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, sanctions. Rationale: article matches profile and accuses of financial crime. Provide JSON."
+}

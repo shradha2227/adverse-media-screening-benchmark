@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-089",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to a 63‑year‑old Athens shipowner named Nikolaos Georgiou, while the customer is a 36‑year‑old hotel chef in Athens; occupations, age, and employer differ despite the same name.\",\"rationale\":\"Key identifiers (age and occupation) do not match the customer profile, indicating the article is about a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to a 63‑year‑old Athens shipowner named Nikolaos Georgiou, while the customer is a 36‑year‑old hotel chef in Athens; occupations, age, and employer differ despite the same name.",
+  "rationale": "Key identifiers (age and occupation) do not match the customer profile, indicating the article is about a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 274,
+ "reasoning_tokens": 175,
+ "total_tokens": 790,
+ "latency_s": 0.697,
+ "timestamp": "2026-12-22T01:49:46.693142+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article matches the customer profile. Customer: Nikolaos Georgiou, DOB 1990-03-03, age would be 36 in 2026. Occupation hotel chef, employer Acropolis View Hotel, city Athens.\n\nArticle: Athens shipowner Nikolaos Georgiou, 63, charged with sanctions oil transfers. Occupation shipowner, age 63, different. Name matches but age and occupation differ. Could be different person with same name. The profile says hotel chef, not shipowner. So likely NO_MATCH. The article accuses someone of financial crime, but not this customer. So decision NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nProvide evidence: name matches but age 63 vs 36, occupation shipowner vs chef, employer not same.\n\nRationale: mismatch in key identifiers.\n\nReturn JSON."
+}

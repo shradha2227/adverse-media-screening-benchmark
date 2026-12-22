@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-079",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes Jens Hartmann born 2 September 1980, a car dealer living in Dresden, whereas the customer is born 19 July 1980, lives in Cologne, works as a logistics coordinator for Rheinfracht Spedition GmbH.\",\"rationale\":\"Key identifiers (date of birth, city, occupation, employer) do not match the customer profile, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes Jens Hartmann born 2 September 1980, a car dealer living in Dresden, whereas the customer is born 19 July 1980, lives in Cologne, works as a logistics coordinator for Rheinfracht Spedition GmbH.",
+  "rationale": "Key identifiers (date of birth, city, occupation, employer) do not match the customer profile, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 527,
+ "output_tokens": 275,
+ "reasoning_tokens": 171,
+ "total_tokens": 802,
+ "latency_s": 0.765,
+ "timestamp": "2026-12-22T01:52:55.168424+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Jens Hartmann, DOB 1980-07-19, city Cologne, occupation logistics coordinator, employer Rheinfracht Spedition GmbH.\n\nArticle: Jens Hartmann, 44, born 2 September 1980, owns used car dealership in Dresden, lives in Dresden all his life, charged with VAT fraud.\n\nDifferences: DOB mismatch (profile 19 July vs article 2 Sep). City mismatch (Cologne vs Dresden). Occupation mismatch (logistics coordinator vs car dealer). Employer mismatch. Name same but other details differ. Likely not same person. So decision NO_MATCH. Confidence high, maybe 0.95.\n\nEvidence: name same but DOB, city, occupation differ. Rationale: mismatched identifying details indicate different individual.\n\nReturn JSON."
+}

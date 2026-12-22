@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-077",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article names Katarzyna Nowakowska but gives a birthdate of 3 November 1985, describes her as an accountant at a construction company, whereas the customer was born 1978-02-14, is a pharmacist at Apteka Mokotów Sp. z o.o.\",\"rationale\":\"Key identifiers (date of birth, occupation, employer) do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article names Katarzyna Nowakowska but gives a birthdate of 3 November 1985, describes her as an accountant at a construction company, whereas the customer was born 1978-02-14, is a pharmacist at Apteka Mokotów Sp. z o.o.",
+  "rationale": "Key identifiers (date of birth, occupation, employer) do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 519,
+ "output_tokens": 295,
+ "reasoning_tokens": 178,
+ "total_tokens": 814,
+ "latency_s": 5.294,
+ "timestamp": "2026-12-22T01:50:45.990289+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Katarzyna Nowakowska, DOB 1978-02-14, nationality Polish, city Warsaw, occupation Pharmacist, employer Apteka Mokotów Sp. z o.o.\n\nArticle: mentions Katarzyna Nowakowska, born 3 November 1985, accountant at a construction company in Wola district, charged with invoice fraud. So name matches but DOB differs (1978 vs 1985). Occupation differs (pharmacist vs accountant). Employer differs. So not same person. Therefore NO_MATCH. It's about a person with same name but different details, so not the customer. Decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: name matches but DOB, occupation, employer differ. Rationale: mismatched identifying details.\n\nReturn JSON."
+}

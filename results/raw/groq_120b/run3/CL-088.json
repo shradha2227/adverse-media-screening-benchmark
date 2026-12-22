@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-088",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article identifies Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, age 35, matching the profile, and credits her with uncovering a money‑laundering network; it praises her actions and includes no accusation of wrongdoing against her.\",\"rationale\":\"The piece is about the customer but portrays her positively as a whistleblower, not as a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article identifies Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino, age 35, matching the profile, and credits her with uncovering a money‑laundering network; it praises her actions and includes no accusation of wrongdoing against her.",
+  "rationale": "The piece is about the customer but portrays her positively as a whistleblower, not as a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 520,
+ "output_tokens": 250,
+ "reasoning_tokens": 139,
+ "total_tokens": 770,
+ "latency_s": 0.663,
+ "timestamp": "2026-12-22T01:55:30.365537+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article mentions Ana Lucía Paredes, compliance analyst at Banco Pacífico Andino, age 35, matches DOB 1990-05-08 (in 2025 she would be 35). It describes her as credited by prosecutors with uncovering a money laundering network. She is not accused of wrongdoing; she is praised for uncovering. So it's about the customer but not accusing them of financial crime. That is NOT_ADVERSE. Provide confidence high, e.g., 0.98. Evidence: article says she uncovered network, praised, not accused. Rationale: she is not accused."
+}

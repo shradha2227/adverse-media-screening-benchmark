@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-045",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article describes Tomás Ó Dálaigh, a retired Garda detective from Limerick, publishing a memoir about his investigations into fraud, money laundering and bribery, highlighting his role as an investigator and helping recover stolen savings.\",\"rationale\":\"The piece is about the customer but portrays him positively as a former investigator; it does not accuse him of any financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article describes Tomás Ó Dálaigh, a retired Garda detective from Limerick, publishing a memoir about his investigations into fraud, money laundering and bribery, highlighting his role as an investigator and helping recover stolen savings.",
+  "rationale": "The piece is about the customer but portrays him positively as a former investigator; it does not accuse him of any financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 523,
+ "output_tokens": 255,
+ "reasoning_tokens": 155,
+ "total_tokens": 778,
+ "latency_s": 0.875,
+ "timestamp": "2026-12-22T01:59:03.408057+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. Customer: Tomás Ó Dálaigh, born 1964-02-07, age 60 in 2024 (makes sense). Occupation retired police detective, city Limerick. Article: about retired detective publishes memoir of fraud investigations. It describes his work investigating fraud, money laundering, bribery. He is not accused of wrongdoing; he is the investigator. So it's about the customer but does not accuse them of financial crime. That is NOT_ADVERSE.\n\nThus decision NOT_ADVERSE. Confidence high, maybe 0.98. Evidence: article mentions his memoir, his role as investigator, not accused. Rationale: article portrays him positively, not adverse.\n\nReturn JSON."
+}

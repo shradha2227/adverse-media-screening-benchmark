@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-027",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions only Petteri Salonen and Riikka Aaltonen, with no reference to Mikael Virtanen.\",\"rationale\":\"The customer’s name, occupation, and employer are not present in the article, so it does not pertain to him.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions only Petteri Salonen and Riikka Aaltonen, with no reference to Mikael Virtanen.",
+  "rationale": "The customer’s name, occupation, and employer are not present in the article, so it does not pertain to him."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 521,
+ "output_tokens": 157,
+ "reasoning_tokens": 80,
+ "total_tokens": 678,
+ "latency_s": 0.458,
+ "timestamp": "2026-12-22T02:03:54.309282+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer Mikael Virtanen. The article is about two partners of a Helsinki investment firm, Petteri Salonen and Riikka Aaltonen. No mention of Mikael Virtanen. So it's NO_MATCH. Confidence high, maybe 0.99. Evidence: names not matching. Rationale: article does not mention the customer."
+}

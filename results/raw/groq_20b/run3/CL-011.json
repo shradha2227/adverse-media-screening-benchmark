@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-011",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Article mentions Ilse van den Broek, 33, Ghent pastry chef, runs kitchen at Patisserie Leiezoet, winning gold at European pastry championship.\",\"rationale\":\"The article is a positive profile of the customer’s culinary achievement and contains no allegations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Article mentions Ilse van den Broek, 33, Ghent pastry chef, runs kitchen at Patisserie Leiezoet, winning gold at European pastry championship.",
+  "rationale": "The article is a positive profile of the customer’s culinary achievement and contains no allegations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 533,
+ "output_tokens": 165,
+ "reasoning_tokens": 81,
+ "total_tokens": 698,
+ "latency_s": 0.703,
+ "timestamp": "2026-12-22T01:57:52.717044+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Ilse van den Broek, a pastry chef, winning a championship. No accusations of financial crime. So it's NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article mentions name, age, city, occupation, employer. Rationale: positive story, no financial crime. Provide JSON."
+}

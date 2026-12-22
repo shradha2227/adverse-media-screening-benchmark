@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-049",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article mentions a Kwabena Owusu aged 69, a retired schoolteacher and council adviser, whereas the customer profile is a 1988-born mobile phone retailer employed by Owusu Mobile World.\",\"rationale\":\"The name matches but the age, occupation, and employer differ, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article mentions a Kwabena Owusu aged 69, a retired schoolteacher and council adviser, whereas the customer profile is a 1988-born mobile phone retailer employed by Owusu Mobile World.",
+  "rationale": "The name matches but the age, occupation, and employer differ, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 284,
+ "reasoning_tokens": 197,
+ "total_tokens": 806,
+ "latency_s": 3.421,
+ "timestamp": "2026-12-22T01:59:54.294992+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Kwabena Owusu, born 1988-11-11, Ghanaian, Kumasi, mobile phone retailer, employer Owusu Mobile World.\n\nArticle: \"Kwabena Owusu, 69, a long-serving adviser to a traditional council near Kumasi, has been charged with defrauding buyers of stool land.\" So the article is about a Kwabena Owusu, but age 69, retired schoolteacher, adviser. The profile says 1988-11-11, so age 37 or 38 in 2026. So it's a different person. So NO_MATCH. The article accuses him of financial crime. So decision: NO_MATCH. Confidence high, maybe 0.99. Evidence: name matches but age, occupation, employer differ. Rationale: The article refers to a different Kwabena Owusu. So JSON."
+}

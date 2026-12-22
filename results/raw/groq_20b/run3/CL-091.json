@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-091",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Elena Popescu, 47, head of building permits at a Bucharest town hall, born 2 October 1976, whereas the customer is a dentist born 14 June 1976 in Timișoara.\",\"rationale\":\"The article describes a different individual with the same name but different birth date, occupation, and location, so it does not pertain to the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Elena Popescu, 47, head of building permits at a Bucharest town hall, born 2 October 1976, whereas the customer is a dentist born 14 June 1976 in Timișoara.",
+  "rationale": "The article describes a different individual with the same name but different birth date, occupation, and location, so it does not pertain to the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 536,
+ "output_tokens": 285,
+ "reasoning_tokens": 176,
+ "total_tokens": 821,
+ "latency_s": 0.526,
+ "timestamp": "2026-12-22T01:56:26.904466+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the bank customer described in the profile. The customer profile: Elena Popescu, born 1976-06-14, Romanian, Timișoara, dentist, employer Clinica Dentară Bega.\n\nArticle: about a Bucharest official named Elena Popescu, 47, head of building permits at a Bucharest district town hall, charged with bribery. Date of birth recorded as 2 October 1976. So the article refers to a different person: same name but different occupation, location, DOB. The article is about a different person. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: name same but DOB different, occupation different, city different. Rationale: The article refers to a different Elena Popescu. So NO_MATCH.\n\nReturn JSON."
+}

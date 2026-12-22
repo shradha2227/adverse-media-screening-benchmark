@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-020",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"Name matches but age (32 vs 48), occupation (nightlife entrepreneur vs network architect), city (Cali vs Bogotá), and employer (Grupo Sonero Cali vs Andina Telecomunicaciones) differ.\",\"rationale\":\"The article refers to a different individual with the same name, not the bank customer described in the profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "Name matches but age (32 vs 48), occupation (nightlife entrepreneur vs network architect), city (Cali vs Bogotá), and employer (Grupo Sonero Cali vs Andina Telecomunicaciones) differ.",
+  "rationale": "The article refers to a different individual with the same name, not the bank customer described in the profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 547,
+ "output_tokens": 383,
+ "reasoning_tokens": 292,
+ "total_tokens": 930,
+ "latency_s": 0.667,
+ "timestamp": "2026-12-22T02:03:46.807911+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is about the customer described. The customer profile: Marisol Gómez Cárdenas, born 1975-09-22, Colombian, Bogotá, Network Architect, employer Andina Telecomunicaciones.\n\nArticle: \"Cali Nightlife Operator Marisol Gómez Cárdenas Indicted for Money Laundering\". It says 32-year-old nightlife entrepreneur, indicted for money laundering. The article says she is a nightlife operator, not a network architect. Also mentions her firm Grupo Sonero Cali. The article is about a different person? The name matches exactly: Marisol Gómez Cárdenas. But the occupation and employer differ. The article says she is a nightlife entrepreneur, not a network architect. Also the city: Cali. The profile says Bogotá. The article says she was arrested at her suburban villa. The article says she is 32-year-old. The profile says born 1975-09-22. In 2024, she would be 48 or 49. So the age mismatch. So likely it's a different person with same name. So NO_MATCH. The article accuses her of money laundering. But it's not the same person. So decision: NO_MATCH. Confidence maybe 0.95. Evidence: name matches but age, occupation, city, employer mismatch. Rationale: The article refers to a different Marisol Gómez Cárdenas. So NO_MATCH."
+}

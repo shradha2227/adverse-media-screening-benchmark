@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-067",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses former adviser Ifeanyi Obiora, age 50, charged with laundering oil revenues, with no mention of Babajide Coker or any matching personal details.\",\"rationale\":\"The subject of the article does not match the customer's name, age, occupation, or employer, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses former adviser Ifeanyi Obiora, age 50, charged with laundering oil revenues, with no mention of Babajide Coker or any matching personal details.",
+  "rationale": "The subject of the article does not match the customer's name, age, occupation, or employer, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 526,
+ "output_tokens": 235,
+ "reasoning_tokens": 144,
+ "total_tokens": 761,
+ "latency_s": 0.457,
+ "timestamp": "2026-12-22T01:48:43.631131+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Babajide Coker, born 1982-04-09, Nigerian, city Port Harcourt, occupation petroleum engineer, employer Bonny Delta Energy Services Ltd.\n\nArticle: about Ifeanyi Obiora, former special adviser, 50, charged with laundering oil revenues. No mention of Babajide Coker. So not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Ifeanyi Obiora, not Babajide Coker.\n\nRationale: No matching identifiers.\n\nReturn JSON."
+}

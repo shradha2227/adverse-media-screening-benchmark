@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-028",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article reports that Gonzalo Echeverría, a 36‑year‑old managing architect at Cordillera Urbanismo, was awarded a design contract for the Recoleta Civic Center; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.\",\"rationale\":\"The piece highlights a professional accomplishment and contains no adverse allegations, so it is not adverse media concerning the customer.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article reports that Gonzalo Echeverría, a 36‑year‑old managing architect at Cordillera Urbanismo, was awarded a design contract for the Recoleta Civic Center; it contains no accusations of fraud, money laundering, sanctions evasion, or bribery.",
+  "rationale": "The piece highlights a professional accomplishment and contains no adverse allegations, so it is not adverse media concerning the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 546,
+ "output_tokens": 192,
+ "reasoning_tokens": 84,
+ "total_tokens": 738,
+ "latency_s": 0.421,
+ "timestamp": "2026-12-22T01:57:40.901288+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Gonzalo Echeverría unveiling winning design for community center. No accusation of financial crime. It's positive. So decision NOT_ADVERSE. Confidence high, maybe 0.98. Evidence: article mentions design contract, 36-year-old managing architect, etc. Rationale: article is about professional achievement, no allegations."
+}

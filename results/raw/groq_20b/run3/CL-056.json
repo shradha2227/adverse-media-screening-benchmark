@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-056",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Aroha Ngata-Williams, 36, a teacher at Te Puna Primary School in Rotorua, matching the customer profile, and describes her award as a positive achievement.\",\"rationale\":\"The article is a positive feature about the customer’s teaching award and contains no accusations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Aroha Ngata-Williams, 36, a teacher at Te Puna Primary School in Rotorua, matching the customer profile, and describes her award as a positive achievement.",
+  "rationale": "The article is a positive feature about the customer’s teaching award and contains no accusations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 529,
+ "output_tokens": 159,
+ "reasoning_tokens": 70,
+ "total_tokens": 688,
+ "latency_s": 0.302,
+ "timestamp": "2026-12-22T02:03:01.407450+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is positive, about teacher award. So it's NOT_ADVERSE. Provide JSON with decision, confidence, evidence, rationale. Confidence maybe 0.99. Evidence: name, age, occupation, employer match. Rationale: positive story, no accusations. Provide JSON."
+}

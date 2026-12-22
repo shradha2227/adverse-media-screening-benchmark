@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-063",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for arranging sale of cargo ships to a buyer acting for a sanctioned company.\",\"rationale\":\"The article refers to Jonathan Peter Ashworth by name, age, occupation, employer, and location, and accuses him of sanctions‑breaching financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for arranging sale of cargo ships to a buyer acting for a sanctioned company.",
+  "rationale": "The article refers to Jonathan Peter Ashworth by name, age, occupation, employer, and location, and accuses him of sanctions‑breaching financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 521,
+ "output_tokens": 293,
+ "reasoning_tokens": 200,
+ "total_tokens": 814,
+ "latency_s": 0.739,
+ "timestamp": "2026-12-22T02:04:24.306984+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The customer profile: Jonathan Peter Ashworth, born 1963-10-12, British, city Southampton, occupation Chairman, employer Ashworth Marine Brokers Ltd.\n\nArticle: J.P. Ashworth, 60, chairman of Southampton-based Ashworth Marine Brokers, fined for sanctions breach. Age 60 in 2024 matches birth 1963-10-12 (makes 60). Occupation matches. Employer matches. So article is about him. It accuses him of financial crime: sanctions breach. So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article: name J.P. Ashworth, age 60, chairman of Southampton-based Ashworth Marine Brokers, fined for arranging sale of cargo ships to buyer acting for sanctioned company, etc. Rationale: matches name, age, occupation, employer, location, and article accuses him of financial crime. So produce JSON."
+}

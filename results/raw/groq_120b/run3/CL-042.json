@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-042",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article mentions Public prosecutor Helena Vasquez Moreira, 45, leading a money‑laundering prosecution and being praised for her work; it does not accuse her of any financial crime.\",\"rationale\":\"The piece is about her professional actions in prosecuting others, not alleging wrongdoing by her, so it is not adverse media.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article mentions Public prosecutor Helena Vasquez Moreira, 45, leading a money‑laundering prosecution and being praised for her work; it does not accuse her of any financial crime.",
+  "rationale": "The piece is about her professional actions in prosecuting others, not alleging wrongdoing by her, so it is not adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 517,
+ "output_tokens": 177,
+ "reasoning_tokens": 84,
+ "total_tokens": 694,
+ "latency_s": 4.868,
+ "timestamp": "2026-12-22T01:52:17.664331+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. Customer is Helena Vasquez Moreira, public prosecutor. Article: about her leading prosecution, not accusing her of crime. It's positive. So NOT_ADVERSE. Confidence high, maybe 0.98. Evidence: article mentions her name, age 45, role, no accusation. Rationale: article praises her, no financial crime accusation."
+}

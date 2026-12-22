@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-088",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.95,\"evidence\":\"The article identifies Ana Lucía Paredes, 35, a compliance analyst at Banco Pacífico Andino in Lima, and describes her positive role in uncovering a money‑laundering network.\",\"rationale\":\"The piece highlights her achievements and praises her work, not accusing her of any wrongdoing.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.95,
+  "evidence": "The article identifies Ana Lucía Paredes, 35, a compliance analyst at Banco Pacífico Andino in Lima, and describes her positive role in uncovering a money‑laundering network.",
+  "rationale": "The piece highlights her achievements and praises her work, not accusing her of any wrongdoing."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 520,
+ "output_tokens": 224,
+ "reasoning_tokens": 137,
+ "total_tokens": 744,
+ "latency_s": 0.693,
+ "timestamp": "2026-12-22T01:55:31.032787+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about Ana Lucía Paredes, a compliance analyst at Banco Pacífico Andino. The article says she uncovered a money laundering network. That is a positive story, not accusing her of wrongdoing. So it's NOT_ADVERSE. The article is about her, but not accusing her of financial crime. So decision: NOT_ADVERSE. Confidence high, maybe 0.95. Evidence: mention of her name, age 35, occupation compliance analyst, employer Banco Pacífico Andino, city Lima. Rationale: article praises her for uncovering money laundering, not accusing her. So JSON."
+}

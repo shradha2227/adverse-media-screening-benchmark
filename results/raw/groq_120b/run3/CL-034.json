@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-034",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article mentions Viktor Halvorsen, 65, a retired engineer from Aarhus who rowed across the Kattegat to raise money for a children's hospice, with no accusations of fraud, money laundering, sanctions evasion or bribery.\",\"rationale\":\"The piece is a positive charity story about the customer and contains no allegations of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article mentions Viktor Halvorsen, 65, a retired engineer from Aarhus who rowed across the Kattegat to raise money for a children's hospice, with no accusations of fraud, money laundering, sanctions evasion or bribery.",
+  "rationale": "The piece is a positive charity story about the customer and contains no allegations of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 544,
+ "output_tokens": 190,
+ "reasoning_tokens": 94,
+ "total_tokens": 734,
+ "latency_s": 1.273,
+ "timestamp": "2026-12-22T01:58:48.407212+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Viktor Halvorsen, retired engineer, raising money for charity. No accusation of financial crime. So it's NOT_ADVERSE (article about customer but not adverse). Confidence high, maybe 0.99. Evidence: article mentions his name, age 65, retired engineer from Aarhus, etc. Rationale: it's a positive charity story, no allegations.\n\nReturn JSON."
+}

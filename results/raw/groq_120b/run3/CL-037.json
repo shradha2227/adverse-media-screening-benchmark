@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-037",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Gregory Tallis, a 52-year-old medical billing company owner in Colorado Springs, as the individual accused of fraud; the customer is Emily Carter-Shaw, a 32-year-old nurse in Denver with no mention in the article.\",\"rationale\":\"The identified person in the article does not match the customer's name, age, occupation, or city, so it is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Gregory Tallis, a 52-year-old medical billing company owner in Colorado Springs, as the individual accused of fraud; the customer is Emily Carter-Shaw, a 32-year-old nurse in Denver with no mention in the article.",
+  "rationale": "The identified person in the article does not match the customer's name, age, occupation, or city, so it is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 511,
+ "output_tokens": 205,
+ "reasoning_tokens": 99,
+ "total_tokens": 716,
+ "latency_s": 0.401,
+ "timestamp": "2026-12-22T01:50:53.490733+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Emily Carter-Shaw. Article is about Gregory Tallis, 52, owner of medical billing company in Colorado Springs. Customer is Emily Carter-Shaw, 1993-02-12 (age 32 in 2025), nurse in Denver. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, age, location, occupation. Rationale: article does not involve Emily."
+}

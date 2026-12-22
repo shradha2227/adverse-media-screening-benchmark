@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-006",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Soraya Benali, a 39-year-old chief treasury officer at Carthage Commodity Exchange in Tunis, and accuses her of orchestrating trade‑based money laundering involving inflated invoices and illicit funds.\",\"rationale\":\"The identified individual matches the customer profile and is directly accused of financial crime, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Soraya Benali, a 39-year-old chief treasury officer at Carthage Commodity Exchange in Tunis, and accuses her of orchestrating trade‑based money laundering involving inflated invoices and illicit funds.",
+  "rationale": "The identified individual matches the customer profile and is directly accused of financial crime, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 198,
+ "reasoning_tokens": 105,
+ "total_tokens": 726,
+ "latency_s": 1.099,
+ "timestamp": "2026-12-22T01:58:40.906677+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Soraya Benali, DOB 1985-11-03, age 39 in 2025 (born 1985 => 2025 age 39-40, matches). City Tunis, occupation chief treasury officer, employer Carthage Commodity Exchange. Article says same. Accuses of trade-based money laundering, a financial crime. So decision MATCH. Confidence high, maybe 0.99. Provide evidence and rationale. Need JSON compact."
+}

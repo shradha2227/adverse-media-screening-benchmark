@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-046",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article concerns shipping broker Dieter Wollmann, a 58‑year‑old male charged with sanctions breaches; no mention of Laura Kessler, her age, occupation, or employer appears.\",\"rationale\":\"Since the accused individual does not match any identifying details of the customer profile, the article is not about the customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article concerns shipping broker Dieter Wollmann, a 58‑year‑old male charged with sanctions breaches; no mention of Laura Kessler, her age, occupation, or employer appears.",
+  "rationale": "Since the accused individual does not match any identifying details of the customer profile, the article is not about the customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 234,
+ "reasoning_tokens": 143,
+ "total_tokens": 756,
+ "latency_s": 4.136,
+ "timestamp": "2026-12-22T01:59:18.409135+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Laura Kessler, marine biologist, born 1984-05-16, Hamburg, German, works at Elbe Coastal Research Institute.\n\nArticle: about shipping broker Dieter Wollmann, 58, charged with sanctions breaches. No mention of Laura Kessler. So not about the customer. The article accuses someone of financial crime, but that person is not the customer. So decision: NO_MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: article mentions Dieter Wollmann, shipping broker, age 58, not Laura Kessler, etc.\n\nRationale: No identifying details match.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-035",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Haresh Lakhani, a 63‑year‑old Mumbai jeweller, as the subject of a money‑laundering arrest; the customer is Rohan Mehta, a 33‑year‑old data scientist in Pune.\",\"rationale\":\"No identifying details (name, age, occupation, city) match the customer profile, so the article is unrelated.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Haresh Lakhani, a 63‑year‑old Mumbai jeweller, as the subject of a money‑laundering arrest; the customer is Rohan Mehta, a 33‑year‑old data scientist in Pune.",
+  "rationale": "No identifying details (name, age, occupation, city) match the customer profile, so the article is unrelated."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 215,
+ "reasoning_tokens": 112,
+ "total_tokens": 737,
+ "latency_s": 1.711,
+ "timestamp": "2026-12-22T01:53:32.671159+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer Rohan Mehta. Article is about Haresh Lakhani, a Mumbai jeweller, 63, arrested for money laundering. Customer is Rohan Mehta, 1991-born, age 33 in 2024, lives in Pune, data scientist at Sahyadri Analytics. No match. So decision NO_MATCH. Confidence high, maybe 0.99. Evidence: name mismatch, occupation, city, age. Rationale: article does not refer to Rohan Mehta."
+}

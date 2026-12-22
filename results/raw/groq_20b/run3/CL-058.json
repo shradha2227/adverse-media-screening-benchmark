@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-058",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Annika Lund, 43, portfolio manager at Norrsken Asset Management, formerly known as Bergström, is charged with fraud and market abuse.\",\"rationale\":\"The article refers to the same individual (Annika Bergström/Lund) with matching age, occupation, employer, and accuses her of financial crime, qualifying as adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Annika Lund, 43, portfolio manager at Norrsken Asset Management, formerly known as Bergström, is charged with fraud and market abuse.",
+  "rationale": "The article refers to the same individual (Annika Bergström/Lund) with matching age, occupation, employer, and accuses her of financial crime, qualifying as adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 375,
+ "reasoning_tokens": 281,
+ "total_tokens": 895,
+ "latency_s": 0.579,
+ "timestamp": "2026-12-22T02:04:09.310842+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. The customer profile: Annika Bergström, born 1981-10-30, Swedish, Stockholm, portfolio manager, employer Norrsken Asset Management AB.\n\nArticle: Annika Lund, 43, portfolio manager at Stockholm fund house Norrsken Asset Management, charged with fraud. She worked under maiden name Bergström until marriage last year. So she is the same person: Annika Bergström, now Annika Lund. Age: 43 in 2025 => born 1982? Actually 2025-09-23 minus 43 years = 1982. But profile says born 1981-10-30. That is close: 43 in 2025-09-23 would be born 1982? Let's calculate: If born 1981-10-30, then on 2025-09-23 she would be 43 years old (since her 44th birthday is 2025-10-30). So age matches. So yes, same person. The article accuses her of fraud and market abuse. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, employer, maiden name. Rationale: article matches profile and accuses of financial crime. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-106",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.99,\"evidence\":\"The article discusses Zbigniew Pawlak, a fuel company owner, and contains no reference to Agnieszka Wrona or any of her identifying details.\",\"rationale\":\"The subject of the article does not match the customer profile; therefore it is a NO_MATCH.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.99,
+  "evidence": "The article discusses Zbigniew Pawlak, a fuel company owner, and contains no reference to Agnieszka Wrona or any of her identifying details.",
+  "rationale": "The subject of the article does not match the customer profile; therefore it is a NO_MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 524,
+ "output_tokens": 201,
+ "reasoning_tokens": 121,
+ "total_tokens": 725,
+ "latency_s": 0.617,
+ "timestamp": "2026-12-22T01:56:11.903231+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if the article is adverse media about the customer described. Customer: Agnieszka Wrona, born 1975-12-05, Polish, Kraków, university lecturer, employer Vistula Institute of Technology.\n\nArticle: about fuel company owner Zbigniew Pawlak, 49, charged with VAT fraud. No mention of Agnieszka Wrona. So NO_MATCH. Confidence high, maybe 0.99. Evidence: article mentions Zbigniew Pawlak, not Agnieszka. Rationale: no matching details. Provide JSON."
+}

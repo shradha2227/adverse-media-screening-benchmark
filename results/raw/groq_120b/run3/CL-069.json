@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-069",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article names Matthias Grünfeld-Roth, age 54, forensic accountant at Limmat Forensic Partners in Zurich, matching the profile, and describes him testifying as an expert witness in a sanctions evasion case, not accusing him of wrongdoing.\",\"rationale\":\"He is featured as a witness and expert, not as a suspect, so the article is not adverse media about him.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article names Matthias Grünfeld-Roth, age 54, forensic accountant at Limmat Forensic Partners in Zurich, matching the profile, and describes him testifying as an expert witness in a sanctions evasion case, not accusing him of wrongdoing.",
+  "rationale": "He is featured as a witness and expert, not as a suspect, so the article is not adverse media about him."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 524,
+ "output_tokens": 249,
+ "reasoning_tokens": 146,
+ "total_tokens": 773,
+ "latency_s": 0.467,
+ "timestamp": "2026-12-22T01:58:10.904467+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article mentions Matthias Grünfeld-Roth, forensic accountant, age 54, works at Limmat Forensic Partners in Zurich. The article says he testifies as expert witness in sanctions evasion case, explaining patterns typical of concealment. He is not accused of wrongdoing; he is an expert witness. So it's about the customer but does not accuse them of financial crime. That is NOT_ADVERSE.\n\nConfidence high, maybe 0.98.\n\nEvidence: article mentions his name, age, employer, city matching profile, and that he is an expert witness, not accused.\n\nRationale: He is not accused, just providing testimony.\n\nReturn JSON."
+}

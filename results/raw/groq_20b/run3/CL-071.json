@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-071",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.95,\"evidence\":\"Claire Dubois, 48, finance director of Loire Vignobles in Tours, matches the profile name (Claire Martel-Dubois), age (born 1977), occupation, and employer; the article accuses her of subsidy fraud.\",\"rationale\":\"The article directly refers to the customer’s identity and charges her with financial crime, meeting the criteria for adverse media.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.95,
+  "evidence": "Claire Dubois, 48, finance director of Loire Vignobles in Tours, matches the profile name (Claire Martel-Dubois), age (born 1977), occupation, and employer; the article accuses her of subsidy fraud.",
+  "rationale": "The article directly refers to the customer’s identity and charges her with financial crime, meeting the criteria for adverse media."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 526,
+ "output_tokens": 335,
+ "reasoning_tokens": 234,
+ "total_tokens": 861,
+ "latency_s": 0.511,
+ "timestamp": "2026-12-22T02:04:31.808080+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. Customer: Claire Martel-Dubois, born 1977-01-14, French, Tours, finance director, employer Loire Vignobles S.A.\n\nArticle: \"Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles, charged with subsidy fraud.\" The article refers to Claire Dubois, 48. The birth year 1977 would make her 48 in 2025? 2025-1977 = 48. Yes. The name matches except missing Martel. The article uses \"Claire Dubois\" but the profile is \"Claire Martel-Dubois\". Could be same person. The article says finance director of Loire Vignobles. The profile says finance director at Loire Vignobles S.A. So matches. The article accuses her of financial crime: subsidy fraud. So it's adverse media. So decision: MATCH. Confidence high, maybe 0.95. Evidence: name, age, occupation, employer. Rationale: article matches profile and accuses her. Provide JSON."
+}

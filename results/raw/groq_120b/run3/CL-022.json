@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-022",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article profiles Patrick Oyelaran, age 43, journalist at Western Ledger Newspapers in Ibadan, and describes him receiving an award for exposing contract fraud, with no accusations of wrongdoing against him.\",\"rationale\":\"The piece matches the customer's identifying details but portrays him positively as a whistleblower, not as a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article profiles Patrick Oyelaran, age 43, journalist at Western Ledger Newspapers in Ibadan, and describes him receiving an award for exposing contract fraud, with no accusations of wrongdoing against him.",
+  "rationale": "The piece matches the customer's identifying details but portrays him positively as a whistleblower, not as a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 508,
+ "output_tokens": 232,
+ "reasoning_tokens": 134,
+ "total_tokens": 740,
+ "latency_s": 0.517,
+ "timestamp": "2026-12-22T01:53:17.670205+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article is about Patrick Oyelaran, a journalist, being honoured for exposing contract fraud. It does not accuse him of financial crime; rather he is exposing fraud. So it's NOT_ADVERSE. The article matches the customer (same name, age 43 matches DOB 1982-06-21 => in 2025 age 43). So it's about the customer, but not adverse. So decision NOT_ADVERSE. Confidence high, maybe 0.99. Evidence: article says he is honoured for exposing fraud, not accused. Rationale: He is not accused of wrongdoing."
+}

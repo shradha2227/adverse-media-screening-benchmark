@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-087",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.85,\"evidence\":\"The article describes Wei Zhang as a 40‑year‑old owner of a Guangzhou electronics export company, with a passport DOB of 8 May 1985 and residence/family in Guangzhou, whereas the customer profile lists Wei Zhang as a mechanical engineer born 30 Jan 1985 living in Chengdu and employed by Jinjiang Turbine Manufacturing Co.\",\"rationale\":\"Key identifying details (city, occupation, employer, exact birth date) do not match the customer profile, indicating a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.85,
+  "evidence": "The article describes Wei Zhang as a 40‑year‑old owner of a Guangzhou electronics export company, with a passport DOB of 8 May 1985 and residence/family in Guangzhou, whereas the customer profile lists Wei Zhang as a mechanical engineer born 30 Jan 1985 living in Chengdu and employed by Jinjiang Turbine Manufacturing Co.",
+  "rationale": "Key identifying details (city, occupation, employer, exact birth date) do not match the customer profile, indicating a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 314,
+ "reasoning_tokens": 187,
+ "total_tokens": 837,
+ "latency_s": 0.776,
+ "timestamp": "2026-12-22T01:48:28.630030+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Wei Zhang, DOB 1985-01-30, city Chengdu, occupation mechanical engineer, employer Jinjiang Turbine Manufacturing Co.\n\nArticle: Wei Zhang, 40, owner of Guangzhou electronics export company, charged with evading sanctions. DOB in passport 8 May 1985. City Guangzhou. Occupation owner/exporter. Different occupation, employer, city. Name matches, DOB year matches but month/day differ (customer DOB Jan 30 vs article May 8). Age: article published 2025-08-26, age 40 matches birth 1985 (would be 40). So could be same person? But other details differ: city Chengdu vs Guangzhou, occupation mechanical engineer vs electronics exporter, employer different. Likely a different Wei Zhang. So decision NO_MATCH. Confidence maybe 0.85.\n\nProvide JSON."
+}

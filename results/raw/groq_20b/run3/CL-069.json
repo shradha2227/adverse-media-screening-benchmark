@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-069",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"Name: Matthias Grünfeld-Roth; Age: 54 (DOB 1971-09-17); City: Zurich; Occupation: forensic accountant; Employer: Limmat Forensic Partners AG\",\"rationale\":\"The article reports him as an expert witness in a sanctions evasion case, not accusing him of wrongdoing.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "Name: Matthias Grünfeld-Roth; Age: 54 (DOB 1971-09-17); City: Zurich; Occupation: forensic accountant; Employer: Limmat Forensic Partners AG",
+  "rationale": "The article reports him as an expert witness in a sanctions evasion case, not accusing him of wrongdoing."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 524,
+ "output_tokens": 255,
+ "reasoning_tokens": 164,
+ "total_tokens": 779,
+ "latency_s": 0.502,
+ "timestamp": "2026-12-22T01:58:15.219524+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer. The article is about forensic accountant Matthias Grünfeld-Roth, 54, of Limmat Forensic Partners in Zurich. The customer profile: Full name: Matthias Grünfeld-Roth, DOB 1971-09-17 (so age 54 in 2026). Nationality Swiss, city Zurich, occupation forensic accountant, employer Limmat Forensic Partners AG. The article says he gave evidence as expert witness in a sanctions evasion case. He is not accused of financial crime; he is a witness. So it's NOT_ADVERSE. Provide confidence maybe 0.99. Evidence: name, age, employer, city match. Rationale: article is about him but not accusing him. So decision: NOT_ADVERSE. Provide JSON."
+}

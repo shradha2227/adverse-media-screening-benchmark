@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-049",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article refers to Kwabena Owusu, age 69, a retired schoolteacher and council adviser, whereas the customer is born in 1988 (age 38 in 2026) and works as a mobile phone retailer; occupations and ages do not align.\",\"rationale\":\"Despite sharing the same name, the differing age and occupation indicate the article is about a different individual, so it is not adverse media for the listed customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article refers to Kwabena Owusu, age 69, a retired schoolteacher and council adviser, whereas the customer is born in 1988 (age 38 in 2026) and works as a mobile phone retailer; occupations and ages do not align.",
+  "rationale": "Despite sharing the same name, the differing age and occupation indicate the article is about a different individual, so it is not adverse media for the listed customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 285,
+ "reasoning_tokens": 171,
+ "total_tokens": 807,
+ "latency_s": 1.044,
+ "timestamp": "2026-12-22T01:59:53.248109+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to compare article details with customer profile.\n\nCustomer: Kwabena Owusu, DOB 1988-11-11 (age 38 in 2026). City Kumasi. Occupation mobile phone retailer, employer Owusu Mobile World.\n\nArticle: Kwabena Owusu, 69, adviser to traditional council, retired schoolteacher, not retailer. Age 69, not matching DOB. Also occupation different. Same name but different person likely. So NO_MATCH. The article accuses financial crime (fraud). It's about a Kwabena Owusu but not the same as customer. So decision NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nProvide evidence: name matches but age 69 vs 38, occupation different, employer different.\n\nRationale: mismatch in age and occupation indicates different individual.\n\nReturn JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-119",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Natalia Sorokina, age 42, a relationship manager at Daugava Private Bank in Riga, and accuses her of helping launder over 200 million euros for non‑resident clients.\",\"rationale\":\"The identified person matches the customer profile in name, age, city, occupation and employer, and the article alleges financial crime, thus it is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Natalia Sorokina, age 42, a relationship manager at Daugava Private Bank in Riga, and accuses her of helping launder over 200 million euros for non‑resident clients.",
+  "rationale": "The identified person matches the customer profile in name, age, city, occupation and employer, and the article alleges financial crime, thus it is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 529,
+ "output_tokens": 281,
+ "reasoning_tokens": 177,
+ "total_tokens": 810,
+ "latency_s": 6.596,
+ "timestamp": "2026-12-22T01:48:21.129822+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide. The article mentions Natalia Sorokina, 42, relationship manager at Daugava Private Bank in Riga. Customer profile: Natalia Sorokina, DOB 1982-04-27, Latvian, city Riga, occupation relationship manager, employer Daugava Private Bank AS. Age: In 2025, she would be 42 (2025-1982=43? Actually born April 27 1982, by Feb 11 2025 she is 42 turning 43 in April 2025, so age matches). All details match. Article accuses her of helping launder money, which is financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: article details. Rationale: matches name, age, occupation, employer, location, and accusations of money laundering. Provide JSON."
+}

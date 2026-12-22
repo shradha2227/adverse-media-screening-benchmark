@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-029",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering\",\"rationale\":\"The article matches the customer’s name, age, occupation, employer and city, and accuses him of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering",
+  "rationale": "The article matches the customer’s name, age, occupation, employer and city, and accuses him of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 335,
+ "reasoning_tokens": 256,
+ "total_tokens": 863,
+ "latency_s": 1.557,
+ "timestamp": "2026-12-22T02:04:46.809755+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to produce JSON. Must be compact. Must parse as JSON. Provide decision, confidence, evidence, rationale.\n\nWe need to decide if article is adverse media about the customer. The article is about Thabo Mokoena, 50, director of Highveld Civils, in Johannesburg. The customer profile: Thabo Mokoena, born 1975-04-02 (so age 50 in 2026). Occupation: Company director. Employer: Highveld Civils (Pty) Ltd. So matches. The article accuses him of bribery and money laundering. So it's adverse. So decision: MATCH. Confidence high, maybe 0.99. Evidence: name, age, occupation, employer, city. Rationale: article matches profile and accuses him of financial crime. Provide JSON.\n\nLet's produce JSON: {\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Johannesburg businessman Thabo Mokoena, 50, director of Highveld Civils, charged with bribery and money laundering\",\"rationale\":\"The article matches the customer’s name, age, occupation, employer and city, and accuses him of financial crime.\"}\n\nMake sure no extra whitespace? It's okay. Provide exactly that."
+}

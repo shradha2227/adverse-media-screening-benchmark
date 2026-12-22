@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-102",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.9,\"evidence\":\"The article lists Lucas Ferreyra as born on 5 January 1992, operating in Buenos Aires as a money changer, whereas the customer was born on 17 February 1992, lives in Rosario, and works as a physical education teacher at Colegio San Martín de Rosario.\",\"rationale\":\"Key identifiers (date of birth, city, occupation) do not align, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.9,
+  "evidence": "The article lists Lucas Ferreyra as born on 5 January 1992, operating in Buenos Aires as a money changer, whereas the customer was born on 17 February 1992, lives in Rosario, and works as a physical education teacher at Colegio San Martín de Rosario.",
+  "rationale": "Key identifiers (date of birth, city, occupation) do not align, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 523,
+ "output_tokens": 325,
+ "reasoning_tokens": 216,
+ "total_tokens": 848,
+ "latency_s": 0.707,
+ "timestamp": "2026-12-22T01:49:14.336846+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Lucas Ferreyra, DOB 1992-02-17, Argentine, city Rosario, occupation physical education teacher, employer Colegio San Martín de Rosario.\n\nArticle: Lucas Ferreyra, 34, born on 5 January 1992, runs informal currency exchange in Buenos Aires, previously bank cashier, etc. Differences: DOB mismatch (5 Jan vs 17 Feb). Age: 34 matches 2026-03-17, birth 1992 => age 34, okay. City: article says Buenos Aires, not Rosario. Occupation: article says runs money changer, previously bank cashier, not physical education teacher. Employer: none. So identity mismatch. Could be a different person with same name. So decision: NO_MATCH (article accuses someone of financial crime, but not this customer). Provide confidence maybe 0.9.\n\nEvidence: name matches but DOB different, city different, occupation different. Rationale: mismatched personal details indicate not same individual.\n\nReturn JSON."
+}

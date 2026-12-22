@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-014",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.97,\"evidence\":\"The article refers to \\\"Mo Rashidi\\\", a 40‑year‑old director of Irwell Motors in Manchester, matching the customer Mohammed Tariq Al‑Rashidi (car dealership director at Irwell Motors, Manchester). It accuses him of money‑laundering, a financial crime.\",\"rationale\":\"Identifying details (name, occupation, employer, city) align with the customer profile, and the article alleges money‑laundering, so it is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.97,
+  "evidence": "The article refers to \"Mo Rashidi\", a 40‑year‑old director of Irwell Motors in Manchester, matching the customer Mohammed Tariq Al‑Rashidi (car dealership director at Irwell Motors, Manchester). It accuses him of money‑laundering, a financial crime.",
+  "rationale": "Identifying details (name, occupation, employer, city) align with the customer profile, and the article alleges money‑laundering, so it is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 335,
+ "reasoning_tokens": 210,
+ "total_tokens": 862,
+ "latency_s": 0.711,
+ "timestamp": "2026-12-22T02:00:08.249271+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Mohammed Tariq Al-Rashidi, DOB 1983-11-04, British, Manchester, Car dealership director, employer Irwell Motors Ltd.\n\nArticle: Car dealer 'Mo' Rashidi, 40, director of a Salford Road car dealership, Irwell Motors, Manchester dealership, Didsbury. Charged with money laundering. Age 40 in 2024 matches birth 1983 (2024-1983=41, but article says 40, close). Name Mo Rashidi similar to Mohammed Tariq Al-Rashidi. Location Manchester, Irwell Motors matches employer. So it's same person. Accused of money laundering, which is financial crime. So decision MATCH.\n\nConfidence high, maybe 0.97.\n\nEvidence: name Mo Rashidi, director of Irwell Motors, age 40, location Didsbury, charges money laundering.\n\nRationale: matches identifying details and accusations.\n\nReturn JSON."
+}

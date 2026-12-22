@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-085",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Tomasz Wielgosz, age 46, a logistics manager at Baltora Freight in Gdańsk, and accuses him of fraud involving fictitious invoices.\",\"rationale\":\"All identifying details match the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Tomasz Wielgosz, age 46, a logistics manager at Baltora Freight in Gdańsk, and accuses him of fraud involving fictitious invoices.",
+  "rationale": "All identifying details match the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 550,
+ "output_tokens": 212,
+ "reasoning_tokens": 126,
+ "total_tokens": 762,
+ "latency_s": 0.697,
+ "timestamp": "2026-12-22T01:56:00.369425+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile matches name, DOB (1978-04-11, age 46 in 2025 matches), city Gdańsk, occupation logistics manager, employer Baltora Freight. Article mentions Tomasz Wielgosz, 46, logistics manager at Baltora Freight, charged with fraud. That's financial crime (fraud). So decision MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, occupation, employer, fraud charges. Rationale: matches all identifiers and accusations. Provide JSON."
+}

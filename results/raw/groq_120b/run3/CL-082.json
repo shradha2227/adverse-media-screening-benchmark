@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-082",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, matching the customer's name, age, occupation and employer, and accuses him of helping a sanctioned network convert oil revenue into gold, a sanctions‑evasion financial crime.\",\"rationale\":\"The identified details align with the customer profile and the article alleges financial crime, so it is a match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, matching the customer's name, age, occupation and employer, and accuses him of helping a sanctioned network convert oil revenue into gold, a sanctions‑evasion financial crime.",
+  "rationale": "The identified details align with the customer profile and the article alleges financial crime, so it is a match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 530,
+ "output_tokens": 333,
+ "reasoning_tokens": 227,
+ "total_tokens": 863,
+ "latency_s": 4.708,
+ "timestamp": "2026-12-22T01:49:06.836471+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about this customer and accuses them of financial crime. Customer profile: Khalid bin Saeed Al-Mansoori, DOB 1972-12-01, Emirati, Dubai, gold trader, employer Creek Lumen Bullion LLC.\n\nArticle: \"Khalid Al Mansoori, 52, managing partner of Creek Lumen Bullion in Dubai, has been designated under sanctions for allegedly helping a sanctioned network convert oil revenue into gold.\" Age 52 matches birth year 1972 (2024-12-17, age 52). Name matches (Khalid Al Mansoori vs Khalid bin Saeed Al-Mansoori). Occupation matches gold trader, employer matches Creek Lumen Bullion. Accusation: designated for helping finance sanctioned network, i.e., financial crime (sanctions evasion). So it's MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, employer, location, accusation.\n\nRationale: article directly accuses the customer of sanctions evasion, which is a financial crime.\n\nReturn JSON."
+}

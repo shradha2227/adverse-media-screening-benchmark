@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-001",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Mateo Valenzuela Ortiz, a 46‑year‑old infrastructure procurement director at VíaNorte Concesiones in Guadalajara, and accuses him of soliciting $3 million in kickbacks and facing federal charges of commercial bribery, extortion and conspiracy.\",\"rationale\":\"The identified person matches the customer profile in name, age, city, occupation and employer, and the article alleges financial crimes, so it is adverse media about this customer.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Mateo Valenzuela Ortiz, a 46‑year‑old infrastructure procurement director at VíaNorte Concesiones in Guadalajara, and accuses him of soliciting $3 million in kickbacks and facing federal charges of commercial bribery, extortion and conspiracy.",
+  "rationale": "The identified person matches the customer profile in name, age, city, occupation and employer, and the article alleges financial crimes, so it is adverse media about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 546,
+ "output_tokens": 232,
+ "reasoning_tokens": 113,
+ "total_tokens": 778,
+ "latency_s": 4.133,
+ "timestamp": "2026-12-22T01:55:07.863061+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on article. Customer profile matches: name Mateo Valenzuela Ortiz, DOB 1978-04-12, age 46 in 2024 (2024-08-15, age 46 matches). City Guadalajara, occupation Infrastructure Procurement Director, employer VíaNorte Concesiones. Article says same. Accuses of bribery, extortion, conspiracy – financial crime. So decision MATCH. Confidence high, maybe 0.99. Evidence: article details. Rationale: matches identity and accusations. Provide JSON."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-021",
+ "model_key": "groq_20b",
+ "model_id": "openai/gpt-oss-20b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"Galway solicitor Fiona Grealish, 54, of Grealish Tierney Solicitors, pleaded guilty to fraud for taking €1.6m from client accounts\",\"rationale\":\"The article matches the customer’s name, age, city, occupation and employer, and accuses her of financial crime.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "Galway solicitor Fiona Grealish, 54, of Grealish Tierney Solicitors, pleaded guilty to fraud for taking €1.6m from client accounts",
+  "rationale": "The article matches the customer’s name, age, city, occupation and employer, and accuses her of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 527,
+ "output_tokens": 264,
+ "reasoning_tokens": 178,
+ "total_tokens": 791,
+ "latency_s": 0.528,
+ "timestamp": "2026-12-22T02:01:16.802063+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the customer described. The customer profile: Fiona Grealish, born 1970-07-17, Irish, Galway, solicitor, employer Grealish Tierney Solicitors.\n\nArticle: \"Galway solicitor Fiona Grealish, 54, of Grealish Tierney Solicitors, has pleaded guilty to fraud after admitting that she took 1.6 million euros from client accounts over six years.\" That matches name, age 54 (born 1970 would be 54 in 2024). City Galway, occupation solicitor, employer Grealish Tierney Solicitors. The article accuses her of financial crime (fraud). So decision: MATCH. Confidence high, maybe 0.99. Evidence: facts in article. Rationale: matches all identifying details and accuses of fraud. Provide JSON."
+}

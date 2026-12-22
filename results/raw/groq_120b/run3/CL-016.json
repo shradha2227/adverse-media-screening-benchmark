@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-016",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.99,\"evidence\":\"The article identifies Sunita Raghavan, 57, as the company secretary of Straits Harbour Logistics who discovered the fraud and reported it to the board and police, helping investigators; it does not accuse her of any wrongdoing.\",\"rationale\":\"She is portrayed as a whistleblower aiding the investigation, not as a perpetrator of financial crime.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.99,
+  "evidence": "The article identifies Sunita Raghavan, 57, as the company secretary of Straits Harbour Logistics who discovered the fraud and reported it to the board and police, helping investigators; it does not accuse her of any wrongdoing.",
+  "rationale": "She is portrayed as a whistleblower aiding the investigation, not as a perpetrator of financial crime."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 527,
+ "output_tokens": 283,
+ "reasoning_tokens": 188,
+ "total_tokens": 810,
+ "latency_s": 1.205,
+ "timestamp": "2026-12-22T01:58:03.403516+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. Customer: Sunita Raghavan, DOB 1968-08-11, age 58 in 2026? Actually 2026-03-03, she would be 57 (born Aug 1968, so in March 2026 she is 57). Occupation: Company secretary, employer Straits Harbour Logistics Pte Ltd, city Singapore.\n\nArticle: mentions company secretary Sunita Raghavan, 57, who helped investigators, reported fraud. She is not accused of financial crime; she is a whistleblower/ helpful. So article is about this customer, but does not accuse them of financial crime. So decision: NOT_ADVERSE.\n\nConfidence high, maybe 0.99.\n\nEvidence: article states she noticed fraud, reported to board, helped investigation.\n\nRationale: She is not accused, rather praised.\n\nReturn JSON."
+}
