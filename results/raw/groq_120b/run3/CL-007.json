@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-007",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes Juan Carlos Pérez García as a 33-year-old municipal councillor, whereas the customer is a 58-year-old hardware store owner; the ages and occupations do not align despite sharing a name and city.\",\"rationale\":\"The mismatched age and occupation indicate the article refers to a different individual, so it is not adverse media about the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes Juan Carlos Pérez García as a 33-year-old municipal councillor, whereas the customer is a 58-year-old hardware store owner; the ages and occupations do not align despite sharing a name and city.",
+  "rationale": "The mismatched age and occupation indicate the article refers to a different individual, so it is not adverse media about the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 515,
+ "output_tokens": 276,
+ "reasoning_tokens": 178,
+ "total_tokens": 791,
+ "latency_s": 3.739,
+ "timestamp": "2026-12-23T02:03:14.457867+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Juan Carlos Pérez García, born 1966-09-17, age now (2025) would be 58-59. Occupation: hardware store owner, employer Ferretería La Minerva, city Guadalajara.\n\nArticle: Juan Carlos Pérez García, a 33-year-old municipal councillor in Guadalajara, charged with embezzlement and money laundering. Age 33, occupation councillor, not hardware store owner. Same name, same city, but age and occupation differ. Could be a different person with same name. The profile includes date of birth 1966, making him 58 in 2025, not 33. So not match. Therefore decision NO_MATCH. Confidence high, maybe 0.95. Evidence: age 33 vs 58, occupation mismatch. Provide JSON."
+}

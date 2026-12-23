@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-029",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Johannesburg businessman Thabo Mokoena, age 50, director of Highveld Civils, and states he is charged with corruption and money laundering related to road tenders.\",\"rationale\":\"The identified individual matches the customer profile and is accused of financial crimes, meeting the criteria for a MATCH.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Johannesburg businessman Thabo Mokoena, age 50, director of Highveld Civils, and states he is charged with corruption and money laundering related to road tenders.",
+  "rationale": "The identified individual matches the customer profile and is accused of financial crimes, meeting the criteria for a MATCH."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 528,
+ "output_tokens": 246,
+ "reasoning_tokens": 160,
+ "total_tokens": 774,
+ "latency_s": 0.606,
+ "timestamp": "2026-12-23T02:03:21.958143+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide based on profile vs article. Profile: Thabo Mokoena, DOB 1975-04-02, age would be 51 in 2026 (since born 1975, in March 2026 he is 50 turning 51 in April). Article says \"Thabo Mokoena, 50\". That matches age close (could be 50 before birthday). City Johannesburg matches. Occupation director matches. Employer Highveld Civils matches. Article accuses him of corruption and money laundering, which are financial crimes. So it's MATCH. Confidence high, maybe 0.99. Evidence: name, age, city, director of Highveld Civils, charges. Rationale: article directly accuses the customer of financial crime. Provide JSON."
+}

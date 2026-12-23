@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-057",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.98,\"evidence\":\"The article refers to Sandeep Varma, age 28, a real estate agent, whereas the customer is Sandeep Varma, born 1971 (age 55 in 2026), a bank auditor at Deccan Cooperative Bank.\",\"rationale\":\"Despite sharing the same name, the differing age and occupation indicate the article is about a different individual, so it does not match the customer profile.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.98,
+  "evidence": "The article refers to Sandeep Varma, age 28, a real estate agent, whereas the customer is Sandeep Varma, born 1971 (age 55 in 2026), a bank auditor at Deccan Cooperative Bank.",
+  "rationale": "Despite sharing the same name, the differing age and occupation indicate the article is about a different individual, so it does not match the customer profile."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 509,
+ "output_tokens": 258,
+ "reasoning_tokens": 150,
+ "total_tokens": 767,
+ "latency_s": 5.351,
+ "timestamp": "2026-12-23T01:48:40.575014+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Sandeep Varma, DOB 1971-05-30, age ~55 in 2026, lives in Hyderabad, occupation bank auditor, employer Deccan Cooperative Bank.\n\nArticle: Sandeep Varma, 28, real estate agent, Hyderabad, arrested for land fraud. Different age (28 vs 55), different occupation (real estate agent vs bank auditor), likely different person. So NO_MATCH. It's accusing someone of financial crime, but not this customer. So decision NO_MATCH.\n\nConfidence high, maybe 0.98.\n\nEvidence: name matches but age and occupation differ.\n\nRationale: Age and occupation mismatch indicate different individual.\n\nReturn JSON."
+}

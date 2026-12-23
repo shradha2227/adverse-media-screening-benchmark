@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-009",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article names Sarah Whitfield, age 34, a former sales representative from Joondalup, whereas the customer is Sarah Whitfield, born 1972 (age 52 in 2024), a high school principal in Perth.\",\"rationale\":\"Age and occupation details do not match the customer profile, indicating the article refers to a different individual.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article names Sarah Whitfield, age 34, a former sales representative from Joondalup, whereas the customer is Sarah Whitfield, born 1972 (age 52 in 2024), a high school principal in Perth.",
+  "rationale": "Age and occupation details do not match the customer profile, indicating the article refers to a different individual."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 516,
+ "output_tokens": 286,
+ "reasoning_tokens": 189,
+ "total_tokens": 802,
+ "latency_s": 0.93,
+ "timestamp": "2026-12-23T01:53:54.942813+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Sarah Whitfield, DOB 1972-08-30, age would be 52 in 2024. Occupation: High school principal at Swan Valley Secondary College, city Perth, Australian.\n\nArticle: \"Perth woman, 34, charged over fake charity collections\". Name: Sarah Whitfield, age 34, former sales representative from Joondalup. Not matching age (34 vs 52) and occupation (former sales rep vs high school principal). Also location: Joondalup suburb, but still Perth area. However age mismatch is significant. So it's not the same person. Therefore decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: age 34 vs 52, occupation mismatch. Rationale: The article describes a different Sarah Whitfield with different age and occupation, so not the customer.\n\nReturn JSON."
+}

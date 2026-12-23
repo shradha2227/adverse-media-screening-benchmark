@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-036",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article refers to 'Paco' Ruiz, 48, business development director of Seville renewable energy company Bética Solar, matching the customer's name (Francisco Javier Ruiz Ortega), age, occupation, employer and city, and accuses him of bribing local officials, a financial crime.\",\"rationale\":\"The identifying details align with the customer profile and the article alleges bribery, which is a financial crime, thus it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article refers to 'Paco' Ruiz, 48, business development director of Seville renewable energy company Bética Solar, matching the customer's name (Francisco Javier Ruiz Ortega), age, occupation, employer and city, and accuses him of bribing local officials, a financial crime.",
+  "rationale": "The identifying details align with the customer profile and the article alleges bribery, which is a financial crime, thus it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 531,
+ "output_tokens": 272,
+ "reasoning_tokens": 157,
+ "total_tokens": 803,
+ "latency_s": 3.672,
+ "timestamp": "2026-12-23T01:55:08.259238+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer and accuses them of financial crime. Customer: Francisco Javier Ruiz Ortega, DOB 1976-09-28, age 48 in 2025 (2025-04-08). City Seville, occupation business development director, employer Bética Solar S.L.\n\nArticle: mentions \"Paco Ruiz, 48, business development director of Seville renewable energy company Bética Solar\". Paco is nickname for Francisco. Age matches (48). Same occupation, same employer, same city. Accused of bribing officials (financial crime). So MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, occupation, employer, location, accusation.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}

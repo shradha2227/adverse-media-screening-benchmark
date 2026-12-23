@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-060",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"Both are named Neil Parker and born in 1970, but the article lists a birthdate of 4 February 1970, occupation as a financial adviser in Reading, and employer Parker & Partners Wealth, whereas the customer is a hospital porter in Newcastle born 21 October 1970 working for Tyneside General Hospital.\",\"rationale\":\"The differing birthdate, occupation, city, and employer indicate the article refers to a different individual, so it is not adverse media about the bank customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "Both are named Neil Parker and born in 1970, but the article lists a birthdate of 4 February 1970, occupation as a financial adviser in Reading, and employer Parker & Partners Wealth, whereas the customer is a hospital porter in Newcastle born 21 October 1970 working for Tyneside General Hospital.",
+  "rationale": "The differing birthdate, occupation, city, and employer indicate the article refers to a different individual, so it is not adverse media about the bank customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 522,
+ "output_tokens": 327,
+ "reasoning_tokens": 201,
+ "total_tokens": 849,
+ "latency_s": 4.751,
+ "timestamp": "2026-12-23T01:52:30.543482+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Neil Parker, DOB 1970-10-21, British, city Newcastle, occupation hospital porter, employer Tyneside General Hospital.\n\nArticle: Neil Parker, 54, financial adviser from Reading, born 4 February 1970, runs Parker & Partners Wealth, location Reading. Different occupation, location, employer, DOB different (article says 4 Feb 1970 vs profile 21 Oct 1970). Age matches roughly (54 in 2024). Name same but other details differ. So not same person. Article accuses financial crime. So decision: NO_MATCH.\n\nConfidence high, maybe 0.95.\n\nProvide evidence: name matches but DOB, city, occupation differ.\n\nRationale: The article describes a financial adviser in Reading, born 4 Feb 1970, whereas profile is a hospital porter in Newcastle born 21 Oct 1970, so not same individual.\n\nReturn JSON."
+}

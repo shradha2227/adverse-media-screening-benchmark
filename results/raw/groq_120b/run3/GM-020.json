@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-020",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.95,\"evidence\":\"The article describes a 32-year-old nightlife entrepreneur in Cali, while the customer is a 49-year-old network architect living in Bogotá and employed by Andina Telecomunicaciones\",\"rationale\":\"Key identifiers such as age, occupation, city, and employer do not match the profile, indicating the article refers to a different person despite the same name\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.95,
+  "evidence": "The article describes a 32-year-old nightlife entrepreneur in Cali, while the customer is a 49-year-old network architect living in Bogotá and employed by Andina Telecomunicaciones",
+  "rationale": "Key identifiers such as age, occupation, city, and employer do not match the profile, indicating the article refers to a different person despite the same name"
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 547,
+ "output_tokens": 299,
+ "reasoning_tokens": 205,
+ "total_tokens": 846,
+ "latency_s": 5.981,
+ "timestamp": "2026-12-23T01:54:53.257502+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the same customer. Customer: Marisol Gómez Cárdenas, DOB 1975-09-22, age would be 49 in 2024. City Bogotá, occupation Network Architect, employer Andina Telecomunicaciones.\n\nArticle: Marisol Gómez Cárdenas, 32-year-old nightlife entrepreneur, based in Cali, runs nightclubs, indicted for money laundering. Different occupation, city, age mismatch (32 vs 49). Name matches exactly, but other identifying details differ. The instruction: compare identifying details (name, date of birth or age, city, occupation, employer). If any mismatch? The name matches, but age and occupation and city differ. Likely not the same person. So decision: NO_MATCH. Confidence high, maybe 0.95. Evidence: age 32 vs 49, occupation nightlife entrepreneur vs network architect, city Cali vs Bogotá, employer different. Rationale: mismatched details indicate different individual.\n\nReturn JSON."
+}

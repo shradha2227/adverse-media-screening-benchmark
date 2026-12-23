@@ -499,3 +499,41 @@
 {"timestamp": "2026-12-22T02:01:38.256003+00:00", "ok": true, "total_tokens": 747}
 {"timestamp": "2026-12-22T02:01:45.757290+00:00", "ok": true, "total_tokens": 997}
 {"timestamp": "2026-12-22T02:02:00.753389+00:00", "ok": true, "total_tokens": 909}
+{"timestamp": "2026-12-23T01:48:15.730691+00:00", "ok": false, "status": null, "error": "Connection error.", "error_type": "connection", "counts_toward_budget": false}
+{"timestamp": "2026-12-23T01:48:40.575014+00:00", "ok": true, "total_tokens": 767}
+{"timestamp": "2026-12-23T01:48:48.075745+00:00", "ok": true, "total_tokens": 719}
+{"timestamp": "2026-12-23T01:48:55.576227+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:49:10.674286+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:49:31.533477+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:50:02.240352+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:50:54.474455+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:52:06.525154+00:00", "ok": true, "total_tokens": 755}
+{"timestamp": "2026-12-23T01:52:15.542645+00:00", "ok": true, "total_tokens": 777}
+{"timestamp": "2026-12-23T01:52:23.043035+00:00", "ok": true, "total_tokens": 801}
+{"timestamp": "2026-12-23T01:52:30.543482+00:00", "ok": true, "total_tokens": 849}
+{"timestamp": "2026-12-23T01:52:38.043902+00:00", "ok": true, "total_tokens": 709}
+{"timestamp": "2026-12-23T01:52:45.544548+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:53:03.238152+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:53:23.650192+00:00", "ok": true, "total_tokens": 794}
+{"timestamp": "2026-12-23T01:53:31.150472+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:53:47.442068+00:00", "ok": true, "total_tokens": 715}
+{"timestamp": "2026-12-23T01:53:54.942813+00:00", "ok": true, "total_tokens": 802}
+{"timestamp": "2026-12-23T01:54:02.443824+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:54:17.566990+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:54:38.256464+00:00", "ok": true, "total_tokens": 716}
+{"timestamp": "2026-12-23T01:54:45.757011+00:00", "ok": true, "total_tokens": 756}
+{"timestamp": "2026-12-23T01:54:53.257502+00:00", "ok": true, "total_tokens": 846}
+{"timestamp": "2026-12-23T01:55:00.758189+00:00", "ok": true, "total_tokens": 726}
+{"timestamp": "2026-12-23T01:55:08.259238+00:00", "ok": true, "total_tokens": 803}
+{"timestamp": "2026-12-23T01:55:15.760112+00:00", "ok": true, "total_tokens": 823}
+{"timestamp": "2026-12-23T01:55:23.260974+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:55:39.802857+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:55:59.898046+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:56:30.523320+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T01:57:22.512278+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T02:02:22.400240+00:00", "ok": true, "total_tokens": 829}
+{"timestamp": "2026-12-23T02:02:29.900876+00:00", "ok": true, "total_tokens": 812}
+{"timestamp": "2026-12-23T02:02:37.401934+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T02:02:54.352492+00:00", "ok": false, "status": null, "error": "Request timed out.", "error_type": "timeout", "counts_toward_budget": true}
+{"timestamp": "2026-12-23T02:03:14.457867+00:00", "ok": true, "total_tokens": 791}
+{"timestamp": "2026-12-23T02:03:21.958143+00:00", "ok": true, "total_tokens": 774}

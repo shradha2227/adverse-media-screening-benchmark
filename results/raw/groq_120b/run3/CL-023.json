@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-023",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article describes Olga Ivanova as born in 1996, a cryptocurrency firm founder and entrepreneur, whereas the customer profile lists Olga Ivanova born in 1954, a retired pharmacist with no employer.\",\"rationale\":\"The date of birth and occupation differ, indicating the article refers to a different individual despite the same name and city.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article describes Olga Ivanova as born in 1996, a cryptocurrency firm founder and entrepreneur, whereas the customer profile lists Olga Ivanova born in 1954, a retired pharmacist with no employer.",
+  "rationale": "The date of birth and occupation differ, indicating the article refers to a different individual despite the same name and city."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 502,
+ "output_tokens": 254,
+ "reasoning_tokens": 158,
+ "total_tokens": 756,
+ "latency_s": 1.119,
+ "timestamp": "2026-12-23T01:54:45.757011+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Olga Ivanova, DOB 1954-05-05, retired pharmacist, Tallinn, Estonian. Article: Olga Ivanova, born 1996, founder of crypto firm, charged with money laundering. Different DOB (1996 vs 1954) and occupation (entrepreneur vs retired pharmacist). Same name and city, but DOB mismatch. The instruction: compare identifying details (name, date of birth or age, city, occupation, employer). Since DOB does not match, it's not the same person. So decision is NO_MATCH. Confidence high, maybe 0.95. Evidence: article says born 1996, founder of crypto firm, etc. Rationale: mismatch in DOB and occupation."
+}

@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-109",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NO_MATCH\",\"confidence\":0.96,\"evidence\":\"The article refers to Mohammed Rezaie, a 39‑year‑old import company owner, whereas the customer is Mohammad Rezaei, a 55‑year‑old taxi driver in Toronto. Names, ages, occupations and employers differ.\",\"rationale\":\"The identifying details do not match the customer profile, so the article is not about this customer.\"}",
+ "parsed": {
+  "decision": "NO_MATCH",
+  "confidence": 0.96,
+  "evidence": "The article refers to Mohammed Rezaie, a 39‑year‑old import company owner, whereas the customer is Mohammad Rezaei, a 55‑year‑old taxi driver in Toronto. Names, ages, occupations and employers differ.",
+  "rationale": "The identifying details do not match the customer profile, so the article is not about this customer."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NO_MATCH",
+ "input_tokens": 501,
+ "output_tokens": 215,
+ "reasoning_tokens": 118,
+ "total_tokens": 716,
+ "latency_s": 4.221,
+ "timestamp": "2026-12-23T01:54:38.256464+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to compare profile: Mohammad Rezaei, DOB 1969-07-01, age would be 55 in 2024, Canadian, Toronto, taxi driver, employer Lakeshore Cab Co.\n\nArticle: Mohammed Rezaie, 39, owner of import company Northline Aero Supply, sanctions violations. Age 39, different spelling of name (Mohammed vs Mohammad, Rezaie vs Rezaei). Different occupation (owner of import firm), different employer. Not same person. So NO_MATCH. Confidence high maybe 0.95.\n\nProvide JSON."
+}

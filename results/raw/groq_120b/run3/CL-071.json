@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-071",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.99,\"evidence\":\"The article names Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles, matching the customer's name (Claire Martel-Dubois), age, city, occupation and employer, and accuses her of defrauding agricultural subsidies.\",\"rationale\":\"All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.99,
+  "evidence": "The article names Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles, matching the customer's name (Claire Martel-Dubois), age, city, occupation and employer, and accuses her of defrauding agricultural subsidies.",
+  "rationale": "All identifying details align with the customer profile and the article alleges financial crime, so it is an adverse media match."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 526,
+ "output_tokens": 286,
+ "reasoning_tokens": 181,
+ "total_tokens": 812,
+ "latency_s": 0.872,
+ "timestamp": "2026-12-23T02:02:29.900876+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer profile: Full name Claire Martel-Dubois, DOB 1977-01-14, age would be 48 in 2025 (2025-1977=48). City Tours. Occupation finance director. Employer Loire Vignobles S.A.\n\nArticle: mentions \"Claire Dubois, 48, finance director of the Tours-based wine group Loire Vignobles\". That's matching: name Claire Dubois vs Claire Martel-Dubois (likely same person, hyphenated surname). Age matches 48. City Tours matches. Occupation matches. Employer matches. Article accuses of subsidy fraud (financial crime). So decision MATCH.\n\nConfidence high, maybe 0.99.\n\nEvidence: name, age, role, employer, location, accusation.\n\nRationale: matches details and accusations.\n\nReturn JSON."
+}

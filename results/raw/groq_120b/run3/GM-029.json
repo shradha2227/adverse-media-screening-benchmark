@@ -1,0 +1,28 @@
+{
+ "case_id": "GM-029",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"NOT_ADVERSE\",\"confidence\":0.98,\"evidence\":\"The article names Aurelia Vanecková, age 42, anti-financial crime lead at Vltava Merchant Partners, and describes her as the whistleblower who uncovered and reported a sanctions evasion ring, receiving commendation from prosecutors.\",\"rationale\":\"She is featured positively as a whistleblower and collaborator with authorities, with no accusations of financial crime, so the media is not adverse toward her.\"}",
+ "parsed": {
+  "decision": "NOT_ADVERSE",
+  "confidence": 0.98,
+  "evidence": "The article names Aurelia Vanecková, age 42, anti-financial crime lead at Vltava Merchant Partners, and describes her as the whistleblower who uncovered and reported a sanctions evasion ring, receiving commendation from prosecutors.",
+  "rationale": "She is featured positively as a whistleblower and collaborator with authorities, with no accusations of financial crime, so the media is not adverse toward her."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "NOT_ADVERSE",
+ "input_tokens": 555,
+ "output_tokens": 222,
+ "reasoning_tokens": 115,
+ "total_tokens": 777,
+ "latency_s": 0.695,
+ "timestamp": "2026-12-23T01:52:15.542645+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is adverse media about the bank customer. The article describes Aurelia Vanecková as whistleblower who helped authorities dismantle sanctions evasion ring. She is not accused of wrongdoing; she is praised. So it's about the customer, but not adverse. So decision NOT_ADVERSE.\n\nConfidence high, maybe 0.98.\n\nEvidence: article mentions her name, age 42, occupation, employer, and that she discovered falsification and cooperated, not accused.\n\nRationale: She is portrayed positively, not accused.\n\nReturn JSON."
+}

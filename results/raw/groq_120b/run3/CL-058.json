@@ -1,0 +1,28 @@
+{
+ "case_id": "CL-058",
+ "model_key": "groq_120b",
+ "model_id": "openai/gpt-oss-120b",
+ "run": 3,
+ "temperature": 0,
+ "max_tokens": 2048,
+ "seed": 42,
+ "prompt_version": "eb0e5edfbad6",
+ "raw_text": "{\"decision\":\"MATCH\",\"confidence\":0.98,\"evidence\":\"Annika Lund, 43, is identified as having worked under her maiden name Bergström, matching the customer's name; she is a portfolio manager at Norrsken Asset Management in Stockholm, the same employer and occupation; the article accuses her of fraud and market abuse.\",\"rationale\":\"The article refers to the same individual (maiden name Bergström) and alleges financial crime, meeting the MATCH criteria.\"}",
+ "parsed": {
+  "decision": "MATCH",
+  "confidence": 0.98,
+  "evidence": "Annika Lund, 43, is identified as having worked under her maiden name Bergström, matching the customer's name; she is a portfolio manager at Norrsken Asset Management in Stockholm, the same employer and occupation; the article accuses her of fraud and market abuse.",
+  "rationale": "The article refers to the same individual (maiden name Bergström) and alleges financial crime, meeting the MATCH criteria."
+ },
+ "parse_ok": true,
+ "parse_error": null,
+ "decision": "MATCH",
+ "input_tokens": 520,
+ "output_tokens": 303,
+ "reasoning_tokens": 196,
+ "total_tokens": 823,
+ "latency_s": 1.078,
+ "timestamp": "2026-12-23T01:55:15.760112+00:00",
+ "finish_reason": "stop",
+ "reasoning_text": "We need to decide if article is about the customer. Customer: Annika Bergström, DOB 1981-10-30, Swedish, Stockholm, portfolio manager, employer Norrsken Asset Management AB.\n\nArticle: Annika Lund, 43, portfolio manager at Stockholm fund house Norrsken Asset Management, charged with fraud and market abuse. It says she worked under her maiden name Bergström until marriage last year. So Annika Lund is same person as Annika Bergström (maiden name). Age 43 matches DOB? Published 2025-09-23, age 43 => birth year approx 2025-43 = 1982, close to 1981. So matches. Therefore article is about this customer and accuses of financial crime. So decision MATCH.\n\nConfidence high, maybe 0.98.\n\nEvidence: name, maiden name, employer, age, location.\n\nRationale: matches identity and accusations.\n\nReturn JSON."
+}
