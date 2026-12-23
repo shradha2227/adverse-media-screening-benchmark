@@ -312,10 +312,10 @@ def ranking_statement(df):
     fv = df[df.section == "first_run_view"].set_index("model")
     full = df[(df.section == "full_view") & (df.subset == "all")].set_index("model")
     def order(t):
-        return sorted(MODELS, key=lambda m: -t.loc[m, "value"])
-    def ties(t):
-        vals = [round(t.loc[m, "value"], 9) for m in MODELS]
-        return len(set(vals)) < len(vals)
+        """Ranking text, best first; models with exactly equal accuracy are joined with ' = ' (a tie)."""
+        levels = sorted({round(t.loc[m, "value"], 9) for m in MODELS}, reverse=True)
+        return " > ".join(" = ".join(MODEL_NAMES[m] for m in MODELS if round(t.loc[m, "value"], 9) == v)
+                          for v in levels)
     o1, o2 = order(fv), order(full)
     def overlaps(t):
         pairs = []
@@ -323,8 +323,7 @@ def ranking_statement(df):
             if t.loc[a, "ci_low"] <= t.loc[b, "ci_high"] and t.loc[b, "ci_low"] <= t.loc[a, "ci_high"]:
                 pairs.append(f"{MODEL_NAMES[a]} / {MODEL_NAMES[b]}")
         return pairs
-    lines = [f"  First-run ranking: {' > '.join(MODEL_NAMES[m] for m in o1)}" + (" (contains ties)" if ties(fv) else ""),
-             f"  Full-view ranking: {' > '.join(MODEL_NAMES[m] for m in o2)}" + (" (contains ties)" if ties(full) else "")]
+    lines = [f"  First-run ranking: {o1}", f"  Full-view ranking: {o2}   ('=' means tied)"]
     lines.append("  The first-run ranking " + ("HOLDS in the full view." if o1 == o2 else "does NOT hold in the full view."))
     ov1, ov2 = overlaps(fv), overlaps(full)
     lines.append(f"  Overlapping 95% CIs - first-run view: {', '.join(ov1) or 'none'}; full view: {', '.join(ov2) or 'none'}.")
@@ -359,6 +358,8 @@ def bar_chart(values, path, title, ylabel, note, ylim=(0, 1.0)):
     ax.set_xticks(xs, [MODEL_NAMES[m] for m, *_ in values], color=TEXT)
     ax.set_ylim(*ylim)
     style(ax, title, ylabel)
+    if ylim[1] > 1.0:                                    # headroom for labels, but no tick above 100%
+        ax.set_yticks(np.linspace(0, 1, 6))
     fig.text(0.01, 0.01, note, fontsize=8, color=TEXT2)
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(path, dpi=150, facecolor=SURFACE)
@@ -372,14 +373,14 @@ def make_charts(df):
 
     note = "Whiskers: 95% bootstrap CI (1,000 resamples over cases, seed 42). 150 cases x 3 runs per model."
     bar_chart(get("overall", "all", "accuracy"), OUT / "accuracy_ci.png",
-              "Accuracy by model", "Accuracy", note)
+              "Accuracy by model", "Accuracy", note, ylim=(0, 1.1))
     fpr = get("overall", "all", "nomatch_hard_fpr")
     top = max(h for *_, h in fpr if not pd.isna(h))
     bar_chart(fpr, OUT / "nomatch_hard_fpr.png",
               "False positives on hard NO_MATCH cases (predicted MATCH)", "Share predicted MATCH",
-              "Same or near-identical name, different person ("
+              "Same or similar name, different person: "
               + str(int(df[(df.section == "overall") & (df.metric == "nomatch_hard_fpr")].n_cases.iloc[0]))
-              + " cases x 3 runs). " + note.split(". ")[0] + ".",
+              + " cases x 3 runs. Whiskers: 95% bootstrap CI (1,000 resamples, seed 42).",
               ylim=(0, max(0.1, min(1.0, top * 1.35))))
 
     # accuracy by difficulty: grouped bars, colour = model, legend + direct labels
@@ -394,13 +395,14 @@ def make_charts(df):
                    label=MODEL_NAMES[m] if g_i == 0 else None)
             ax.errorbar(x, r.value, yerr=[[r.value - r.ci_low], [r.ci_high - r.value]], fmt="none",
                         ecolor=TEXT, elinewidth=1.1, capsize=4, zorder=3)
-            ax.text(x, r.ci_high + 0.02, f"{100 * r.value:.0f}%", ha="center", va="bottom", color=TEXT, fontsize=9)
+            ax.text(x, r.ci_high + 0.02, f"{100 * r.value:.1f}%", ha="center", va="bottom", color=TEXT, fontsize=9)
     n_easy = int(df[(df.section == "by_difficulty") & (df.subset == "easy")].n_cases.iloc[0])
     n_hard = int(df[(df.section == "by_difficulty") & (df.subset == "hard")].n_cases.iloc[0])
     ax.set_xticks([0, 1], [f"Easy ({n_easy} cases)", f"Hard ({n_hard} cases)"], color=TEXT)
-    ax.set_ylim(0, 1.12)
+    ax.set_ylim(0, 1.1)
     style(ax, "Accuracy by difficulty", "Accuracy")
-    ax.legend(frameon=False, loc="upper right", ncol=3, fontsize=9, labelcolor=TEXT, bbox_to_anchor=(1, 1.02))
+    ax.set_yticks(np.linspace(0, 1, 6))
+    ax.legend(frameon=False, loc="upper center", ncol=3, fontsize=9, labelcolor=TEXT, bbox_to_anchor=(0.5, -0.1))
     fig.text(0.01, 0.01, note, fontsize=8, color=TEXT2)
     fig.tight_layout(rect=(0, 0.04, 1, 1))
     fig.savefig(OUT / "accuracy_by_difficulty.png", dpi=150, facecolor=SURFACE)
