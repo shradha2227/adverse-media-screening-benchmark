@@ -14,6 +14,10 @@ What it computes (parse failures always count as wrong answers, and are also rep
   (% of cases whose decision was not identical in all 3 runs).
 - First-run view (run 1, Claude-written cases only) next to the full view (all runs, both generators).
 - Median latency and median input / output / reasoning tokens per call. Free tiers only: no cost figures.
+- ADDED AFTER SEEING THE RESULTS: exact Clopper-Pearson 95% intervals for per-case accuracy
+  (run 1 only, and "correct in all 3 runs"), printed next to bootstrap CIs for the same quantities.
+  Reason: two models made zero errors, and a bootstrap CI collapses to [100%, 100%] then,
+  which understates the uncertainty. This was not in the original plan.
 
 Outputs: results/metrics.csv and four charts in results/:
   accuracy_ci.png, nomatch_hard_fpr.png, accuracy_by_difficulty.png, flip_rate.png
@@ -22,6 +26,7 @@ Then prints a short summary in which every number is read back from results/metr
 Run (from the project folder):  python src/analyze.py
 """
 import json
+import math
 import sys
 from itertools import combinations
 from pathlib import Path
@@ -145,6 +150,34 @@ def with_ci(fn, p, gold, mask, W):
     return point, lo, hi, boots
 
 
+# ---------------------------------------------------------------- exact binomial interval
+# ADDED AFTER SEEING THE RESULTS (not in the original plan): when a model makes zero errors, every
+# bootstrap resample is also 100% correct, so the bootstrap CI is [100%, 100%] and understates the
+# uncertainty. The Clopper-Pearson interval is exact for a binomial count and stays honest at 0 or n.
+# Computed by hand (no scipy): exact binomial tail sums, solved for p by bisection.
+
+def binom_cdf(k, n, p):
+    """P(X <= k) for X ~ Binomial(n, p)."""
+    if k < 0:
+        return 0.0
+    if k >= n:
+        return 1.0
+    return sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(k + 1))
+
+
+def clopper_pearson(x, n, alpha=0.05):
+    """Exact two-sided (1 - alpha) interval for x successes in n trials."""
+    def solve(f):                                     # f is increasing in p; find p with f(p) = 0
+        lo, hi = 0.0, 1.0
+        for _ in range(100):
+            mid = (lo + hi) / 2
+            lo, hi = (mid, hi) if f(mid) < 0 else (lo, mid)
+        return (lo + hi) / 2
+    lower = 0.0 if x == 0 else solve(lambda p: (1 - binom_cdf(x - 1, n, p)) - alpha / 2)   # P(X >= x) = a/2
+    upper = 1.0 if x == n else solve(lambda p: alpha / 2 - binom_cdf(x, n, p))             # P(X <= x) = a/2
+    return lower, upper
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -209,6 +242,18 @@ def main():
         add("variance", m, "all", "accuracy_std_runs", float(np.std(per_run, ddof=1)), n_cases=n, n_answers=n * len(RUNS))
         pt, lo, hi, _ = with_ci(flip_rate, p, gold, allc, W)
         add("variance", m, "all", "flip_rate", pt, lo, hi, n, n * len(RUNS))
+
+    # ---- ADDED AFTER SEEING THE RESULTS: exact Clopper-Pearson vs bootstrap, per case (150 cases)
+    # "run1": the case was answered correctly in run 1. "all3": the case was answered correctly in all 3 runs.
+    for m in MODELS:
+        correct = pred[m] == gold[:, None]
+        for name, ok in (("run1", correct[:, 0]), ("all3", correct.all(axis=1))):
+            x = int(ok.sum())
+            lo, hi = clopper_pearson(x, n)
+            add("exact_ci", m, name, "accuracy_clopper_pearson", x / n, lo, hi, n, n)
+            boots = W @ ok.astype(float) / W.sum(axis=1)
+            blo, bhi = np.percentile(boots, [2.5, 97.5])
+            add("exact_ci", m, name, "accuracy_bootstrap", x / n, blo, bhi, n, n)
 
     # ---- first-run view (run 1, claude cases) vs full view (all runs, both generators)
     claude = subsets["claude"]
@@ -298,6 +343,17 @@ def print_tables(df):
               f"{fmt(g('easy').value, g('easy').ci_low, g('easy').ci_high):<26} "
               f"{fmt(g('hard').value, g('hard').ci_low, g('hard').ci_high)}")
     print(ranking_statement(df))
+
+    print("\n=== Exact vs bootstrap 95% intervals, per case (n = 150) "
+          "[ADDED AFTER SEEING THE RESULTS: the bootstrap understates uncertainty at 100%] ===")
+    x = df[df.section == "exact_ci"]
+    print(f"  {'model':<22} {'view':<22} {'accuracy':>9}   {'Clopper-Pearson (exact)':<26} bootstrap")
+    for m in MODELS:
+        for s, label in (("run1", "run 1"), ("all3", "correct in all 3 runs")):
+            cp = x[(x.model == m) & (x.subset == s) & (x.metric == "accuracy_clopper_pearson")].iloc[0]
+            bs = x[(x.model == m) & (x.subset == s) & (x.metric == "accuracy_bootstrap")].iloc[0]
+            print(f"  {MODEL_NAMES[m]:<22} {label:<22} {100 * cp.value:>8.1f}%   "
+                  f"[{100 * cp.ci_low:.1f}%, {100 * cp.ci_high:.1f}%]{'':<10} [{100 * bs.ci_low:.1f}%, {100 * bs.ci_high:.1f}%]")
 
     print("\n=== Latency and tokens per call (medians) ===")
     e = df[df.section == "efficiency"]
@@ -437,6 +493,11 @@ def summary(m):
     else:
         print("- No accuracy difference between any two models is clear of zero in the paired bootstrap.")
     print(f"- Highest point accuracy: {MODEL_NAMES[best]}; lowest: {MODEL_NAMES[worst]}.")
+    cp = {k: val("exact_ci", k, "all3", "accuracy_clopper_pearson") for k in MODELS}
+    print("- Added after seeing the results: exact Clopper-Pearson 95% intervals for cases correct in all 3 runs "
+          "(n = 150), because a bootstrap CI collapses at 100%: " + "; ".join(
+        f"{MODEL_NAMES[k]} {p(cp[k].value)} ({p(cp[k].ci_low)}-{p(cp[k].ci_high)})" for k in MODELS) +
+          ". Even a perfect score on 150 cases is compatible with a true accuracy as low as the lower bound.")
     print("- MATCH recall (share of true matches found): " + "; ".join(
         f"{MODEL_NAMES[k]} {p(val('overall', k, 'all', 'match_recall').value)}" for k in MODELS) + ".")
     print("- Hard NO_MATCH cases wrongly flagged as MATCH: " + "; ".join(
