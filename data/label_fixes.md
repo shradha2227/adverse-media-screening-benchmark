@@ -14,8 +14,26 @@ evidence or case_id. Answers are in `data/hand_labels.csv`.
 | claude  | 15 | 20 | 75.0% |
 | gemini  | 10 | 10 | 100.0% |
 
-**Caveat on independence:** some of the human labels from case 3 onward were checked with AI assistance.
-So this agreement figure is not a fully independent human check of the gold labels.
+**Caveat on independence (made precise 2026-12-24; replaces an earlier, vaguer note):** the first 4 cases
+labelled, by `labelled_at` in `data/hand_labels.csv`, were confirmed with AI assistance:
+
+| Order | case_id | labelled_at | Human | Gold |
+|---:|---|---|---|---|
+| 1 | CL-055 | 2026-12-17T16:15:40 | MATCH | MATCH |
+| 2 | GM-023 | 2026-12-17T16:22:00 | NO_MATCH | NO_MATCH |
+| 3 | CL-005 | 2026-12-17T16:23:57 | NO_MATCH | NO_MATCH |
+| 4 | CL-070 | 2026-12-17T16:25:57 | MATCH | MATCH |
+
+All 4 agree with the gold label. Agreement on the remaining 26 independent labels, computed from
+`data/hand_labels.csv` and the case files:
+
+| Group  | Agree | Total | Agreement |
+|--------|------:|------:|----------:|
+| Overall | 21 | 26 | 80.8% |
+| claude  | 12 | 17 | 70.6% |
+| gemini  |  9 |  9 | 100.0% |
+
+All 5 disagreements below are among the 26 independent labels.
 
 ### Disagreements (5): all gold labels upheld
 

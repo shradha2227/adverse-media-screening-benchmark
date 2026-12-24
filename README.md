@@ -1,11 +1,15 @@
 # Adverse Media Screening Benchmark (AMSB)
 
-> **Status: model runs in progress (started 2026-12-17, expected to finish ~2026-12-22); results and analysis pending.**
-> This README describes the dataset, models and method. It contains no accuracy figures yet.
+> **Status: complete.** Model runs finished on 2026-12-23 (UTC); analysis in `results/`.
+> **Headline:** the benchmark is saturated. Across 1,350 answers (3 models × 150 cases × 3 runs) there was
+> exactly one wrong answer, so these cases cannot tell the three models apart.
 
 AMSB is a small, free benchmark that tests whether large language models can do one step of bank
 adverse media screening: deciding whether a news article is about a given customer and whether it
 accuses them of financial crime.
+
+The dataset is also published on Hugging Face (see [`hf_dataset_card.md`](hf_dataset_card.md)), and there is a
+plain-language write-up for compliance readers in [`blog_post.md`](blog_post.md).
 
 ## Task
 
@@ -17,6 +21,101 @@ one news article. The model must choose one label:
 | `MATCH` | The article is about this customer and describes financial crime (fraud, money laundering, sanctions evasion, bribery). |
 | `NO_MATCH` | The article is adverse, but about a different person. |
 | `NOT_ADVERSE` | The article is about this customer, but is not adverse. |
+
+## Results
+
+All numbers below come from `results/metrics.csv`, written by `python src/analyze.py`. Parse failures count as
+wrong answers (there were none). Bootstrap CIs use 1,000 resamples over cases with seed 42; a resampled case
+brings all 3 of its runs.
+
+**Overall** (150 cases × 3 runs per model)
+
+| Model | Accuracy, all runs (95% bootstrap CI) | Cases correct in all 3 runs (95% Clopper-Pearson) | Same, 95% bootstrap CI | Macro-F1 | MATCH recall | Hard NO_MATCH flagged as MATCH | Parse failures |
+|---|---|---|---|---|---|---|---|
+| gpt-oss-120b | 99.8% (99.3–100.0%) | 99.3% (96.3–99.98%) | 98.0–100.0% | 0.998 (0.994–1.000) | 99.4% (98.0–100.0%) | 0.0% | 0.0% |
+| gpt-oss-20b | 100.0% (100.0–100.0%) | 100.0% (97.6–100.0%) | 100.0–100.0% | 1.000 | 100.0% | 0.0% | 0.0% |
+| gemini-3.5-flash-lite | 100.0% (100.0–100.0%) | 100.0% (97.6–100.0%) | 100.0–100.0% | 1.000 | 100.0% | 0.0% | 0.0% |
+
+*Why two kinds of interval:* when a model makes no errors, every bootstrap resample is also perfect, so the bootstrap
+interval collapses to 100–100% and understates the uncertainty. The exact Clopper-Pearson interval (computed per case,
+n = 150) does not: a perfect score on 150 cases is consistent with a true accuracy as low as 97.6%. The Clopper-Pearson
+intervals were **added after seeing the results** (see Limitations). For run 1 alone the figures are the same as for
+"correct in all 3 runs", because gpt-oss-120b's only error was in run 1.
+
+![Accuracy by model, with 95% bootstrap CIs](results/accuracy_ci.png)
+
+**By difficulty and by who wrote the case** (accuracy, all runs)
+
+| Model | Easy (82 cases) | Hard (68 cases) | Claude-written (120) | Gemini-written (30) |
+|---|---|---|---|---|
+| gpt-oss-120b | 100.0% | 99.5% (98.3–100.0%) | 99.7% (99.1–100.0%) | 100.0% |
+| gpt-oss-20b | 100.0% | 100.0% | 100.0% | 100.0% |
+| gemini-3.5-flash-lite | 100.0% | 100.0% | 100.0% | 100.0% |
+
+![Accuracy by difficulty](results/accuracy_by_difficulty.png)
+
+**Hard NO_MATCH false positives.** On the 37 hard NO_MATCH cases (same or near-identical name, different person),
+no model ever answered MATCH.
+
+![False positives on hard NO_MATCH cases](results/nomatch_hard_fpr.png)
+
+**Paired comparisons** (accuracy difference, same bootstrap resamples for both models)
+
+| Comparison | Difference | 95% CI |
+|---|---|---|
+| gpt-oss-120b − gpt-oss-20b | −0.2 points | −0.7 to 0.0 |
+| gpt-oss-120b − gemini-3.5-flash-lite | −0.2 points | −0.7 to 0.0 |
+| gpt-oss-20b − gemini-3.5-flash-lite | 0.0 points | 0.0 to 0.0 |
+
+Every interval includes zero: no model is shown to be better than another.
+
+**Run-to-run stability** (temperature 0, seed 42 on every call)
+
+| Model | Flip rate (cases whose decision changed across runs) | Std of accuracy across the 3 runs |
+|---|---|---|
+| gpt-oss-120b | 0.7% (0.0–2.0%) | 0.38 points |
+| gpt-oss-20b | 0.0% | 0.00 points |
+| gemini-3.5-flash-lite | 0.0% | 0.00 points |
+
+![Flip rate](results/flip_rate.png)
+
+**First-run view vs full view.** The "first-run view" uses only run 1 on the 120 Claude-written cases; the "full view"
+uses all 3 runs on all 150 cases.
+
+| Model | First-run view | Full view |
+|---|---|---|
+| gpt-oss-120b | 99.2% (97.3–100.0%) | 99.8% (99.3–100.0%) |
+| gpt-oss-20b | 100.0% | 100.0% |
+| gemini-3.5-flash-lite | 100.0% | 100.0% |
+
+The ranking is the same in both views (gpt-oss-20b = gemini-3.5-flash-lite > gpt-oss-120b), so formally the
+first-run ranking holds. But the 95% CIs of every pair of models overlap in both views, and the whole gap is one
+answer, so the ranking does not separate the models.
+
+**Latency and tokens per call** (medians; free tiers, so no cost figures)
+
+| Model | Latency | Input tokens | Output tokens | Reasoning tokens |
+|---|---|---|---|---|
+| gpt-oss-120b | 0.85 s | 526 | 240 | 142 |
+| gpt-oss-20b | 0.50 s | 526 | 236.5 | 142 |
+| gemini-3.5-flash-lite | 0.87 s | 443 | 102 | not reported |
+
+## Key findings
+
+1. **Ceiling effect.** Of 1,350 answers, one was wrong (gpt-oss-120b, run 1, case CL-072). Two models scored 100%
+   in every run. The benchmark is too easy for these models to rank them; see Limitations for the likely reason.
+2. **Models got the name variants that the human checker missed.** In the hand-label check, the human labeller's
+   only 5 disagreements were MATCH-hard name variants (CL-036, CL-115, CL-082, CL-014, CL-065), each answered
+   NO_MATCH. All three models answered MATCH on all 5, in every run: 45 of 45 answers correct. (The human was
+   checking labels, not working under screening conditions, so this is a contrast, not a human-vs-model benchmark.)
+3. **Non-determinism at temperature 0 with a fixed seed: the CL-072 case.** The customer is *Siobhán Ní Bhriain*,
+   a pharmacy owner in Cork born in 1984; the article accuses *Siobhan O'Brien*, 42, owner of the same named pharmacy
+   in Cork, of defrauding the health service. Age, city, occupation and employer all match; the name is the anglicised
+   form of the Irish name. gpt-oss-120b received the identical input three times. In run 1 it answered **NO_MATCH**
+   (confidence 0.85), reasoning that O'Brien and Ní Bhriain are "different surnames". In runs 2 and 3 it answered
+   **MATCH** (confidences 0.95 and 0.96), correctly noting that Ní Bhriain is the Irish form of O'Brien. So a fixed
+   temperature and seed did not make this provider's model fully deterministic, and its run-1 error came from
+   letting a surname mismatch outweigh four matching identifiers.
 
 ## Dataset
 
@@ -61,19 +160,20 @@ labels and difficulties are allowed values, the article body is 80–120 words, 
 **Hand-label check** (`src/label_cli.py`, log in `data/label_fixes.md`)
 
 A human labelled a fixed random sample of 30 cases (seed 42: 20 main, 10 Gemini) without seeing the gold label.
+The first 4 cases labelled (by `labelled_at` in `data/hand_labels.csv`: CL-055, GM-023, CL-005, CL-070) were
+confirmed with AI assistance, so agreement is reported both for all 30 and for the 26 labelled independently after them.
 
-| Group | Agreement |
-|---|---|
-| Overall | 25 / 30 = 83.3% |
-| Claude-written | 15 / 20 = 75.0% |
-| Gemini-written | 10 / 10 = 100.0% |
+| Group | All 30 | 26 independent |
+|---|---|---|
+| Overall | 25 / 30 = 83.3% | 21 / 26 = 80.8% |
+| Claude-written | 15 / 20 = 75.0% | 12 / 17 = 70.6% |
+| Gemini-written | 10 / 10 = 100.0% | 9 / 9 = 100.0% |
 
-- **Disagreements:** all 5 were MATCH-hard name-variant cases (nickname or transliteration).
-  The labeller first treated the name variant as a different person.
+- **Disagreements:** all 5 were MATCH-hard name-variant cases (nickname, short form or transliteration), all among
+  the 26 independent labels. The labeller treated the name variant as a different person.
 - **Review:** each disagreement was reviewed. Every other identifier matched the customer, so all gold labels were upheld.
   **No gold labels were changed.**
-- **Not fully independent:** some hand labels from case 3 onward were checked with AI assistance, so the agreement is not a fully independent human check.
-- **Extra check:** a separate check of GM-009 (an unusual diminutive, "Jarkki" for Jarkko) agreed with the gold label MATCH. It is not counted in the 25/30.
+- **Extra check:** a separate check of GM-009 (an unusual diminutive, "Jarkki" for Jarkko) agreed with the gold label MATCH. It is not counted above.
 
 ## Models
 
@@ -147,6 +247,38 @@ Respond with JSON only, no other text, in exactly this format:
 **Parsing is strict.** A reply counts only if it is a JSON object whose `decision` is exactly `MATCH`, `NO_MATCH`
 or `NOT_ADVERSE`. Anything else is recorded as a parse failure. Decisions are never guessed or repaired.
 
+## Limitations
+
+- **Synthetic, clean data with explicit identifiers.** Every article states a name plus age or date of birth, city,
+  occupation and employer, in short, well-formed English. Real adverse media is messier. This is the likely reason
+  the benchmark saturates.
+- **Small n.** 150 cases. Even a perfect score is consistent with a true accuracy as low as 97.6% (Clopper-Pearson),
+  and the hard subsets are smaller still (for example 19 MATCH-hard cases).
+- **English only**, and every article is 80–120 words.
+- **Free models only:** two GPT-OSS models on Groq and Gemini 3.5 Flash Lite. No paid or frontier models were tested.
+- **One prompt.** A single frozen prompt was used; results may differ with other prompts.
+- **Gemini-family overlap.** Gemini 3.8 Flash wrote 30 cases, and Gemini 3.5 Flash Lite, from the same family, is tested.
+  The Gemini-written cases also differ in style (Title Case headlines, more formal wording). With every model at or near
+  100% on both case sources, any same-family advantage cannot be assessed.
+- **Claude wrote 120 cases** and is not tested.
+- **Clopper-Pearson intervals were added after seeing the results**, because the bootstrap collapses at 100%. The other
+  metrics followed the analysis plan.
+- **Hand check is small and partly AI-assisted:** 30 cases, of which the first 4 had AI confirmation (see above).
+- **Runs were spread over about 5 days** (first answer 2026-12-17 22:09 UTC, last 2026-12-23 02:03 UTC) because of
+  free-tier daily limits. Provider-side model updates during that window cannot be ruled out.
+- **Provider non-determinism.** Temperature 0 and a fixed seed did not make gpt-oss-120b fully deterministic (CL-072),
+  and a rerun may not give identical answers. The cached answers in `results/raw/` are the record of this run.
+- **Name check:** customer names were checked by hand against well-known people, not with a search. Any resemblance to a real person is unintended.
+
+## Next version
+
+To make the benchmark discriminate between models, the next version should add harder, more realistic cases:
+- **Missing date of birth or age**, so identity must rest on weaker identifiers.
+- **Multiple people per article**, where only one of several named people could be the customer.
+- **Transliteration without other identifiers**, for example a transliterated name with only a city.
+- **Non-English sources**, and articles quoting translated names.
+- **Longer articles**, where the identifying details are spread out or buried.
+
 ## Repository layout
 
 ```
@@ -158,8 +290,14 @@ src/generate_gemini.py      writes the 30 Gemini cases
 src/label_cli.py            hand-label check
 src/prompt.py               the frozen prompt
 src/run_models.py           runs the benchmark with caching and rate limiting
+src/analyze.py              metrics, intervals, charts and summary
+src/upload_hf.py            uploads the dataset and card to Hugging Face (--dry-run first)
 tools/build_main_cases/     master source files for the 120 Claude cases
 results/raw/                every model answer, one JSON file per case x model x run
+results/metrics.csv         every metric, with CIs
+results/*.png               the four charts
+hf_dataset_card.md          Hugging Face dataset card
+blog_post.md                plain-language write-up
 ```
 
 ## How to reproduce
@@ -179,19 +317,10 @@ results/raw/                every model answer, one JSON file per case x model x
    - **Resuming:** answers are cached in `results/raw/`, so you can stop and resume at any time.
    - **Daily limits:** when a model reaches its daily limit, that model stops for the day while the others continue. The script prints when to run it again.
    - **Errors:** a billing or payment error stops the run and is never retried.
-   - **Pacing:** `groq_120b` is paced at 80% of its per-minute limits (`pacing_safety_margin` in `config.yaml`).
-     This was added after it hit the requests-per-minute limit on day 1.
-5. **Analysis:** `src/analyze.py` is pending.
-
-Because the provider models may change over time, a rerun may not give identical answers. The cached
-answers in `results/raw/` are the record of this run.
-
-## Known caveats so far
-
-- **Synthetic data:** the cases are synthetic, small in number (150) and English-only.
-- **Gemini-family overlap:** Gemini 3.8 Flash wrote 30 cases, and Gemini 3.5 Flash Lite, from the same model family, is being tested.
-  The Gemini-written cases also differ in style: Title Case headlines and more formal wording.
-- **Name check:** customer names were checked by hand against well-known people, not with a search. Any resemblance to a real person is unintended.
+   - **Pacing:** both Groq models are paced at 80% of their per-minute limits (`pacing_safety_margin` in `config.yaml`),
+     added after each hit the requests-per-minute limit.
+5. **Analyse:** `python src/analyze.py`. It reads `results/raw/`, writes `results/metrics.csv` and the four charts, and
+   prints a summary in which every number is read back from `metrics.csv`. It makes no API calls.
 
 ## License
 
