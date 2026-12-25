@@ -1,6 +1,6 @@
 """Upload the AMSB dataset to Hugging Face as a public dataset repository.
 
-Uploads, in one commit, to https://huggingface.co/datasets/shradha2227/adverse-media-screening-benchmark :
+Uploads, in one commit, to https://huggingface.co/datasets/Shradha2227/adverse-media-screening-benchmark :
   data/cases_main.jsonl    -> cases_main.jsonl
   data/cases_gemini.jsonl  -> cases_gemini.jsonl
   hf_dataset_card.md       -> README.md   (the dataset card)
@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPO_ID = "shradha2227/adverse-media-screening-benchmark"
+REPO_ID = "Shradha2227/adverse-media-screening-benchmark"  # Hugging Face username (capital S), not the GitHub one
 FILES = [  # (local path, path in the dataset repo)
     (ROOT / "data" / "cases_main.jsonl", "cases_main.jsonl"),
     (ROOT / "data" / "cases_gemini.jsonl", "cases_gemini.jsonl"),

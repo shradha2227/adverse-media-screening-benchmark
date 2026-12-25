@@ -30,6 +30,8 @@ article, decide whether the article is about this customer and whether it accuse
 Code, prompt, every model answer and the full analysis:
 **https://github.com/shradha2227/adverse-media-screening-benchmark**
 
+Load it with `datasets.load_dataset("Shradha2227/adverse-media-screening-benchmark")`.
+
 ## All data is fictional
 
 Every person, company and news outlet in this dataset is invented. Real cities and countries are used for realism.

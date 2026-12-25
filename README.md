@@ -8,7 +8,9 @@ AMSB is a small, free benchmark that tests whether large language models can do 
 adverse media screening: deciding whether a news article is about a given customer and whether it
 accuses them of financial crime.
 
-The dataset is also published on Hugging Face (see [`hf_dataset_card.md`](hf_dataset_card.md)), and there is a
+The dataset is also published on Hugging Face as
+[`Shradha2227/adverse-media-screening-benchmark`](https://huggingface.co/datasets/Shradha2227/adverse-media-screening-benchmark)
+(card: [`hf_dataset_card.md`](hf_dataset_card.md)), and there is a
 plain-language write-up for compliance readers in [`blog_post.md`](blog_post.md).
 
 ## Task
