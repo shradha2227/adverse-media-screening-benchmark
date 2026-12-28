@@ -1,0 +1,61 @@
+system,kind,subset,metric,value,ci_low,ci_high,n_cases
+name_only,baseline,all,accuracy,0.473333,0.393333,0.553500,150
+name_only,baseline,all,macro_f1,0.346396,0.290513,0.402262,150
+name_only,baseline,all,match_recall,0.684211,0.568957,0.803286,57
+name_only,baseline,all,nomatch_hard_fpr,0.972973,0.914286,1.000000,37
+name_only,baseline,MATCH-easy,accuracy,1.000000,1.000000,1.000000,38
+name_only,baseline,MATCH-hard,accuracy,0.052632,0.000000,0.176471,19
+name_only,baseline,NO_MATCH-easy,accuracy,1.000000,1.000000,1.000000,31
+name_only,baseline,NO_MATCH-hard,accuracy,0.027027,0.000000,0.085714,37
+name_only,baseline,NOT_ADVERSE-easy,accuracy,0.000000,0.000000,0.000000,13
+name_only,baseline,NOT_ADVERSE-hard,accuracy,0.000000,0.000000,0.000000,12
+name_plus_dob,baseline,all,accuracy,0.713333,0.640000,0.780000,150
+name_plus_dob,baseline,all,macro_f1,0.509248,0.465208,0.548156,150
+name_plus_dob,baseline,all,match_recall,0.684211,0.568957,0.803286,57
+name_plus_dob,baseline,all,nomatch_hard_fpr,0.000000,0.000000,0.000000,37
+name_plus_dob,baseline,MATCH-easy,accuracy,1.000000,1.000000,1.000000,38
+name_plus_dob,baseline,MATCH-hard,accuracy,0.052632,0.000000,0.176471,19
+name_plus_dob,baseline,NO_MATCH-easy,accuracy,1.000000,1.000000,1.000000,31
+name_plus_dob,baseline,NO_MATCH-hard,accuracy,1.000000,1.000000,1.000000,37
+name_plus_dob,baseline,NOT_ADVERSE-easy,accuracy,0.000000,0.000000,0.000000,13
+name_plus_dob,baseline,NOT_ADVERSE-hard,accuracy,0.000000,0.000000,0.000000,12
+name_dob_employer_city,baseline,all,accuracy,0.713333,0.640000,0.780000,150
+name_dob_employer_city,baseline,all,macro_f1,0.509142,0.464979,0.548960,150
+name_dob_employer_city,baseline,all,match_recall,0.684211,0.568957,0.803286,57
+name_dob_employer_city,baseline,all,nomatch_hard_fpr,0.000000,0.000000,0.000000,37
+name_dob_employer_city,baseline,MATCH-easy,accuracy,1.000000,1.000000,1.000000,38
+name_dob_employer_city,baseline,MATCH-hard,accuracy,0.052632,0.000000,0.176471,19
+name_dob_employer_city,baseline,NO_MATCH-easy,accuracy,1.000000,1.000000,1.000000,31
+name_dob_employer_city,baseline,NO_MATCH-hard,accuracy,1.000000,1.000000,1.000000,37
+name_dob_employer_city,baseline,NOT_ADVERSE-easy,accuracy,0.000000,0.000000,0.000000,13
+name_dob_employer_city,baseline,NOT_ADVERSE-hard,accuracy,0.000000,0.000000,0.000000,12
+groq_120b (run 1),llm_run1,all,accuracy,0.993333,0.980000,1.000000,150
+groq_120b (run 1),llm_run1,all,macro_f1,0.994617,0.983023,1.000000,150
+groq_120b (run 1),llm_run1,all,match_recall,0.982456,0.939962,1.000000,57
+groq_120b (run 1),llm_run1,all,nomatch_hard_fpr,0.000000,0.000000,0.000000,37
+groq_120b (run 1),llm_run1,MATCH-easy,accuracy,1.000000,1.000000,1.000000,38
+groq_120b (run 1),llm_run1,MATCH-hard,accuracy,0.947368,0.818182,1.000000,19
+groq_120b (run 1),llm_run1,NO_MATCH-easy,accuracy,1.000000,1.000000,1.000000,31
+groq_120b (run 1),llm_run1,NO_MATCH-hard,accuracy,1.000000,1.000000,1.000000,37
+groq_120b (run 1),llm_run1,NOT_ADVERSE-easy,accuracy,1.000000,1.000000,1.000000,13
+groq_120b (run 1),llm_run1,NOT_ADVERSE-hard,accuracy,1.000000,1.000000,1.000000,12
+groq_20b (run 1),llm_run1,all,accuracy,1.000000,1.000000,1.000000,150
+groq_20b (run 1),llm_run1,all,macro_f1,1.000000,1.000000,1.000000,150
+groq_20b (run 1),llm_run1,all,match_recall,1.000000,1.000000,1.000000,57
+groq_20b (run 1),llm_run1,all,nomatch_hard_fpr,0.000000,0.000000,0.000000,37
+groq_20b (run 1),llm_run1,MATCH-easy,accuracy,1.000000,1.000000,1.000000,38
+groq_20b (run 1),llm_run1,MATCH-hard,accuracy,1.000000,1.000000,1.000000,19
+groq_20b (run 1),llm_run1,NO_MATCH-easy,accuracy,1.000000,1.000000,1.000000,31
+groq_20b (run 1),llm_run1,NO_MATCH-hard,accuracy,1.000000,1.000000,1.000000,37
+groq_20b (run 1),llm_run1,NOT_ADVERSE-easy,accuracy,1.000000,1.000000,1.000000,13
+groq_20b (run 1),llm_run1,NOT_ADVERSE-hard,accuracy,1.000000,1.000000,1.000000,12
+gemini_flash_lite (run 1),llm_run1,all,accuracy,1.000000,1.000000,1.000000,150
+gemini_flash_lite (run 1),llm_run1,all,macro_f1,1.000000,1.000000,1.000000,150
+gemini_flash_lite (run 1),llm_run1,all,match_recall,1.000000,1.000000,1.000000,57
+gemini_flash_lite (run 1),llm_run1,all,nomatch_hard_fpr,0.000000,0.000000,0.000000,37
+gemini_flash_lite (run 1),llm_run1,MATCH-easy,accuracy,1.000000,1.000000,1.000000,38
+gemini_flash_lite (run 1),llm_run1,MATCH-hard,accuracy,1.000000,1.000000,1.000000,19
+gemini_flash_lite (run 1),llm_run1,NO_MATCH-easy,accuracy,1.000000,1.000000,1.000000,31
+gemini_flash_lite (run 1),llm_run1,NO_MATCH-hard,accuracy,1.000000,1.000000,1.000000,37
+gemini_flash_lite (run 1),llm_run1,NOT_ADVERSE-easy,accuracy,1.000000,1.000000,1.000000,13
+gemini_flash_lite (run 1),llm_run1,NOT_ADVERSE-hard,accuracy,1.000000,1.000000,1.000000,12
